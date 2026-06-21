@@ -1,0 +1,2 @@
+FPS: 30.0
+Total Frames: 444

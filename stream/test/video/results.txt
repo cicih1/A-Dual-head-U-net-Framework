@@ -1,0 +1,188 @@
+
+Frame 1:
+Angle: 12.52
+Class: D
+
+Frame 2:
+Angle: 13.02
+Class: D
+
+Frame 3:
+Angle: 13.02
+Class: D
+
+Frame 4:
+Angle: 13.02
+Class: D
+
+Frame 5:
+Angle: 13.23
+Class: D
+
+Frame 6:
+Angle: 13.23
+Class: D
+
+Frame 7:
+Angle: 13.23
+Class: D
+
+Frame 8:
+Angle: 13.23
+Class: D
+
+Frame 9:
+Angle: 13.23
+Class: D
+
+Frame 10:
+Angle: 13.23
+Class: D
+
+Frame 11:
+Angle: 17.66
+Class: D
+
+Frame 12:
+Angle: 16.27
+Class: D
+
+Frame 13:
+Angle: 17.67
+Class: D
+
+Frame 14:
+Angle: 18.23
+Class: D
+
+Frame 15:
+Angle: 18.23
+Class: D
+
+Frame 16:
+Angle: 18.23
+Class: D
+
+Frame 17:
+Angle: 13.26
+Class: D
+
+Frame 18:
+Angle: 18.42
+Class: D
+
+Frame 19:
+Angle: 13.23
+Class: D
+
+Frame 20:
+Angle: 13.23
+Class: D
+
+Frame 21:
+Angle: 13.23
+Class: D
+
+Frame 22:
+Angle: 13.23
+Class: D
+
+Frame 23:
+Angle: 12.16
+Class: D
+
+Frame 24:
+Angle: 12.16
+Class: D
+
+Frame 25:
+Angle: 13.07
+Class: D
+
+Frame 26:
+Angle: 12.85
+Class: D
+
+Frame 27:
+Angle: 12.85
+Class: D
+
+Frame 28:
+Angle: 13.05
+Class: D
+
+Frame 29:
+Angle: 12.95
+Class: D
+
+Frame 30:
+Angle: 11.72
+Class: D
+
+Frame 31:
+Angle: 12.79
+Class: D
+
+Frame 32:
+Angle: 12.79
+Class: D
+
+Frame 33:
+Angle: 12.98
+Class: D
+
+Frame 34:
+Angle: 12.79
+Class: D
+
+Frame 35:
+Angle: 12.79
+Class: D
+
+Frame 36:
+Angle: 17.91
+Class: D
+
+Frame 37:
+Angle: 12.98
+Class: D
+
+Frame 38:
+Angle: 12.79
+Class: D
+
+Frame 39:
+Angle: 12.79
+Class: D
+
+Frame 40:
+Angle: 12.79
+Class: D
+
+Frame 41:
+Angle: 12.79
+Class: D
+
+Frame 42:
+Angle: 17.16
+Class: D
+
+Frame 43:
+Angle: 12.74
+Class: C
+
+Frame 44:
+Angle: 12.42
+Class: D
+
+Frame 45:
+Angle: 12.82
+Class: C
+
+Frame 46:
+Angle: 11.48
+Class: C
+
+Frame 47:
+Angle: 12.52
+Class: C

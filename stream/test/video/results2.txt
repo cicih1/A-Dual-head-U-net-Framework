@@ -1,0 +1,13492 @@
+
+Frame 0:
+Angle: 88.09
+Class: B
+
+Frame 1:
+Angle: 80.71
+Class: B
+
+Frame 2:
+Angle: 76.64
+Class: B
+
+Frame 3:
+Angle: 87.69
+Class: B
+
+Frame 4:
+Angle: 85.88
+Class: B
+
+Frame 5:
+Angle: 80.46
+Class: B
+
+Frame 6:
+Angle: 83.24
+Class: B
+
+Frame 7:
+Angle: 83.55
+Class: B
+
+Frame 8:
+Angle: 83.41
+Class: B
+
+Frame 9:
+Angle: 80.17
+Class: B
+
+Frame 10:
+Angle: 77.60
+Class: B
+
+Frame 11:
+Angle: 78.81
+Class: B
+
+Frame 12:
+Angle: 80.02
+Class: B
+
+Frame 13:
+Angle: 85.17
+Class: B
+
+Frame 14:
+Angle: 89.30
+Class: B
+
+Frame 15:
+Angle: 82.53
+Class: B
+
+Frame 16:
+Angle: 84.18
+Class: B
+
+Frame 17:
+Angle: 84.18
+Class: B
+
+Frame 18:
+Angle: 84.18
+Class: B
+
+Frame 19:
+Angle: 84.26
+Class: B
+
+Frame 20:
+Angle: 85.44
+Class: B
+
+Frame 21:
+Angle: 84.91
+Class: B
+
+Frame 22:
+Angle: 86.89
+Class: B
+
+Frame 23:
+Angle: 87.75
+Class: B
+
+Frame 24:
+Angle: 41.82
+Class: B
+
+Frame 25:
+Angle: 39.48
+Class: B
+
+Frame 26:
+Angle: 39.17
+Class: B
+
+Frame 27:
+Angle: 39.68
+Class: B
+
+Frame 28:
+Angle: 38.99
+Class: B
+
+Frame 29:
+Angle: 39.60
+Class: B
+
+Frame 30:
+Angle: 37.46
+Class: B
+
+Frame 31:
+Angle: 37.53
+Class: B
+
+Frame 32:
+Angle: 37.94
+Class: B
+
+Frame 33:
+Angle: 37.10
+Class: B
+
+Frame 34:
+Angle: 35.73
+Class: B
+
+Frame 35:
+Angle: 36.02
+Class: B
+
+Frame 36:
+Angle: 36.02
+Class: B
+
+Frame 37:
+Angle: 36.28
+Class: B
+
+Frame 38:
+Angle: 38.71
+Class: B
+
+Frame 39:
+Angle: 37.38
+Class: B
+
+Frame 40:
+Angle: 34.57
+Class: B
+
+Frame 41:
+Angle: 34.30
+Class: B
+
+Frame 42:
+Angle: 35.02
+Class: B
+
+Frame 43:
+Angle: 32.93
+Class: B
+
+Frame 44:
+Angle: 32.92
+Class: B
+
+Frame 45:
+Angle: 32.90
+Class: B
+
+Frame 46:
+Angle: 33.30
+Class: B
+
+Frame 47:
+Angle: 33.30
+Class: B
+
+Frame 48:
+Angle: 33.19
+Class: B
+
+Frame 49:
+Angle: 32.92
+Class: B
+
+Frame 50:
+Angle: 26.33
+Class: B
+
+Frame 51:
+Angle: 24.83
+Class: B
+
+Frame 52:
+Angle: 25.71
+Class: B
+
+Frame 53:
+Angle: 26.22
+Class: B
+
+Frame 54:
+Angle: 26.17
+Class: B
+
+Frame 55:
+Angle: 26.17
+Class: B
+
+Frame 56:
+Angle: 26.79
+Class: B
+
+Frame 57:
+Angle: 22.45
+Class: B
+
+Frame 58:
+Angle: 26.83
+Class: B
+
+Frame 59:
+Angle: 26.22
+Class: B
+
+Frame 60:
+Angle: 21.88
+Class: B
+
+Frame 61:
+Angle: 25.54
+Class: B
+
+Frame 62:
+Angle: 26.21
+Class: B
+
+Frame 63:
+Angle: 22.55
+Class: B
+
+Frame 64:
+Angle: 23.63
+Class: B
+
+Frame 65:
+Angle: 22.55
+Class: B
+
+Frame 66:
+Angle: 17.63
+Class: B
+
+Frame 67:
+Angle: 17.05
+Class: B
+
+Frame 68:
+Angle: 21.34
+Class: B
+
+Frame 69:
+Angle: 21.85
+Class: B
+
+Frame 70:
+Angle: 16.69
+Class: B
+
+Frame 71:
+Angle: 17.65
+Class: B
+
+Frame 72:
+Angle: 18.57
+Class: B
+
+Frame 73:
+Angle: 18.63
+Class: B
+
+Frame 74:
+Angle: 18.49
+Class: B
+
+Frame 75:
+Angle: 18.57
+Class: B
+
+Frame 76:
+Angle: 17.58
+Class: B
+
+Frame 77:
+Angle: 13.51
+Class: B
+
+Frame 78:
+Angle: 13.67
+Class: B
+
+Frame 79:
+Angle: 13.05
+Class: B
+
+Frame 80:
+Angle: 11.47
+Class: B
+
+Frame 81:
+Angle: 14.28
+Class: B
+
+Frame 82:
+Angle: 12.78
+Class: B
+
+Frame 83:
+Angle: 11.64
+Class: B
+
+Frame 84:
+Angle: 11.80
+Class: D
+
+Frame 85:
+Angle: 13.19
+Class: B
+
+Frame 86:
+Angle: 11.20
+Class: D
+
+Frame 87:
+Angle: 11.12
+Class: B
+
+Frame 88:
+Angle: 12.48
+Class: D
+
+Frame 89:
+Angle: 10.89
+Class: D
+
+Frame 90:
+Angle: 11.36
+Class: D
+
+Frame 91:
+Angle: 12.44
+Class: D
+
+Frame 92:
+Angle: 12.62
+Class: D
+
+Frame 93:
+Angle: 10.94
+Class: D
+
+Frame 94:
+Angle: 10.56
+Class: D
+
+Frame 95:
+Angle: 10.98
+Class: D
+
+Frame 96:
+Angle: 11.30
+Class: D
+
+Frame 97:
+Angle: 9.80
+Class: A
+
+Frame 98:
+Angle: 9.00
+Class: A
+
+Frame 99:
+Angle: 9.36
+Class: A
+
+Frame 100:
+Angle: 9.43
+Class: A
+
+Frame 101:
+Angle: 9.46
+Class: A
+
+Frame 102:
+Angle: 9.96
+Class: A
+
+Frame 103:
+Angle: 9.87
+Class: C
+
+Frame 104:
+Angle: 9.65
+Class: A
+
+Frame 105:
+Angle: 9.07
+Class: A
+
+Frame 106:
+Angle: 9.46
+Class: C
+
+Frame 107:
+Angle: 9.25
+Class: A
+
+Frame 108:
+Angle: 9.55
+Class: C
+
+Frame 109:
+Angle: 8.18
+Class: C
+
+Frame 110:
+Angle: 9.90
+Class: C
+
+Frame 111:
+Angle: 8.36
+Class: C
+
+Frame 112:
+Angle: 7.56
+Class: C
+
+Frame 113:
+Angle: 7.87
+Class: C
+
+Frame 114:
+Angle: 7.96
+Class: C
+
+Frame 115:
+Angle: 7.49
+Class: C
+
+Frame 116:
+Angle: 7.85
+Class: C
+
+Frame 117:
+Angle: 7.87
+Class: C
+
+Frame 118:
+Angle: 7.87
+Class: C
+
+Frame 119:
+Angle: 7.01
+Class: C
+
+Frame 120:
+Angle: 7.58
+Class: C
+
+Frame 121:
+Angle: 7.68
+Class: C
+
+Frame 122:
+Angle: 7.27
+Class: C
+
+Frame 123:
+Angle: 7.08
+Class: C
+
+Frame 124:
+Angle: 7.90
+Class: C
+
+Frame 125:
+Angle: 8.99
+Class: C
+
+Frame 126:
+Angle: 8.14
+Class: C
+
+Frame 127:
+Angle: 6.82
+Class: C
+
+Frame 128:
+Angle: 7.49
+Class: C
+
+Frame 129:
+Angle: 5.86
+Class: C
+
+Frame 130:
+Angle: 5.98
+Class: C
+
+Frame 131:
+Angle: 6.53
+Class: C
+
+Frame 132:
+Angle: 6.44
+Class: C
+
+Frame 133:
+Angle: 6.66
+Class: C
+
+Frame 134:
+Angle: 7.01
+Class: C
+
+Frame 135:
+Angle: 7.01
+Class: C
+
+Frame 136:
+Angle: 6.18
+Class: C
+
+Frame 137:
+Angle: 7.38
+Class: C
+
+Frame 138:
+Angle: 6.56
+Class: C
+
+Frame 139:
+Angle: 2.86
+Class: C
+
+Frame 140:
+Angle: 3.59
+Class: C
+
+Frame 141:
+Angle: 4.52
+Class: C
+
+Frame 142:
+Angle: 3.97
+Class: C
+
+Frame 143:
+Angle: 3.55
+Class: C
+
+Frame 144:
+Angle: 3.39
+Class: C
+
+Frame 145:
+Angle: 3.62
+Class: C
+
+Frame 146:
+Angle: 4.53
+Class: C
+
+Frame 147:
+Angle: 3.77
+Class: C
+
+Frame 148:
+Angle: 3.26
+Class: C
+
+Frame 149:
+Angle: 3.41
+Class: C
+
+Frame 150:
+Angle: 3.15
+Class: C
+
+Frame 151:
+Angle: 3.41
+Class: C
+
+Frame 152:
+Angle: 3.72
+Class: C
+
+Frame 153:
+Angle: 3.78
+Class: C
+
+Frame 154:
+Angle: 3.50
+Class: C
+
+Frame 155:
+Angle: 3.78
+Class: C
+
+Frame 156:
+Angle: 2.49
+Class: C
+
+Frame 157:
+Angle: 2.51
+Class: C
+
+Frame 158:
+Angle: 1.74
+Class: C
+
+Frame 159:
+Angle: 1.76
+Class: C
+
+Frame 160:
+Angle: 1.74
+Class: C
+
+Frame 161:
+Angle: 1.72
+Class: C
+
+Frame 162:
+Angle: 2.51
+Class: C
+
+Frame 163:
+Angle: 2.20
+Class: C
+
+Frame 164:
+Angle: 2.10
+Class: C
+
+Frame 165:
+Angle: 2.34
+Class: C
+
+Frame 166:
+Angle: 1.44
+Class: C
+
+Frame 167:
+Angle: 2.26
+Class: C
+
+Frame 168:
+Angle: 2.26
+Class: C
+
+Frame 169:
+Angle: 2.51
+Class: C
+
+Frame 170:
+Angle: 2.26
+Class: C
+
+Frame 171:
+Angle: 2.47
+Class: C
+
+Frame 172:
+Angle: 2.68
+Class: C
+
+Frame 173:
+Angle: 0.14
+Class: B
+
+Frame 174:
+Angle: 3.17
+Class: C
+
+Frame 175:
+Angle: 0.73
+Class: B
+
+Frame 176:
+Angle: 0.38
+Class: B
+
+Frame 177:
+Angle: 0.12
+Class: C
+
+Frame 178:
+Angle: 1.16
+Class: B
+
+Frame 179:
+Angle: 0.95
+Class: B
+
+Frame 180:
+Angle: 0.12
+Class: C
+
+Frame 181:
+Angle: 0.18
+Class: C
+
+Frame 182:
+Angle: 1.30
+Class: B
+
+Frame 183:
+Angle: 0.61
+Class: B
+
+Frame 184:
+Angle: 1.33
+Class: B
+
+Frame 185:
+Angle: 1.33
+Class: B
+
+Frame 186:
+Angle: 0.52
+Class: B
+
+Frame 187:
+Angle: 0.90
+Class: B
+
+Frame 188:
+Angle: 1.57
+Class: B
+
+Frame 189:
+Angle: 1.24
+Class: B
+
+Frame 190:
+Angle: 0.88
+Class: B
+
+Frame 191:
+Angle: 1.18
+Class: B
+
+Frame 192:
+Angle: 4.91
+Class: B
+
+Frame 193:
+Angle: 4.73
+Class: B
+
+Frame 194:
+Angle: 4.85
+Class: B
+
+Frame 195:
+Angle: 4.55
+Class: B
+
+Frame 196:
+Angle: 3.89
+Class: B
+
+Frame 197:
+Angle: 6.02
+Class: B
+
+Frame 198:
+Angle: 5.73
+Class: B
+
+Frame 199:
+Angle: 5.91
+Class: B
+
+Frame 200:
+Angle: 5.54
+Class: B
+
+Frame 201:
+Angle: 6.22
+Class: B
+
+Frame 202:
+Angle: 5.59
+Class: B
+
+Frame 203:
+Angle: 6.38
+Class: B
+
+Frame 204:
+Angle: 6.32
+Class: B
+
+Frame 205:
+Angle: 6.63
+Class: B
+
+Frame 206:
+Angle: 6.80
+Class: B
+
+Frame 207:
+Angle: 6.89
+Class: B
+
+Frame 208:
+Angle: 8.67
+Class: B
+
+Frame 209:
+Angle: 8.03
+Class: B
+
+Frame 210:
+Angle: 8.35
+Class: B
+
+Frame 211:
+Angle: 8.16
+Class: B
+
+Frame 212:
+Angle: 8.63
+Class: B
+
+Frame 213:
+Angle: 8.34
+Class: B
+
+Frame 214:
+Angle: 8.69
+Class: B
+
+Frame 215:
+Angle: 8.16
+Class: B
+
+Frame 216:
+Angle: 8.21
+Class: B
+
+Frame 217:
+Angle: 7.38
+Class: B
+
+Frame 218:
+Angle: 7.08
+Class: B
+
+Frame 219:
+Angle: 8.46
+Class: B
+
+Frame 220:
+Angle: 8.10
+Class: B
+
+Frame 221:
+Angle: 8.08
+Class: B
+
+Frame 222:
+Angle: 8.66
+Class: B
+
+Frame 223:
+Angle: 7.92
+Class: B
+
+Frame 224:
+Angle: 7.80
+Class: B
+
+Frame 225:
+Angle: 7.63
+Class: B
+
+Frame 226:
+Angle: 7.72
+Class: B
+
+Frame 227:
+Angle: 7.81
+Class: B
+
+Frame 228:
+Angle: 9.11
+Class: B
+
+Frame 229:
+Angle: 8.80
+Class: B
+
+Frame 230:
+Angle: 8.63
+Class: B
+
+Frame 231:
+Angle: 8.49
+Class: B
+
+Frame 232:
+Angle: 8.62
+Class: B
+
+Frame 233:
+Angle: 8.59
+Class: B
+
+Frame 234:
+Angle: 8.92
+Class: B
+
+Frame 235:
+Angle: 9.35
+Class: B
+
+Frame 236:
+Angle: 10.27
+Class: B
+
+Frame 237:
+Angle: 9.43
+Class: B
+
+Frame 238:
+Angle: 8.85
+Class: B
+
+Frame 239:
+Angle: 9.94
+Class: B
+
+Frame 240:
+Angle: 10.58
+Class: B
+
+Frame 241:
+Angle: 10.48
+Class: B
+
+Frame 242:
+Angle: 10.63
+Class: B
+
+Frame 243:
+Angle: 10.05
+Class: B
+
+Frame 244:
+Angle: 10.73
+Class: B
+
+Frame 245:
+Angle: 9.88
+Class: B
+
+Frame 246:
+Angle: 10.79
+Class: B
+
+Frame 247:
+Angle: 10.98
+Class: B
+
+Frame 248:
+Angle: 10.51
+Class: B
+
+Frame 249:
+Angle: 10.28
+Class: B
+
+Frame 250:
+Angle: 10.50
+Class: B
+
+Frame 251:
+Angle: 10.53
+Class: B
+
+Frame 252:
+Angle: 10.73
+Class: B
+
+Frame 253:
+Angle: 10.34
+Class: B
+
+Frame 254:
+Angle: 10.42
+Class: B
+
+Frame 255:
+Angle: 10.71
+Class: B
+
+Frame 256:
+Angle: 10.40
+Class: B
+
+Frame 257:
+Angle: 10.21
+Class: B
+
+Frame 258:
+Angle: 10.71
+Class: B
+
+Frame 259:
+Angle: 10.21
+Class: B
+
+Frame 260:
+Angle: 9.82
+Class: B
+
+Frame 261:
+Angle: 10.59
+Class: B
+
+Frame 262:
+Angle: 10.26
+Class: B
+
+Frame 263:
+Angle: 11.03
+Class: B
+
+Frame 264:
+Angle: 10.63
+Class: B
+
+Frame 265:
+Angle: 10.59
+Class: B
+
+Frame 266:
+Angle: 10.54
+Class: B
+
+Frame 267:
+Angle: 11.17
+Class: B
+
+Frame 268:
+Angle: 10.32
+Class: B
+
+Frame 269:
+Angle: 11.74
+Class: B
+
+Frame 270:
+Angle: 10.89
+Class: B
+
+Frame 271:
+Angle: 11.72
+Class: B
+
+Frame 272:
+Angle: 10.26
+Class: B
+
+Frame 273:
+Angle: 11.77
+Class: B
+
+Frame 274:
+Angle: 11.43
+Class: B
+
+Frame 275:
+Angle: 11.08
+Class: B
+
+Frame 276:
+Angle: 12.59
+Class: B
+
+Frame 277:
+Angle: 11.76
+Class: B
+
+Frame 278:
+Angle: 11.29
+Class: B
+
+Frame 279:
+Angle: 12.05
+Class: B
+
+Frame 280:
+Angle: 11.65
+Class: B
+
+Frame 281:
+Angle: 12.29
+Class: B
+
+Frame 282:
+Angle: 12.49
+Class: B
+
+Frame 283:
+Angle: 12.34
+Class: B
+
+Frame 284:
+Angle: 12.85
+Class: B
+
+Frame 285:
+Angle: 13.20
+Class: B
+
+Frame 286:
+Angle: 15.41
+Class: B
+
+Frame 287:
+Angle: 14.14
+Class: B
+
+Frame 288:
+Angle: 12.56
+Class: B
+
+Frame 289:
+Angle: 12.64
+Class: B
+
+Frame 290:
+Angle: 12.64
+Class: B
+
+Frame 291:
+Angle: 14.52
+Class: B
+
+Frame 292:
+Angle: 12.08
+Class: B
+
+Frame 293:
+Angle: 13.69
+Class: B
+
+Frame 294:
+Angle: 12.28
+Class: B
+
+Frame 295:
+Angle: 13.57
+Class: B
+
+Frame 296:
+Angle: 13.60
+Class: B
+
+Frame 297:
+Angle: 13.40
+Class: B
+
+Frame 298:
+Angle: 14.49
+Class: B
+
+Frame 299:
+Angle: 13.19
+Class: B
+
+Frame 300:
+Angle: 13.84
+Class: B
+
+Frame 301:
+Angle: 14.78
+Class: B
+
+Frame 302:
+Angle: 13.97
+Class: B
+
+Frame 303:
+Angle: 13.55
+Class: B
+
+Frame 304:
+Angle: 13.08
+Class: B
+
+Frame 305:
+Angle: 13.57
+Class: B
+
+Frame 306:
+Angle: 15.01
+Class: B
+
+Frame 307:
+Angle: 14.08
+Class: B
+
+Frame 308:
+Angle: 13.29
+Class: B
+
+Frame 309:
+Angle: 14.29
+Class: B
+
+Frame 310:
+Angle: 14.33
+Class: B
+
+Frame 311:
+Angle: 14.55
+Class: B
+
+Frame 312:
+Angle: 13.98
+Class: B
+
+Frame 313:
+Angle: 14.08
+Class: B
+
+Frame 314:
+Angle: 13.16
+Class: B
+
+Frame 315:
+Angle: 11.92
+Class: B
+
+Frame 316:
+Angle: 12.28
+Class: B
+
+Frame 317:
+Angle: 12.21
+Class: B
+
+Frame 318:
+Angle: 12.81
+Class: B
+
+Frame 319:
+Angle: 12.07
+Class: B
+
+Frame 320:
+Angle: 12.39
+Class: B
+
+Frame 321:
+Angle: 12.05
+Class: B
+
+Frame 322:
+Angle: 12.06
+Class: B
+
+Frame 323:
+Angle: 11.51
+Class: B
+
+Frame 324:
+Angle: 12.30
+Class: B
+
+Frame 325:
+Angle: 11.88
+Class: B
+
+Frame 326:
+Angle: 12.10
+Class: B
+
+Frame 327:
+Angle: 11.09
+Class: B
+
+Frame 328:
+Angle: 11.15
+Class: B
+
+Frame 329:
+Angle: 10.31
+Class: B
+
+Frame 330:
+Angle: 11.20
+Class: B
+
+Frame 331:
+Angle: 10.46
+Class: B
+
+Frame 332:
+Angle: 11.02
+Class: B
+
+Frame 333:
+Angle: 10.93
+Class: B
+
+Frame 334:
+Angle: 10.37
+Class: B
+
+Frame 335:
+Angle: 10.48
+Class: B
+
+Frame 336:
+Angle: 10.26
+Class: B
+
+Frame 337:
+Angle: 9.95
+Class: B
+
+Frame 338:
+Angle: 10.26
+Class: B
+
+Frame 339:
+Angle: 10.21
+Class: B
+
+Frame 340:
+Angle: 9.67
+Class: B
+
+Frame 341:
+Angle: 9.43
+Class: B
+
+Frame 342:
+Angle: 9.21
+Class: B
+
+Frame 343:
+Angle: 64.80
+Class: B
+
+Frame 344:
+Angle: 63.97
+Class: B
+
+Frame 345:
+Angle: 7.64
+Class: B
+
+Frame 346:
+Angle: 63.54
+Class: B
+
+Frame 347:
+Angle: 65.17
+Class: B
+
+Frame 348:
+Angle: 63.84
+Class: B
+
+Frame 349:
+Angle: 63.89
+Class: B
+
+Frame 350:
+Angle: 63.65
+Class: B
+
+Frame 351:
+Angle: 62.71
+Class: B
+
+Frame 352:
+Angle: 61.50
+Class: B
+
+Frame 353:
+Angle: 61.13
+Class: B
+
+Frame 354:
+Angle: 59.44
+Class: B
+
+Frame 355:
+Angle: 59.91
+Class: B
+
+Frame 356:
+Angle: 58.15
+Class: B
+
+Frame 357:
+Angle: 57.80
+Class: B
+
+Frame 358:
+Angle: 56.77
+Class: B
+
+Frame 359:
+Angle: 57.62
+Class: B
+
+Frame 360:
+Angle: 56.41
+Class: B
+
+Frame 361:
+Angle: 54.91
+Class: B
+
+Frame 362:
+Angle: 55.76
+Class: B
+
+Frame 363:
+Angle: 55.85
+Class: B
+
+Frame 364:
+Angle: 57.17
+Class: B
+
+Frame 365:
+Angle: 52.41
+Class: B
+
+Frame 366:
+Angle: 51.97
+Class: B
+
+Frame 367:
+Angle: 49.06
+Class: B
+
+Frame 368:
+Angle: 51.48
+Class: B
+
+Frame 369:
+Angle: 51.39
+Class: B
+
+Frame 370:
+Angle: 51.19
+Class: B
+
+Frame 371:
+Angle: 51.12
+Class: B
+
+Frame 372:
+Angle: 48.98
+Class: B
+
+Frame 373:
+Angle: 49.14
+Class: B
+
+Frame 374:
+Angle: 49.54
+Class: B
+
+Frame 375:
+Angle: 45.21
+Class: B
+
+Frame 376:
+Angle: 49.06
+Class: B
+
+Frame 377:
+Angle: 44.84
+Class: B
+
+Frame 378:
+Angle: 42.52
+Class: B
+
+Frame 379:
+Angle: 42.65
+Class: B
+
+Frame 380:
+Angle: 43.16
+Class: B
+
+Frame 381:
+Angle: 40.97
+Class: D
+
+Frame 382:
+Angle: 41.50
+Class: B
+
+Frame 383:
+Angle: 38.38
+Class: D
+
+Frame 384:
+Angle: 40.57
+Class: B
+
+Frame 385:
+Angle: 42.16
+Class: D
+
+Frame 386:
+Angle: 42.20
+Class: D
+
+Frame 387:
+Angle: 40.63
+Class: D
+
+Frame 388:
+Angle: 39.14
+Class: D
+
+Frame 389:
+Angle: 41.44
+Class: B
+
+Frame 390:
+Angle: 39.14
+Class: D
+
+Frame 391:
+Angle: 37.71
+Class: D
+
+Frame 392:
+Angle: 35.73
+Class: D
+
+Frame 393:
+Angle: 35.72
+Class: D
+
+Frame 394:
+Angle: 35.57
+Class: D
+
+Frame 395:
+Angle: 33.23
+Class: D
+
+Frame 396:
+Angle: 34.46
+Class: B
+
+Frame 397:
+Angle: 34.40
+Class: B
+
+Frame 398:
+Angle: 36.47
+Class: B
+
+Frame 399:
+Angle: 32.99
+Class: B
+
+Frame 400:
+Angle: 32.99
+Class: B
+
+Frame 401:
+Angle: 33.00
+Class: B
+
+Frame 402:
+Angle: 31.08
+Class: D
+
+Frame 403:
+Angle: 32.44
+Class: B
+
+Frame 404:
+Angle: 32.31
+Class: B
+
+Frame 405:
+Angle: 30.51
+Class: D
+
+Frame 406:
+Angle: 30.75
+Class: D
+
+Frame 407:
+Angle: 30.75
+Class: D
+
+Frame 408:
+Angle: 30.83
+Class: D
+
+Frame 409:
+Angle: 29.94
+Class: D
+
+Frame 410:
+Angle: 30.98
+Class: D
+
+Frame 411:
+Angle: 28.90
+Class: D
+
+Frame 412:
+Angle: 28.78
+Class: D
+
+Frame 413:
+Angle: 27.64
+Class: D
+
+Frame 414:
+Angle: 27.57
+Class: D
+
+Frame 415:
+Angle: 28.33
+Class: D
+
+Frame 416:
+Angle: 27.40
+Class: D
+
+Frame 417:
+Angle: 27.96
+Class: D
+
+Frame 418:
+Angle: 28.10
+Class: D
+
+Frame 419:
+Angle: 26.53
+Class: D
+
+Frame 420:
+Angle: 26.45
+Class: D
+
+Frame 421:
+Angle: 26.45
+Class: D
+
+Frame 422:
+Angle: 26.45
+Class: D
+
+Frame 423:
+Angle: 25.45
+Class: D
+
+Frame 424:
+Angle: 25.85
+Class: D
+
+Frame 425:
+Angle: 25.12
+Class: D
+
+Frame 426:
+Angle: 24.92
+Class: D
+
+Frame 427:
+Angle: 24.68
+Class: D
+
+Frame 428:
+Angle: 24.56
+Class: D
+
+Frame 429:
+Angle: 26.05
+Class: D
+
+Frame 430:
+Angle: 26.10
+Class: D
+
+Frame 431:
+Angle: 26.08
+Class: D
+
+Frame 432:
+Angle: 25.82
+Class: D
+
+Frame 433:
+Angle: 26.23
+Class: D
+
+Frame 434:
+Angle: 25.61
+Class: D
+
+Frame 435:
+Angle: 25.61
+Class: D
+
+Frame 436:
+Angle: 25.98
+Class: D
+
+Frame 437:
+Angle: 25.94
+Class: D
+
+Frame 438:
+Angle: 25.65
+Class: D
+
+Frame 439:
+Angle: 26.08
+Class: D
+
+Frame 440:
+Angle: 25.82
+Class: D
+
+Frame 441:
+Angle: 25.41
+Class: D
+
+Frame 442:
+Angle: 25.15
+Class: D
+
+Frame 443:
+Angle: 25.23
+Class: D
+
+Frame 444:
+Angle: 24.96
+Class: D
+
+Frame 445:
+Angle: 24.86
+Class: D
+
+Frame 446:
+Angle: 25.44
+Class: D
+
+Frame 447:
+Angle: 21.76
+Class: D
+
+Frame 448:
+Angle: 20.17
+Class: D
+
+Frame 449:
+Angle: 18.44
+Class: B
+
+Frame 450:
+Angle: 16.88
+Class: B
+
+Frame 451:
+Angle: 16.39
+Class: B
+
+Frame 452:
+Angle: 15.05
+Class: B
+
+Frame 453:
+Angle: 12.92
+Class: B
+
+Frame 454:
+Angle: 11.15
+Class: B
+
+Frame 455:
+Angle: 11.57
+Class: B
+
+Frame 456:
+Angle: 10.67
+Class: B
+
+Frame 457:
+Angle: 9.47
+Class: B
+
+Frame 458:
+Angle: 9.72
+Class: B
+
+Frame 459:
+Angle: 10.06
+Class: B
+
+Frame 460:
+Angle: 10.06
+Class: B
+
+Frame 461:
+Angle: 10.18
+Class: B
+
+Frame 462:
+Angle: 9.59
+Class: B
+
+Frame 463:
+Angle: 9.95
+Class: B
+
+Frame 464:
+Angle: 8.53
+Class: B
+
+Frame 465:
+Angle: 8.86
+Class: B
+
+Frame 466:
+Angle: 9.15
+Class: B
+
+Frame 467:
+Angle: 9.24
+Class: B
+
+Frame 468:
+Angle: 8.97
+Class: B
+
+Frame 469:
+Angle: 9.20
+Class: B
+
+Frame 470:
+Angle: 9.08
+Class: B
+
+Frame 471:
+Angle: 9.49
+Class: B
+
+Frame 472:
+Angle: 10.05
+Class: B
+
+Frame 473:
+Angle: 10.05
+Class: B
+
+Frame 474:
+Angle: 9.90
+Class: B
+
+Frame 475:
+Angle: 10.54
+Class: B
+
+Frame 476:
+Angle: 10.83
+Class: B
+
+Frame 477:
+Angle: 10.39
+Class: B
+
+Frame 478:
+Angle: 10.39
+Class: B
+
+Frame 479:
+Angle: 10.08
+Class: B
+
+Frame 480:
+Angle: 10.85
+Class: B
+
+Frame 481:
+Angle: 10.59
+Class: B
+
+Frame 482:
+Angle: 10.65
+Class: B
+
+Frame 483:
+Angle: 10.63
+Class: B
+
+Frame 484:
+Angle: 10.23
+Class: B
+
+Frame 485:
+Angle: 10.36
+Class: B
+
+Frame 486:
+Angle: 10.30
+Class: B
+
+Frame 487:
+Angle: 10.17
+Class: B
+
+Frame 488:
+Angle: 10.50
+Class: B
+
+Frame 489:
+Angle: 10.53
+Class: B
+
+Frame 490:
+Angle: 10.74
+Class: B
+
+Frame 491:
+Angle: 10.44
+Class: B
+
+Frame 492:
+Angle: 10.61
+Class: B
+
+Frame 493:
+Angle: 10.26
+Class: B
+
+Frame 494:
+Angle: 10.38
+Class: B
+
+Frame 495:
+Angle: 11.07
+Class: B
+
+Frame 496:
+Angle: 10.73
+Class: B
+
+Frame 497:
+Angle: 10.54
+Class: B
+
+Frame 498:
+Angle: 10.96
+Class: B
+
+Frame 499:
+Angle: 10.96
+Class: B
+
+Frame 500:
+Angle: 9.18
+Class: B
+
+Frame 501:
+Angle: 9.45
+Class: B
+
+Frame 502:
+Angle: 9.17
+Class: B
+
+Frame 503:
+Angle: 9.53
+Class: B
+
+Frame 504:
+Angle: 9.42
+Class: B
+
+Frame 505:
+Angle: 9.49
+Class: B
+
+Frame 506:
+Angle: 8.89
+Class: B
+
+Frame 507:
+Angle: 9.46
+Class: B
+
+Frame 508:
+Angle: 9.42
+Class: B
+
+Frame 509:
+Angle: 9.65
+Class: B
+
+Frame 510:
+Angle: 9.49
+Class: B
+
+Frame 511:
+Angle: 9.39
+Class: B
+
+Frame 512:
+Angle: 9.51
+Class: B
+
+Frame 513:
+Angle: 9.82
+Class: B
+
+Frame 514:
+Angle: 8.61
+Class: B
+
+Frame 515:
+Angle: 8.63
+Class: B
+
+Frame 516:
+Angle: 9.29
+Class: B
+
+Frame 517:
+Angle: 9.29
+Class: B
+
+Frame 518:
+Angle: 9.97
+Class: B
+
+Frame 519:
+Angle: 9.82
+Class: B
+
+Frame 520:
+Angle: 9.83
+Class: B
+
+Frame 521:
+Angle: 9.09
+Class: B
+
+Frame 522:
+Angle: 9.00
+Class: B
+
+Frame 523:
+Angle: 8.92
+Class: B
+
+Frame 524:
+Angle: 8.26
+Class: B
+
+Frame 525:
+Angle: 9.20
+Class: B
+
+Frame 526:
+Angle: 8.97
+Class: B
+
+Frame 527:
+Angle: 9.04
+Class: B
+
+Frame 528:
+Angle: 9.13
+Class: B
+
+Frame 529:
+Angle: 9.67
+Class: B
+
+Frame 530:
+Angle: 8.68
+Class: B
+
+Frame 531:
+Angle: 8.74
+Class: B
+
+Frame 532:
+Angle: 7.47
+Class: B
+
+Frame 533:
+Angle: 7.63
+Class: B
+
+Frame 534:
+Angle: 7.67
+Class: B
+
+Frame 535:
+Angle: 7.35
+Class: B
+
+Frame 536:
+Angle: 6.37
+Class: B
+
+Frame 537:
+Angle: 7.93
+Class: B
+
+Frame 538:
+Angle: 5.51
+Class: B
+
+Frame 539:
+Angle: 8.20
+Class: B
+
+Frame 540:
+Angle: 8.35
+Class: B
+
+Frame 541:
+Angle: 6.94
+Class: B
+
+Frame 542:
+Angle: 5.54
+Class: B
+
+Frame 543:
+Angle: 5.73
+Class: B
+
+Frame 544:
+Angle: 5.88
+Class: B
+
+Frame 545:
+Angle: 5.55
+Class: B
+
+Frame 546:
+Angle: 6.38
+Class: B
+
+Frame 547:
+Angle: 6.38
+Class: B
+
+Frame 548:
+Angle: 5.56
+Class: B
+
+Frame 549:
+Angle: 5.65
+Class: B
+
+Frame 550:
+Angle: 5.65
+Class: B
+
+Frame 551:
+Angle: 5.70
+Class: B
+
+Frame 552:
+Angle: 5.61
+Class: B
+
+Frame 553:
+Angle: 5.62
+Class: B
+
+Frame 554:
+Angle: 4.00
+Class: A
+
+Frame 555:
+Angle: 4.46
+Class: A
+
+Frame 556:
+Angle: 5.90
+Class: B
+
+Frame 557:
+Angle: 5.93
+Class: B
+
+Frame 558:
+Angle: 3.29
+Class: A
+
+Frame 559:
+Angle: 4.50
+Class: A
+
+Frame 560:
+Angle: 3.04
+Class: A
+
+Frame 561:
+Angle: 3.21
+Class: A
+
+Frame 562:
+Angle: 4.78
+Class: A
+
+Frame 563:
+Angle: 4.78
+Class: A
+
+Frame 564:
+Angle: 6.31
+Class: A
+
+Frame 565:
+Angle: 5.27
+Class: A
+
+Frame 566:
+Angle: 6.56
+Class: A
+
+Frame 567:
+Angle: 5.35
+Class: A
+
+Frame 568:
+Angle: 5.44
+Class: A
+
+Frame 569:
+Angle: 5.66
+Class: A
+
+Frame 570:
+Angle: 3.01
+Class: A
+
+Frame 571:
+Angle: 5.25
+Class: A
+
+Frame 572:
+Angle: 3.78
+Class: A
+
+Frame 573:
+Angle: 4.06
+Class: A
+
+Frame 574:
+Angle: 4.06
+Class: A
+
+Frame 575:
+Angle: 4.04
+Class: A
+
+Frame 576:
+Angle: 4.04
+Class: A
+
+Frame 577:
+Angle: 2.82
+Class: A
+
+Frame 578:
+Angle: 2.95
+Class: A
+
+Frame 579:
+Angle: 2.95
+Class: A
+
+Frame 580:
+Angle: 3.83
+Class: A
+
+Frame 581:
+Angle: 2.46
+Class: A
+
+Frame 582:
+Angle: 2.91
+Class: A
+
+Frame 583:
+Angle: 3.60
+Class: A
+
+Frame 584:
+Angle: 3.10
+Class: A
+
+Frame 585:
+Angle: 1.43
+Class: A
+
+Frame 586:
+Angle: 3.69
+Class: A
+
+Frame 587:
+Angle: 2.83
+Class: A
+
+Frame 588:
+Angle: 3.16
+Class: A
+
+Frame 589:
+Angle: 2.60
+Class: A
+
+Frame 590:
+Angle: 2.45
+Class: A
+
+Frame 591:
+Angle: 0.94
+Class: A
+
+Frame 592:
+Angle: 2.10
+Class: A
+
+Frame 593:
+Angle: 1.85
+Class: A
+
+Frame 594:
+Angle: 2.34
+Class: A
+
+Frame 595:
+Angle: 1.83
+Class: A
+
+Frame 596:
+Angle: 1.81
+Class: A
+
+Frame 597:
+Angle: 2.33
+Class: A
+
+Frame 598:
+Angle: 1.61
+Class: A
+
+Frame 599:
+Angle: 1.61
+Class: A
+
+Frame 600:
+Angle: 1.61
+Class: A
+
+Frame 601:
+Angle: 1.20
+Class: A
+
+Frame 602:
+Angle: 0.07
+Class: A
+
+Frame 603:
+Angle: 0.29
+Class: A
+
+Frame 604:
+Angle: 0.44
+Class: A
+
+Frame 605:
+Angle: 0.67
+Class: A
+
+Frame 606:
+Angle: 1.05
+Class: A
+
+Frame 607:
+Angle: 1.05
+Class: A
+
+Frame 608:
+Angle: 1.05
+Class: A
+
+Frame 609:
+Angle: 1.05
+Class: A
+
+Frame 610:
+Angle: 1.05
+Class: A
+
+Frame 611:
+Angle: 1.05
+Class: A
+
+Frame 612:
+Angle: 1.05
+Class: A
+
+Frame 613:
+Angle: 1.05
+Class: A
+
+Frame 614:
+Angle: 1.05
+Class: A
+
+Frame 615:
+Angle: 1.16
+Class: A
+
+Frame 616:
+Angle: 0.53
+Class: A
+
+Frame 617:
+Angle: 0.30
+Class: A
+
+Frame 618:
+Angle: 0.57
+Class: A
+
+Frame 619:
+Angle: 0.44
+Class: A
+
+Frame 620:
+Angle: 0.82
+Class: A
+
+Frame 621:
+Angle: 0.58
+Class: A
+
+Frame 622:
+Angle: 1.29
+Class: A
+
+Frame 623:
+Angle: 1.43
+Class: A
+
+Frame 624:
+Angle: 0.84
+Class: A
+
+Frame 625:
+Angle: 0.80
+Class: A
+
+Frame 626:
+Angle: 1.19
+Class: A
+
+Frame 627:
+Angle: 1.19
+Class: A
+
+Frame 628:
+Angle: 1.12
+Class: A
+
+Frame 629:
+Angle: 0.87
+Class: C
+
+Frame 630:
+Angle: 1.57
+Class: A
+
+Frame 631:
+Angle: 0.99
+Class: C
+
+Frame 632:
+Angle: 1.61
+Class: A
+
+Frame 633:
+Angle: 1.28
+Class: C
+
+Frame 634:
+Angle: 2.52
+Class: C
+
+Frame 635:
+Angle: 0.74
+Class: C
+
+Frame 636:
+Angle: 1.03
+Class: C
+
+Frame 637:
+Angle: 1.22
+Class: C
+
+Frame 638:
+Angle: 40.06
+Class: B
+
+Frame 639:
+Angle: 39.72
+Class: B
+
+Frame 640:
+Angle: 40.07
+Class: B
+
+Frame 641:
+Angle: 39.83
+Class: B
+
+Frame 642:
+Angle: 39.73
+Class: B
+
+Frame 643:
+Angle: 2.24
+Class: B
+
+Frame 644:
+Angle: 80.78
+Class: B
+
+Frame 645:
+Angle: 80.99
+Class: B
+
+Frame 646:
+Angle: 40.76
+Class: B
+
+Frame 647:
+Angle: 40.38
+Class: B
+
+Frame 648:
+Angle: 40.07
+Class: B
+
+Frame 649:
+Angle: 49.98
+Class: B
+
+Frame 650:
+Angle: 49.91
+Class: B
+
+Frame 651:
+Angle: 49.91
+Class: B
+
+Frame 652:
+Angle: 49.91
+Class: B
+
+Frame 653:
+Angle: 49.72
+Class: B
+
+Frame 654:
+Angle: 49.91
+Class: B
+
+Frame 655:
+Angle: 49.73
+Class: B
+
+Frame 656:
+Angle: 40.06
+Class: B
+
+Frame 657:
+Angle: 40.80
+Class: B
+
+Frame 658:
+Angle: 49.83
+Class: B
+
+Frame 659:
+Angle: 51.90
+Class: B
+
+Frame 660:
+Angle: 51.37
+Class: B
+
+Frame 661:
+Angle: 51.17
+Class: B
+
+Frame 662:
+Angle: 46.02
+Class: D
+
+Frame 663:
+Angle: 50.71
+Class: B
+
+Frame 664:
+Angle: 49.79
+Class: D
+
+Frame 665:
+Angle: 46.20
+Class: D
+
+Frame 666:
+Angle: 49.49
+Class: D
+
+Frame 667:
+Angle: 50.55
+Class: B
+
+Frame 668:
+Angle: 49.57
+Class: D
+
+Frame 669:
+Angle: 51.33
+Class: B
+
+Frame 670:
+Angle: 49.77
+Class: D
+
+Frame 671:
+Angle: 40.65
+Class: D
+
+Frame 672:
+Angle: 46.10
+Class: D
+
+Frame 673:
+Angle: 46.16
+Class: D
+
+Frame 674:
+Angle: 46.13
+Class: D
+
+Frame 675:
+Angle: 40.74
+Class: D
+
+Frame 676:
+Angle: 40.33
+Class: D
+
+Frame 677:
+Angle: 40.36
+Class: D
+
+Frame 678:
+Angle: 40.06
+Class: D
+
+Frame 679:
+Angle: 40.39
+Class: D
+
+Frame 680:
+Angle: 43.42
+Class: D
+
+Frame 681:
+Angle: 34.39
+Class: D
+
+Frame 682:
+Angle: 43.02
+Class: D
+
+Frame 683:
+Angle: 33.93
+Class: D
+
+Frame 684:
+Angle: 34.03
+Class: D
+
+Frame 685:
+Angle: 33.00
+Class: D
+
+Frame 686:
+Angle: 33.72
+Class: D
+
+Frame 687:
+Angle: 32.84
+Class: D
+
+Frame 688:
+Angle: 32.32
+Class: D
+
+Frame 689:
+Angle: 32.54
+Class: D
+
+Frame 690:
+Angle: 32.09
+Class: D
+
+Frame 691:
+Angle: 31.86
+Class: D
+
+Frame 692:
+Angle: 31.34
+Class: D
+
+Frame 693:
+Angle: 31.29
+Class: D
+
+Frame 694:
+Angle: 31.08
+Class: D
+
+Frame 695:
+Angle: 28.02
+Class: D
+
+Frame 696:
+Angle: 27.92
+Class: D
+
+Frame 697:
+Angle: 28.19
+Class: D
+
+Frame 698:
+Angle: 30.64
+Class: D
+
+Frame 699:
+Angle: 28.15
+Class: D
+
+Frame 700:
+Angle: 27.92
+Class: D
+
+Frame 701:
+Angle: 27.60
+Class: D
+
+Frame 702:
+Angle: 27.34
+Class: D
+
+Frame 703:
+Angle: 27.19
+Class: D
+
+Frame 704:
+Angle: 27.82
+Class: D
+
+Frame 705:
+Angle: 27.74
+Class: D
+
+Frame 706:
+Angle: 27.74
+Class: D
+
+Frame 707:
+Angle: 27.87
+Class: D
+
+Frame 708:
+Angle: 27.51
+Class: D
+
+Frame 709:
+Angle: 27.49
+Class: D
+
+Frame 710:
+Angle: 27.29
+Class: D
+
+Frame 711:
+Angle: 27.15
+Class: D
+
+Frame 712:
+Angle: 27.39
+Class: D
+
+Frame 713:
+Angle: 26.22
+Class: D
+
+Frame 714:
+Angle: 27.11
+Class: D
+
+Frame 715:
+Angle: 26.97
+Class: D
+
+Frame 716:
+Angle: 27.74
+Class: D
+
+Frame 717:
+Angle: 26.81
+Class: D
+
+Frame 718:
+Angle: 26.44
+Class: D
+
+Frame 719:
+Angle: 26.24
+Class: D
+
+Frame 720:
+Angle: 26.82
+Class: D
+
+Frame 721:
+Angle: 25.55
+Class: D
+
+Frame 722:
+Angle: 25.62
+Class: D
+
+Frame 723:
+Angle: 25.60
+Class: D
+
+Frame 724:
+Angle: 25.46
+Class: D
+
+Frame 725:
+Angle: 25.25
+Class: D
+
+Frame 726:
+Angle: 25.61
+Class: D
+
+Frame 727:
+Angle: 25.39
+Class: D
+
+Frame 728:
+Angle: 25.33
+Class: D
+
+Frame 729:
+Angle: 25.61
+Class: D
+
+Frame 730:
+Angle: 25.16
+Class: D
+
+Frame 731:
+Angle: 24.92
+Class: D
+
+Frame 732:
+Angle: 25.58
+Class: D
+
+Frame 733:
+Angle: 25.06
+Class: D
+
+Frame 734:
+Angle: 24.97
+Class: D
+
+Frame 735:
+Angle: 24.92
+Class: D
+
+Frame 736:
+Angle: 24.62
+Class: D
+
+Frame 737:
+Angle: 23.38
+Class: D
+
+Frame 738:
+Angle: 23.75
+Class: D
+
+Frame 739:
+Angle: 21.68
+Class: D
+
+Frame 740:
+Angle: 21.71
+Class: D
+
+Frame 741:
+Angle: 18.41
+Class: D
+
+Frame 742:
+Angle: 17.31
+Class: D
+
+Frame 743:
+Angle: 16.29
+Class: B
+
+Frame 744:
+Angle: 15.76
+Class: B
+
+Frame 745:
+Angle: 14.28
+Class: B
+
+Frame 746:
+Angle: 12.83
+Class: B
+
+Frame 747:
+Angle: 12.29
+Class: B
+
+Frame 748:
+Angle: 12.93
+Class: B
+
+Frame 749:
+Angle: 12.93
+Class: B
+
+Frame 750:
+Angle: 11.72
+Class: B
+
+Frame 751:
+Angle: 10.96
+Class: B
+
+Frame 752:
+Angle: 12.96
+Class: B
+
+Frame 753:
+Angle: 12.28
+Class: B
+
+Frame 754:
+Angle: 10.69
+Class: B
+
+Frame 755:
+Angle: 12.07
+Class: B
+
+Frame 756:
+Angle: 12.45
+Class: B
+
+Frame 757:
+Angle: 12.73
+Class: B
+
+Frame 758:
+Angle: 11.53
+Class: B
+
+Frame 759:
+Angle: 12.03
+Class: B
+
+Frame 760:
+Angle: 12.04
+Class: B
+
+Frame 761:
+Angle: 12.16
+Class: B
+
+Frame 762:
+Angle: 12.10
+Class: B
+
+Frame 763:
+Angle: 11.91
+Class: B
+
+Frame 764:
+Angle: 11.84
+Class: B
+
+Frame 765:
+Angle: 11.45
+Class: B
+
+Frame 766:
+Angle: 11.94
+Class: B
+
+Frame 767:
+Angle: 12.83
+Class: B
+
+Frame 768:
+Angle: 11.30
+Class: B
+
+Frame 769:
+Angle: 11.61
+Class: B
+
+Frame 770:
+Angle: 11.61
+Class: B
+
+Frame 771:
+Angle: 11.35
+Class: B
+
+Frame 772:
+Angle: 12.44
+Class: B
+
+Frame 773:
+Angle: 11.76
+Class: B
+
+Frame 774:
+Angle: 12.55
+Class: B
+
+Frame 775:
+Angle: 12.49
+Class: B
+
+Frame 776:
+Angle: 12.44
+Class: B
+
+Frame 777:
+Angle: 12.53
+Class: B
+
+Frame 778:
+Angle: 12.85
+Class: B
+
+Frame 779:
+Angle: 12.95
+Class: B
+
+Frame 780:
+Angle: 13.01
+Class: B
+
+Frame 781:
+Angle: 13.01
+Class: B
+
+Frame 782:
+Angle: 13.01
+Class: B
+
+Frame 783:
+Angle: 13.01
+Class: B
+
+Frame 784:
+Angle: 13.01
+Class: B
+
+Frame 785:
+Angle: 12.65
+Class: B
+
+Frame 786:
+Angle: 13.52
+Class: B
+
+Frame 787:
+Angle: 13.67
+Class: B
+
+Frame 788:
+Angle: 13.28
+Class: B
+
+Frame 789:
+Angle: 12.95
+Class: B
+
+Frame 790:
+Angle: 13.08
+Class: B
+
+Frame 791:
+Angle: 13.72
+Class: B
+
+Frame 792:
+Angle: 13.63
+Class: B
+
+Frame 793:
+Angle: 12.93
+Class: B
+
+Frame 794:
+Angle: 13.09
+Class: B
+
+Frame 795:
+Angle: 12.89
+Class: B
+
+Frame 796:
+Angle: 12.73
+Class: B
+
+Frame 797:
+Angle: 12.73
+Class: B
+
+Frame 798:
+Angle: 12.73
+Class: B
+
+Frame 799:
+Angle: 12.74
+Class: B
+
+Frame 800:
+Angle: 12.74
+Class: B
+
+Frame 801:
+Angle: 12.56
+Class: B
+
+Frame 802:
+Angle: 12.56
+Class: B
+
+Frame 803:
+Angle: 12.07
+Class: B
+
+Frame 804:
+Angle: 12.38
+Class: B
+
+Frame 805:
+Angle: 12.38
+Class: B
+
+Frame 806:
+Angle: 12.54
+Class: B
+
+Frame 807:
+Angle: 12.38
+Class: B
+
+Frame 808:
+Angle: 11.60
+Class: B
+
+Frame 809:
+Angle: 11.33
+Class: B
+
+Frame 810:
+Angle: 11.20
+Class: B
+
+Frame 811:
+Angle: 11.20
+Class: B
+
+Frame 812:
+Angle: 11.60
+Class: B
+
+Frame 813:
+Angle: 12.33
+Class: B
+
+Frame 814:
+Angle: 11.98
+Class: B
+
+Frame 815:
+Angle: 12.22
+Class: B
+
+Frame 816:
+Angle: 12.33
+Class: B
+
+Frame 817:
+Angle: 11.97
+Class: B
+
+Frame 818:
+Angle: 11.99
+Class: B
+
+Frame 819:
+Angle: 11.98
+Class: B
+
+Frame 820:
+Angle: 12.61
+Class: B
+
+Frame 821:
+Angle: 12.44
+Class: B
+
+Frame 822:
+Angle: 13.08
+Class: B
+
+Frame 823:
+Angle: 13.14
+Class: B
+
+Frame 824:
+Angle: 13.04
+Class: B
+
+Frame 825:
+Angle: 12.76
+Class: B
+
+Frame 826:
+Angle: 12.70
+Class: B
+
+Frame 827:
+Angle: 13.14
+Class: B
+
+Frame 828:
+Angle: 12.98
+Class: B
+
+Frame 829:
+Angle: 12.89
+Class: B
+
+Frame 830:
+Angle: 11.63
+Class: B
+
+Frame 831:
+Angle: 11.51
+Class: B
+
+Frame 832:
+Angle: 11.97
+Class: B
+
+Frame 833:
+Angle: 11.69
+Class: B
+
+Frame 834:
+Angle: 11.25
+Class: B
+
+Frame 835:
+Angle: 11.44
+Class: B
+
+Frame 836:
+Angle: 11.66
+Class: B
+
+Frame 837:
+Angle: 11.64
+Class: B
+
+Frame 838:
+Angle: 11.96
+Class: B
+
+Frame 839:
+Angle: 10.83
+Class: B
+
+Frame 840:
+Angle: 10.80
+Class: B
+
+Frame 841:
+Angle: 10.80
+Class: B
+
+Frame 842:
+Angle: 10.80
+Class: B
+
+Frame 843:
+Angle: 11.41
+Class: B
+
+Frame 844:
+Angle: 11.19
+Class: B
+
+Frame 845:
+Angle: 11.07
+Class: B
+
+Frame 846:
+Angle: 10.33
+Class: B
+
+Frame 847:
+Angle: 10.56
+Class: B
+
+Frame 848:
+Angle: 11.50
+Class: B
+
+Frame 849:
+Angle: 11.08
+Class: B
+
+Frame 850:
+Angle: 10.88
+Class: B
+
+Frame 851:
+Angle: 9.89
+Class: B
+
+Frame 852:
+Angle: 10.14
+Class: B
+
+Frame 853:
+Angle: 10.91
+Class: B
+
+Frame 854:
+Angle: 11.45
+Class: B
+
+Frame 855:
+Angle: 11.43
+Class: B
+
+Frame 856:
+Angle: 10.50
+Class: B
+
+Frame 857:
+Angle: 10.82
+Class: B
+
+Frame 858:
+Angle: 10.58
+Class: B
+
+Frame 859:
+Angle: 10.45
+Class: B
+
+Frame 860:
+Angle: 10.13
+Class: B
+
+Frame 861:
+Angle: 10.13
+Class: B
+
+Frame 862:
+Angle: 10.46
+Class: B
+
+Frame 863:
+Angle: 10.24
+Class: B
+
+Frame 864:
+Angle: 10.29
+Class: B
+
+Frame 865:
+Angle: 10.38
+Class: B
+
+Frame 866:
+Angle: 10.11
+Class: B
+
+Frame 867:
+Angle: 10.47
+Class: B
+
+Frame 868:
+Angle: 10.56
+Class: B
+
+Frame 869:
+Angle: 10.40
+Class: B
+
+Frame 870:
+Angle: 9.89
+Class: B
+
+Frame 871:
+Angle: 9.94
+Class: B
+
+Frame 872:
+Angle: 9.52
+Class: B
+
+Frame 873:
+Angle: 9.47
+Class: B
+
+Frame 874:
+Angle: 9.64
+Class: B
+
+Frame 875:
+Angle: 9.64
+Class: B
+
+Frame 876:
+Angle: 9.64
+Class: B
+
+Frame 877:
+Angle: 9.85
+Class: B
+
+Frame 878:
+Angle: 10.08
+Class: B
+
+Frame 879:
+Angle: 10.09
+Class: B
+
+Frame 880:
+Angle: 10.10
+Class: B
+
+Frame 881:
+Angle: 9.36
+Class: B
+
+Frame 882:
+Angle: 9.26
+Class: B
+
+Frame 883:
+Angle: 9.28
+Class: B
+
+Frame 884:
+Angle: 10.52
+Class: B
+
+Frame 885:
+Angle: 9.98
+Class: B
+
+Frame 886:
+Angle: 9.30
+Class: B
+
+Frame 887:
+Angle: 10.33
+Class: B
+
+Frame 888:
+Angle: 10.74
+Class: B
+
+Frame 889:
+Angle: 11.25
+Class: B
+
+Frame 890:
+Angle: 10.34
+Class: B
+
+Frame 891:
+Angle: 12.37
+Class: B
+
+Frame 892:
+Angle: 11.60
+Class: B
+
+Frame 893:
+Angle: 11.90
+Class: B
+
+Frame 894:
+Angle: 12.11
+Class: B
+
+Frame 895:
+Angle: 11.77
+Class: B
+
+Frame 896:
+Angle: 11.23
+Class: B
+
+Frame 897:
+Angle: 10.91
+Class: B
+
+Frame 898:
+Angle: 11.83
+Class: B
+
+Frame 899:
+Angle: 11.17
+Class: B
+
+Frame 900:
+Angle: 10.96
+Class: B
+
+Frame 901:
+Angle: 11.73
+Class: D
+
+Frame 902:
+Angle: 11.73
+Class: D
+
+Frame 903:
+Angle: 12.47
+Class: D
+
+Frame 904:
+Angle: 11.23
+Class: B
+
+Frame 905:
+Angle: 12.96
+Class: D
+
+Frame 906:
+Angle: 11.84
+Class: B
+
+Frame 907:
+Angle: 11.32
+Class: B
+
+Frame 908:
+Angle: 11.46
+Class: B
+
+Frame 909:
+Angle: 13.44
+Class: B
+
+Frame 910:
+Angle: 13.32
+Class: D
+
+Frame 911:
+Angle: 11.98
+Class: D
+
+Frame 912:
+Angle: 12.12
+Class: B
+
+Frame 913:
+Angle: 11.85
+Class: B
+
+Frame 914:
+Angle: 10.41
+Class: B
+
+Frame 915:
+Angle: 10.56
+Class: B
+
+Frame 916:
+Angle: 9.92
+Class: B
+
+Frame 917:
+Angle: 9.12
+Class: B
+
+Frame 918:
+Angle: 9.23
+Class: B
+
+Frame 919:
+Angle: 9.11
+Class: B
+
+Frame 920:
+Angle: 9.76
+Class: B
+
+Frame 921:
+Angle: 9.56
+Class: B
+
+Frame 922:
+Angle: 9.63
+Class: B
+
+Frame 923:
+Angle: 9.17
+Class: B
+
+Frame 924:
+Angle: 8.55
+Class: B
+
+Frame 925:
+Angle: 8.96
+Class: B
+
+Frame 926:
+Angle: 10.34
+Class: B
+
+Frame 927:
+Angle: 9.19
+Class: B
+
+Frame 928:
+Angle: 9.89
+Class: B
+
+Frame 929:
+Angle: 9.38
+Class: B
+
+Frame 930:
+Angle: 11.31
+Class: B
+
+Frame 931:
+Angle: 11.09
+Class: B
+
+Frame 932:
+Angle: 10.32
+Class: B
+
+Frame 933:
+Angle: 11.35
+Class: B
+
+Frame 934:
+Angle: 10.37
+Class: B
+
+Frame 935:
+Angle: 10.23
+Class: B
+
+Frame 936:
+Angle: 10.37
+Class: B
+
+Frame 937:
+Angle: 11.13
+Class: B
+
+Frame 938:
+Angle: 11.33
+Class: B
+
+Frame 939:
+Angle: 11.52
+Class: B
+
+Frame 940:
+Angle: 12.30
+Class: B
+
+Frame 941:
+Angle: 12.49
+Class: D
+
+Frame 942:
+Angle: 10.65
+Class: B
+
+Frame 943:
+Angle: 11.44
+Class: D
+
+Frame 944:
+Angle: 10.51
+Class: B
+
+Frame 945:
+Angle: 10.47
+Class: B
+
+Frame 946:
+Angle: 9.40
+Class: B
+
+Frame 947:
+Angle: 8.46
+Class: B
+
+Frame 948:
+Angle: 9.55
+Class: B
+
+Frame 949:
+Angle: 9.60
+Class: B
+
+Frame 950:
+Angle: 9.01
+Class: B
+
+Frame 951:
+Angle: 9.19
+Class: B
+
+Frame 952:
+Angle: 9.48
+Class: B
+
+Frame 953:
+Angle: 9.11
+Class: B
+
+Frame 954:
+Angle: 9.13
+Class: B
+
+Frame 955:
+Angle: 10.59
+Class: B
+
+Frame 956:
+Angle: 10.23
+Class: B
+
+Frame 957:
+Angle: 10.07
+Class: B
+
+Frame 958:
+Angle: 10.27
+Class: D
+
+Frame 959:
+Angle: 10.35
+Class: B
+
+Frame 960:
+Angle: 10.36
+Class: B
+
+Frame 961:
+Angle: 10.31
+Class: B
+
+Frame 962:
+Angle: 10.20
+Class: B
+
+Frame 963:
+Angle: 10.17
+Class: B
+
+Frame 964:
+Angle: 10.57
+Class: D
+
+Frame 965:
+Angle: 9.10
+Class: B
+
+Frame 966:
+Angle: 8.85
+Class: B
+
+Frame 967:
+Angle: 9.04
+Class: B
+
+Frame 968:
+Angle: 8.62
+Class: B
+
+Frame 969:
+Angle: 7.29
+Class: B
+
+Frame 970:
+Angle: 7.48
+Class: B
+
+Frame 971:
+Angle: 6.89
+Class: B
+
+Frame 972:
+Angle: 7.94
+Class: B
+
+Frame 973:
+Angle: 8.21
+Class: B
+
+Frame 974:
+Angle: 8.23
+Class: B
+
+Frame 975:
+Angle: 8.42
+Class: B
+
+Frame 976:
+Angle: 8.43
+Class: B
+
+Frame 977:
+Angle: 6.90
+Class: B
+
+Frame 978:
+Angle: 7.64
+Class: B
+
+Frame 979:
+Angle: 7.74
+Class: B
+
+Frame 980:
+Angle: 7.72
+Class: B
+
+Frame 981:
+Angle: 7.24
+Class: B
+
+Frame 982:
+Angle: 8.13
+Class: B
+
+Frame 983:
+Angle: 9.22
+Class: B
+
+Frame 984:
+Angle: 7.95
+Class: B
+
+Frame 985:
+Angle: 8.43
+Class: B
+
+Frame 986:
+Angle: 8.10
+Class: B
+
+Frame 987:
+Angle: 8.21
+Class: B
+
+Frame 988:
+Angle: 8.41
+Class: B
+
+Frame 989:
+Angle: 8.41
+Class: B
+
+Frame 990:
+Angle: 7.25
+Class: B
+
+Frame 991:
+Angle: 7.77
+Class: B
+
+Frame 992:
+Angle: 7.71
+Class: B
+
+Frame 993:
+Angle: 8.01
+Class: B
+
+Frame 994:
+Angle: 7.94
+Class: B
+
+Frame 995:
+Angle: 8.23
+Class: B
+
+Frame 996:
+Angle: 7.82
+Class: B
+
+Frame 997:
+Angle: 7.72
+Class: B
+
+Frame 998:
+Angle: 7.50
+Class: B
+
+Frame 999:
+Angle: 8.00
+Class: B
+
+Frame 1000:
+Angle: 7.31
+Class: B
+
+Frame 1001:
+Angle: 6.72
+Class: B
+
+Frame 1002:
+Angle: 6.47
+Class: B
+
+Frame 1003:
+Angle: 7.69
+Class: B
+
+Frame 1004:
+Angle: 6.81
+Class: A
+
+Frame 1005:
+Angle: 7.09
+Class: A
+
+Frame 1006:
+Angle: 7.19
+Class: A
+
+Frame 1007:
+Angle: 6.70
+Class: A
+
+Frame 1008:
+Angle: 6.84
+Class: A
+
+Frame 1009:
+Angle: 7.14
+Class: A
+
+Frame 1010:
+Angle: 6.67
+Class: A
+
+Frame 1011:
+Angle: 7.14
+Class: A
+
+Frame 1012:
+Angle: 7.09
+Class: A
+
+Frame 1013:
+Angle: 7.33
+Class: A
+
+Frame 1014:
+Angle: 6.55
+Class: A
+
+Frame 1015:
+Angle: 6.36
+Class: A
+
+Frame 1016:
+Angle: 6.56
+Class: A
+
+Frame 1017:
+Angle: 6.63
+Class: A
+
+Frame 1018:
+Angle: 6.63
+Class: A
+
+Frame 1019:
+Angle: 5.83
+Class: A
+
+Frame 1020:
+Angle: 5.82
+Class: A
+
+Frame 1021:
+Angle: 4.96
+Class: A
+
+Frame 1022:
+Angle: 4.44
+Class: A
+
+Frame 1023:
+Angle: 3.88
+Class: A
+
+Frame 1024:
+Angle: 4.10
+Class: A
+
+Frame 1025:
+Angle: 2.54
+Class: A
+
+Frame 1026:
+Angle: 2.78
+Class: A
+
+Frame 1027:
+Angle: 2.71
+Class: A
+
+Frame 1028:
+Angle: 2.60
+Class: A
+
+Frame 1029:
+Angle: 1.03
+Class: A
+
+Frame 1030:
+Angle: 1.22
+Class: A
+
+Frame 1031:
+Angle: 0.93
+Class: A
+
+Frame 1032:
+Angle: 0.83
+Class: A
+
+Frame 1033:
+Angle: 0.64
+Class: A
+
+Frame 1034:
+Angle: 0.76
+Class: A
+
+Frame 1035:
+Angle: 0.62
+Class: A
+
+Frame 1036:
+Angle: 0.43
+Class: A
+
+Frame 1037:
+Angle: 0.45
+Class: A
+
+Frame 1038:
+Angle: 0.77
+Class: A
+
+Frame 1039:
+Angle: 2.92
+Class: A
+
+Frame 1040:
+Angle: 1.84
+Class: A
+
+Frame 1041:
+Angle: 2.31
+Class: A
+
+Frame 1042:
+Angle: 3.44
+Class: A
+
+Frame 1043:
+Angle: 3.67
+Class: A
+
+Frame 1044:
+Angle: 4.14
+Class: A
+
+Frame 1045:
+Angle: 3.63
+Class: A
+
+Frame 1046:
+Angle: 4.88
+Class: A
+
+Frame 1047:
+Angle: 3.92
+Class: A
+
+Frame 1048:
+Angle: 3.97
+Class: A
+
+Frame 1049:
+Angle: 5.57
+Class: A
+
+Frame 1050:
+Angle: 5.82
+Class: A
+
+Frame 1051:
+Angle: 5.93
+Class: A
+
+Frame 1052:
+Angle: 6.56
+Class: A
+
+Frame 1053:
+Angle: 5.35
+Class: A
+
+Frame 1054:
+Angle: 6.46
+Class: A
+
+Frame 1055:
+Angle: 6.50
+Class: A
+
+Frame 1056:
+Angle: 5.76
+Class: A
+
+Frame 1057:
+Angle: 5.91
+Class: A
+
+Frame 1058:
+Angle: 6.37
+Class: A
+
+Frame 1059:
+Angle: 7.90
+Class: A
+
+Frame 1060:
+Angle: 8.05
+Class: A
+
+Frame 0:
+Angle: 88.09
+Class: B
+
+Frame 1:
+Angle: 80.71
+Class: B
+
+Frame 2:
+Angle: 76.64
+Class: B
+
+Frame 3:
+Angle: 87.69
+Class: B
+
+Frame 4:
+Angle: 85.88
+Class: B
+
+Frame 5:
+Angle: 80.46
+Class: B
+
+Frame 6:
+Angle: 83.24
+Class: B
+
+Frame 7:
+Angle: 83.55
+Class: B
+
+Frame 8:
+Angle: 83.41
+Class: B
+
+Frame 9:
+Angle: 80.17
+Class: B
+
+Frame 10:
+Angle: 77.60
+Class: B
+
+Frame 11:
+Angle: 78.81
+Class: B
+
+Frame 12:
+Angle: 80.02
+Class: B
+
+Frame 13:
+Angle: 85.17
+Class: B
+
+Frame 14:
+Angle: 89.30
+Class: B
+
+Frame 15:
+Angle: 82.53
+Class: B
+
+Frame 16:
+Angle: 84.18
+Class: B
+
+Frame 17:
+Angle: 84.18
+Class: B
+
+Frame 18:
+Angle: 84.18
+Class: B
+
+Frame 19:
+Angle: 84.26
+Class: B
+
+Frame 20:
+Angle: 85.44
+Class: B
+
+Frame 21:
+Angle: 84.91
+Class: B
+
+Frame 22:
+Angle: 86.89
+Class: B
+
+Frame 23:
+Angle: 87.75
+Class: B
+
+Frame 24:
+Angle: 41.82
+Class: B
+
+Frame 25:
+Angle: 39.48
+Class: B
+
+Frame 26:
+Angle: 39.17
+Class: B
+
+Frame 27:
+Angle: 39.68
+Class: B
+
+Frame 28:
+Angle: 38.99
+Class: B
+
+Frame 29:
+Angle: 39.60
+Class: B
+
+Frame 30:
+Angle: 37.46
+Class: B
+
+Frame 31:
+Angle: 37.53
+Class: B
+
+Frame 32:
+Angle: 37.94
+Class: B
+
+Frame 33:
+Angle: 37.10
+Class: B
+
+Frame 34:
+Angle: 35.73
+Class: B
+
+Frame 35:
+Angle: 36.02
+Class: B
+
+Frame 36:
+Angle: 36.02
+Class: B
+
+Frame 37:
+Angle: 36.28
+Class: B
+
+Frame 38:
+Angle: 38.71
+Class: B
+
+Frame 39:
+Angle: 37.38
+Class: B
+
+Frame 40:
+Angle: 34.57
+Class: B
+
+Frame 41:
+Angle: 34.30
+Class: B
+
+Frame 42:
+Angle: 35.02
+Class: B
+
+Frame 43:
+Angle: 32.93
+Class: B
+
+Frame 44:
+Angle: 32.92
+Class: B
+
+Frame 45:
+Angle: 32.90
+Class: B
+
+Frame 46:
+Angle: 33.30
+Class: B
+
+Frame 47:
+Angle: 33.30
+Class: B
+
+Frame 48:
+Angle: 33.19
+Class: B
+
+Frame 49:
+Angle: 32.92
+Class: B
+
+Frame 50:
+Angle: 26.33
+Class: B
+
+Frame 51:
+Angle: 24.83
+Class: B
+
+Frame 52:
+Angle: 25.71
+Class: B
+
+Frame 53:
+Angle: 26.22
+Class: B
+
+Frame 54:
+Angle: 26.17
+Class: B
+
+Frame 55:
+Angle: 26.17
+Class: B
+
+Frame 56:
+Angle: 26.79
+Class: B
+
+Frame 57:
+Angle: 22.45
+Class: B
+
+Frame 58:
+Angle: 26.83
+Class: B
+
+Frame 59:
+Angle: 26.22
+Class: B
+
+Frame 60:
+Angle: 21.88
+Class: B
+
+Frame 61:
+Angle: 25.54
+Class: B
+
+Frame 62:
+Angle: 26.21
+Class: B
+
+Frame 63:
+Angle: 22.55
+Class: B
+
+Frame 64:
+Angle: 23.63
+Class: B
+
+Frame 65:
+Angle: 22.55
+Class: B
+
+Frame 66:
+Angle: 17.63
+Class: B
+
+Frame 67:
+Angle: 17.05
+Class: B
+
+Frame 68:
+Angle: 21.34
+Class: B
+
+Frame 69:
+Angle: 21.85
+Class: B
+
+Frame 70:
+Angle: 16.69
+Class: B
+
+Frame 71:
+Angle: 17.65
+Class: B
+
+Frame 72:
+Angle: 18.57
+Class: B
+
+Frame 73:
+Angle: 18.63
+Class: B
+
+Frame 74:
+Angle: 18.49
+Class: B
+
+Frame 75:
+Angle: 18.57
+Class: B
+
+Frame 76:
+Angle: 17.58
+Class: B
+
+Frame 77:
+Angle: 13.51
+Class: B
+
+Frame 78:
+Angle: 13.67
+Class: B
+
+Frame 79:
+Angle: 13.05
+Class: B
+
+Frame 80:
+Angle: 11.47
+Class: B
+
+Frame 81:
+Angle: 14.28
+Class: B
+
+Frame 82:
+Angle: 12.78
+Class: B
+
+Frame 83:
+Angle: 11.64
+Class: B
+
+Frame 84:
+Angle: 11.80
+Class: D
+
+Frame 85:
+Angle: 13.19
+Class: B
+
+Frame 86:
+Angle: 11.20
+Class: D
+
+Frame 87:
+Angle: 11.12
+Class: B
+
+Frame 88:
+Angle: 12.48
+Class: D
+
+Frame 89:
+Angle: 10.89
+Class: D
+
+Frame 90:
+Angle: 11.36
+Class: D
+
+Frame 91:
+Angle: 12.44
+Class: D
+
+Frame 92:
+Angle: 12.62
+Class: D
+
+Frame 93:
+Angle: 10.94
+Class: D
+
+Frame 94:
+Angle: 10.56
+Class: D
+
+Frame 95:
+Angle: 10.98
+Class: D
+
+Frame 96:
+Angle: 11.30
+Class: D
+
+Frame 97:
+Angle: 9.80
+Class: A
+
+Frame 98:
+Angle: 9.00
+Class: A
+
+Frame 99:
+Angle: 9.36
+Class: A
+
+Frame 100:
+Angle: 9.43
+Class: A
+
+Frame 101:
+Angle: 9.46
+Class: A
+
+Frame 102:
+Angle: 9.96
+Class: A
+
+Frame 103:
+Angle: 9.87
+Class: C
+
+Frame 104:
+Angle: 9.65
+Class: A
+
+Frame 105:
+Angle: 9.07
+Class: A
+
+Frame 106:
+Angle: 9.46
+Class: C
+
+Frame 107:
+Angle: 9.25
+Class: A
+
+Frame 108:
+Angle: 9.55
+Class: C
+
+Frame 109:
+Angle: 8.18
+Class: C
+
+Frame 110:
+Angle: 9.90
+Class: C
+
+Frame 111:
+Angle: 8.36
+Class: C
+
+Frame 112:
+Angle: 7.56
+Class: C
+
+Frame 113:
+Angle: 7.87
+Class: C
+
+Frame 114:
+Angle: 7.96
+Class: C
+
+Frame 115:
+Angle: 7.49
+Class: C
+
+Frame 116:
+Angle: 7.85
+Class: C
+
+Frame 117:
+Angle: 7.87
+Class: C
+
+Frame 118:
+Angle: 7.87
+Class: C
+
+Frame 119:
+Angle: 7.01
+Class: C
+
+Frame 120:
+Angle: 7.58
+Class: C
+
+Frame 121:
+Angle: 7.68
+Class: C
+
+Frame 122:
+Angle: 7.27
+Class: C
+
+Frame 123:
+Angle: 7.08
+Class: C
+
+Frame 124:
+Angle: 7.90
+Class: C
+
+Frame 125:
+Angle: 8.99
+Class: C
+
+Frame 126:
+Angle: 8.14
+Class: C
+
+Frame 127:
+Angle: 6.82
+Class: C
+
+Frame 128:
+Angle: 7.49
+Class: C
+
+Frame 129:
+Angle: 5.86
+Class: C
+
+Frame 130:
+Angle: 5.98
+Class: C
+
+Frame 131:
+Angle: 6.53
+Class: C
+
+Frame 132:
+Angle: 6.44
+Class: C
+
+Frame 133:
+Angle: 6.66
+Class: C
+
+Frame 134:
+Angle: 7.01
+Class: C
+
+Frame 135:
+Angle: 7.01
+Class: C
+
+Frame 136:
+Angle: 6.18
+Class: C
+
+Frame 137:
+Angle: 7.38
+Class: C
+
+Frame 138:
+Angle: 6.56
+Class: C
+
+Frame 139:
+Angle: 2.86
+Class: C
+
+Frame 140:
+Angle: 3.59
+Class: C
+
+Frame 141:
+Angle: 4.52
+Class: C
+
+Frame 142:
+Angle: 3.97
+Class: C
+
+Frame 143:
+Angle: 3.55
+Class: C
+
+Frame 144:
+Angle: 3.39
+Class: C
+
+Frame 145:
+Angle: 3.62
+Class: C
+
+Frame 146:
+Angle: 4.53
+Class: C
+
+Frame 147:
+Angle: 3.77
+Class: C
+
+Frame 148:
+Angle: 3.26
+Class: C
+
+Frame 149:
+Angle: 3.41
+Class: C
+
+Frame 150:
+Angle: 3.15
+Class: C
+
+Frame 151:
+Angle: 3.41
+Class: C
+
+Frame 152:
+Angle: 3.72
+Class: C
+
+Frame 153:
+Angle: 3.78
+Class: C
+
+Frame 154:
+Angle: 3.50
+Class: C
+
+Frame 155:
+Angle: 3.78
+Class: C
+
+Frame 156:
+Angle: 2.49
+Class: C
+
+Frame 157:
+Angle: 2.51
+Class: C
+
+Frame 158:
+Angle: 1.74
+Class: C
+
+Frame 159:
+Angle: 1.76
+Class: C
+
+Frame 160:
+Angle: 1.74
+Class: C
+
+Frame 161:
+Angle: 1.72
+Class: C
+
+Frame 162:
+Angle: 2.51
+Class: C
+
+Frame 163:
+Angle: 2.20
+Class: C
+
+Frame 164:
+Angle: 2.10
+Class: C
+
+Frame 165:
+Angle: 2.34
+Class: C
+
+Frame 166:
+Angle: 1.44
+Class: C
+
+Frame 167:
+Angle: 2.26
+Class: C
+
+Frame 168:
+Angle: 2.26
+Class: C
+
+Frame 169:
+Angle: 2.51
+Class: C
+
+Frame 170:
+Angle: 2.26
+Class: C
+
+Frame 171:
+Angle: 2.47
+Class: C
+
+Frame 172:
+Angle: 2.68
+Class: C
+
+Frame 173:
+Angle: 0.14
+Class: B
+
+Frame 174:
+Angle: 3.17
+Class: C
+
+Frame 175:
+Angle: 0.73
+Class: B
+
+Frame 176:
+Angle: 0.38
+Class: B
+
+Frame 177:
+Angle: 0.12
+Class: C
+
+Frame 178:
+Angle: 1.16
+Class: B
+
+Frame 179:
+Angle: 0.95
+Class: B
+
+Frame 180:
+Angle: 0.12
+Class: C
+
+Frame 181:
+Angle: 0.18
+Class: C
+
+Frame 182:
+Angle: 1.30
+Class: B
+
+Frame 183:
+Angle: 0.61
+Class: B
+
+Frame 184:
+Angle: 1.33
+Class: B
+
+Frame 185:
+Angle: 1.33
+Class: B
+
+Frame 186:
+Angle: 0.52
+Class: B
+
+Frame 187:
+Angle: 0.90
+Class: B
+
+Frame 188:
+Angle: 1.57
+Class: B
+
+Frame 189:
+Angle: 1.24
+Class: B
+
+Frame 190:
+Angle: 0.88
+Class: B
+
+Frame 191:
+Angle: 1.18
+Class: B
+
+Frame 192:
+Angle: 4.91
+Class: B
+
+Frame 193:
+Angle: 4.73
+Class: B
+
+Frame 194:
+Angle: 4.85
+Class: B
+
+Frame 195:
+Angle: 4.55
+Class: B
+
+Frame 196:
+Angle: 3.89
+Class: B
+
+Frame 197:
+Angle: 6.02
+Class: B
+
+Frame 198:
+Angle: 5.73
+Class: B
+
+Frame 199:
+Angle: 5.91
+Class: B
+
+Frame 200:
+Angle: 5.54
+Class: B
+
+Frame 201:
+Angle: 6.22
+Class: B
+
+Frame 202:
+Angle: 5.59
+Class: B
+
+Frame 203:
+Angle: 6.38
+Class: B
+
+Frame 204:
+Angle: 6.32
+Class: B
+
+Frame 205:
+Angle: 6.63
+Class: B
+
+Frame 206:
+Angle: 6.80
+Class: B
+
+Frame 207:
+Angle: 6.89
+Class: B
+
+Frame 208:
+Angle: 8.67
+Class: B
+
+Frame 209:
+Angle: 8.03
+Class: B
+
+Frame 210:
+Angle: 8.35
+Class: B
+
+Frame 211:
+Angle: 8.16
+Class: B
+
+Frame 212:
+Angle: 8.63
+Class: B
+
+Frame 213:
+Angle: 8.34
+Class: B
+
+Frame 214:
+Angle: 8.69
+Class: B
+
+Frame 215:
+Angle: 8.16
+Class: B
+
+Frame 216:
+Angle: 8.21
+Class: B
+
+Frame 217:
+Angle: 7.38
+Class: B
+
+Frame 218:
+Angle: 7.08
+Class: B
+
+Frame 219:
+Angle: 8.46
+Class: B
+
+Frame 220:
+Angle: 8.10
+Class: B
+
+Frame 221:
+Angle: 8.08
+Class: B
+
+Frame 222:
+Angle: 8.66
+Class: B
+
+Frame 223:
+Angle: 7.92
+Class: B
+
+Frame 224:
+Angle: 7.80
+Class: B
+
+Frame 225:
+Angle: 7.63
+Class: B
+
+Frame 226:
+Angle: 7.72
+Class: B
+
+Frame 227:
+Angle: 7.81
+Class: B
+
+Frame 228:
+Angle: 9.11
+Class: B
+
+Frame 229:
+Angle: 8.80
+Class: B
+
+Frame 230:
+Angle: 8.63
+Class: B
+
+Frame 231:
+Angle: 8.49
+Class: B
+
+Frame 232:
+Angle: 8.62
+Class: B
+
+Frame 233:
+Angle: 8.59
+Class: B
+
+Frame 234:
+Angle: 8.92
+Class: B
+
+Frame 235:
+Angle: 9.35
+Class: B
+
+Frame 236:
+Angle: 10.27
+Class: B
+
+Frame 237:
+Angle: 9.43
+Class: B
+
+Frame 238:
+Angle: 8.85
+Class: B
+
+Frame 239:
+Angle: 9.94
+Class: B
+
+Frame 240:
+Angle: 10.58
+Class: B
+
+Frame 241:
+Angle: 10.48
+Class: B
+
+Frame 242:
+Angle: 10.63
+Class: B
+
+Frame 243:
+Angle: 10.05
+Class: B
+
+Frame 244:
+Angle: 10.73
+Class: B
+
+Frame 245:
+Angle: 9.88
+Class: B
+
+Frame 246:
+Angle: 10.79
+Class: B
+
+Frame 247:
+Angle: 10.98
+Class: B
+
+Frame 248:
+Angle: 10.51
+Class: B
+
+Frame 249:
+Angle: 10.28
+Class: B
+
+Frame 250:
+Angle: 10.50
+Class: B
+
+Frame 251:
+Angle: 10.53
+Class: B
+
+Frame 252:
+Angle: 10.73
+Class: B
+
+Frame 253:
+Angle: 10.34
+Class: B
+
+Frame 254:
+Angle: 10.42
+Class: B
+
+Frame 255:
+Angle: 10.71
+Class: B
+
+Frame 256:
+Angle: 10.40
+Class: B
+
+Frame 257:
+Angle: 10.21
+Class: B
+
+Frame 258:
+Angle: 10.71
+Class: B
+
+Frame 259:
+Angle: 10.21
+Class: B
+
+Frame 260:
+Angle: 9.82
+Class: B
+
+Frame 261:
+Angle: 10.59
+Class: B
+
+Frame 262:
+Angle: 10.26
+Class: B
+
+Frame 263:
+Angle: 11.03
+Class: B
+
+Frame 264:
+Angle: 10.63
+Class: B
+
+Frame 265:
+Angle: 10.59
+Class: B
+
+Frame 266:
+Angle: 10.54
+Class: B
+
+Frame 267:
+Angle: 11.17
+Class: B
+
+Frame 268:
+Angle: 10.32
+Class: B
+
+Frame 269:
+Angle: 11.74
+Class: B
+
+Frame 270:
+Angle: 10.89
+Class: B
+
+Frame 271:
+Angle: 11.72
+Class: B
+
+Frame 272:
+Angle: 10.26
+Class: B
+
+Frame 273:
+Angle: 11.77
+Class: B
+
+Frame 274:
+Angle: 11.43
+Class: B
+
+Frame 275:
+Angle: 11.08
+Class: B
+
+Frame 276:
+Angle: 12.59
+Class: B
+
+Frame 277:
+Angle: 11.76
+Class: B
+
+Frame 278:
+Angle: 11.29
+Class: B
+
+Frame 279:
+Angle: 12.05
+Class: B
+
+Frame 280:
+Angle: 11.65
+Class: B
+
+Frame 281:
+Angle: 12.29
+Class: B
+
+Frame 282:
+Angle: 12.49
+Class: B
+
+Frame 283:
+Angle: 12.34
+Class: B
+
+Frame 284:
+Angle: 12.85
+Class: B
+
+Frame 285:
+Angle: 13.20
+Class: B
+
+Frame 286:
+Angle: 15.41
+Class: B
+
+Frame 287:
+Angle: 14.14
+Class: B
+
+Frame 288:
+Angle: 12.56
+Class: B
+
+Frame 289:
+Angle: 12.64
+Class: B
+
+Frame 290:
+Angle: 12.64
+Class: B
+
+Frame 291:
+Angle: 14.52
+Class: B
+
+Frame 292:
+Angle: 12.08
+Class: B
+
+Frame 293:
+Angle: 13.69
+Class: B
+
+Frame 294:
+Angle: 12.28
+Class: B
+
+Frame 295:
+Angle: 13.57
+Class: B
+
+Frame 296:
+Angle: 13.60
+Class: B
+
+Frame 297:
+Angle: 13.40
+Class: B
+
+Frame 298:
+Angle: 14.49
+Class: B
+
+Frame 299:
+Angle: 13.19
+Class: B
+
+Frame 300:
+Angle: 13.84
+Class: B
+
+Frame 301:
+Angle: 14.78
+Class: B
+
+Frame 302:
+Angle: 13.97
+Class: B
+
+Frame 303:
+Angle: 13.55
+Class: B
+
+Frame 304:
+Angle: 13.08
+Class: B
+
+Frame 305:
+Angle: 13.57
+Class: B
+
+Frame 306:
+Angle: 15.01
+Class: B
+
+Frame 307:
+Angle: 14.08
+Class: B
+
+Frame 308:
+Angle: 13.29
+Class: B
+
+Frame 309:
+Angle: 14.29
+Class: B
+
+Frame 310:
+Angle: 14.33
+Class: B
+
+Frame 311:
+Angle: 14.55
+Class: B
+
+Frame 312:
+Angle: 13.98
+Class: B
+
+Frame 313:
+Angle: 14.08
+Class: B
+
+Frame 314:
+Angle: 13.16
+Class: B
+
+Frame 315:
+Angle: 11.92
+Class: B
+
+Frame 316:
+Angle: 12.28
+Class: B
+
+Frame 317:
+Angle: 12.21
+Class: B
+
+Frame 318:
+Angle: 12.81
+Class: B
+
+Frame 319:
+Angle: 12.07
+Class: B
+
+Frame 320:
+Angle: 12.39
+Class: B
+
+Frame 321:
+Angle: 12.05
+Class: B
+
+Frame 322:
+Angle: 12.06
+Class: B
+
+Frame 323:
+Angle: 11.51
+Class: B
+
+Frame 324:
+Angle: 12.30
+Class: B
+
+Frame 325:
+Angle: 11.88
+Class: B
+
+Frame 326:
+Angle: 12.10
+Class: B
+
+Frame 327:
+Angle: 11.09
+Class: B
+
+Frame 328:
+Angle: 11.15
+Class: B
+
+Frame 329:
+Angle: 10.31
+Class: B
+
+Frame 330:
+Angle: 11.20
+Class: B
+
+Frame 331:
+Angle: 10.46
+Class: B
+
+Frame 332:
+Angle: 11.02
+Class: B
+
+Frame 333:
+Angle: 10.93
+Class: B
+
+Frame 334:
+Angle: 10.37
+Class: B
+
+Frame 335:
+Angle: 10.48
+Class: B
+
+Frame 336:
+Angle: 10.26
+Class: B
+
+Frame 337:
+Angle: 9.95
+Class: B
+
+Frame 338:
+Angle: 10.26
+Class: B
+
+Frame 339:
+Angle: 10.21
+Class: B
+
+Frame 340:
+Angle: 9.67
+Class: B
+
+Frame 341:
+Angle: 9.43
+Class: B
+
+Frame 342:
+Angle: 9.21
+Class: B
+
+Frame 343:
+Angle: 64.80
+Class: B
+
+Frame 344:
+Angle: 63.97
+Class: B
+
+Frame 345:
+Angle: 7.64
+Class: B
+
+Frame 346:
+Angle: 63.54
+Class: B
+
+Frame 347:
+Angle: 65.17
+Class: B
+
+Frame 348:
+Angle: 63.84
+Class: B
+
+Frame 349:
+Angle: 63.89
+Class: B
+
+Frame 350:
+Angle: 63.65
+Class: B
+
+Frame 351:
+Angle: 62.71
+Class: B
+
+Frame 352:
+Angle: 61.50
+Class: B
+
+Frame 353:
+Angle: 61.13
+Class: B
+
+Frame 354:
+Angle: 59.44
+Class: B
+
+Frame 355:
+Angle: 59.91
+Class: B
+
+Frame 356:
+Angle: 58.15
+Class: B
+
+Frame 357:
+Angle: 57.80
+Class: B
+
+Frame 358:
+Angle: 56.77
+Class: B
+
+Frame 359:
+Angle: 57.62
+Class: B
+
+Frame 360:
+Angle: 56.41
+Class: B
+
+Frame 361:
+Angle: 54.91
+Class: B
+
+Frame 362:
+Angle: 55.76
+Class: B
+
+Frame 363:
+Angle: 55.85
+Class: B
+
+Frame 364:
+Angle: 57.17
+Class: B
+
+Frame 365:
+Angle: 52.41
+Class: B
+
+Frame 366:
+Angle: 51.97
+Class: B
+
+Frame 367:
+Angle: 49.06
+Class: B
+
+Frame 368:
+Angle: 51.48
+Class: B
+
+Frame 369:
+Angle: 51.39
+Class: B
+
+Frame 370:
+Angle: 51.19
+Class: B
+
+Frame 371:
+Angle: 51.12
+Class: B
+
+Frame 372:
+Angle: 48.98
+Class: B
+
+Frame 373:
+Angle: 49.14
+Class: B
+
+Frame 374:
+Angle: 49.54
+Class: B
+
+Frame 375:
+Angle: 45.21
+Class: B
+
+Frame 376:
+Angle: 49.06
+Class: B
+
+Frame 377:
+Angle: 44.84
+Class: B
+
+Frame 378:
+Angle: 42.52
+Class: B
+
+Frame 379:
+Angle: 42.65
+Class: B
+
+Frame 380:
+Angle: 43.16
+Class: B
+
+Frame 381:
+Angle: 40.97
+Class: D
+
+Frame 382:
+Angle: 41.50
+Class: B
+
+Frame 383:
+Angle: 38.38
+Class: D
+
+Frame 384:
+Angle: 40.57
+Class: B
+
+Frame 385:
+Angle: 42.16
+Class: D
+
+Frame 386:
+Angle: 42.20
+Class: D
+
+Frame 387:
+Angle: 40.63
+Class: D
+
+Frame 388:
+Angle: 39.14
+Class: D
+
+Frame 389:
+Angle: 41.44
+Class: B
+
+Frame 390:
+Angle: 39.14
+Class: D
+
+Frame 391:
+Angle: 37.71
+Class: D
+
+Frame 392:
+Angle: 35.73
+Class: D
+
+Frame 393:
+Angle: 35.72
+Class: D
+
+Frame 394:
+Angle: 35.57
+Class: D
+
+Frame 395:
+Angle: 33.23
+Class: D
+
+Frame 396:
+Angle: 34.46
+Class: B
+
+Frame 397:
+Angle: 34.40
+Class: B
+
+Frame 398:
+Angle: 36.47
+Class: B
+
+Frame 399:
+Angle: 32.99
+Class: B
+
+Frame 400:
+Angle: 32.99
+Class: B
+
+Frame 401:
+Angle: 33.00
+Class: B
+
+Frame 402:
+Angle: 31.08
+Class: D
+
+Frame 403:
+Angle: 32.44
+Class: B
+
+Frame 404:
+Angle: 32.31
+Class: B
+
+Frame 405:
+Angle: 30.51
+Class: D
+
+Frame 406:
+Angle: 30.75
+Class: D
+
+Frame 407:
+Angle: 30.75
+Class: D
+
+Frame 408:
+Angle: 30.83
+Class: D
+
+Frame 409:
+Angle: 29.94
+Class: D
+
+Frame 410:
+Angle: 30.98
+Class: D
+
+Frame 411:
+Angle: 28.90
+Class: D
+
+Frame 412:
+Angle: 28.78
+Class: D
+
+Frame 413:
+Angle: 27.64
+Class: D
+
+Frame 414:
+Angle: 27.57
+Class: D
+
+Frame 415:
+Angle: 28.33
+Class: D
+
+Frame 416:
+Angle: 27.40
+Class: D
+
+Frame 417:
+Angle: 27.96
+Class: D
+
+Frame 418:
+Angle: 28.10
+Class: D
+
+Frame 419:
+Angle: 26.53
+Class: D
+
+Frame 420:
+Angle: 26.45
+Class: D
+
+Frame 421:
+Angle: 26.45
+Class: D
+
+Frame 422:
+Angle: 26.45
+Class: D
+
+Frame 423:
+Angle: 25.45
+Class: D
+
+Frame 424:
+Angle: 25.85
+Class: D
+
+Frame 425:
+Angle: 25.12
+Class: D
+
+Frame 426:
+Angle: 24.92
+Class: D
+
+Frame 427:
+Angle: 24.68
+Class: D
+
+Frame 428:
+Angle: 24.56
+Class: D
+
+Frame 429:
+Angle: 26.05
+Class: D
+
+Frame 430:
+Angle: 26.10
+Class: D
+
+Frame 431:
+Angle: 26.08
+Class: D
+
+Frame 432:
+Angle: 25.82
+Class: D
+
+Frame 433:
+Angle: 26.23
+Class: D
+
+Frame 434:
+Angle: 25.61
+Class: D
+
+Frame 435:
+Angle: 25.61
+Class: D
+
+Frame 436:
+Angle: 25.98
+Class: D
+
+Frame 437:
+Angle: 25.94
+Class: D
+
+Frame 438:
+Angle: 25.65
+Class: D
+
+Frame 439:
+Angle: 26.08
+Class: D
+
+Frame 440:
+Angle: 25.82
+Class: D
+
+Frame 441:
+Angle: 25.41
+Class: D
+
+Frame 442:
+Angle: 25.15
+Class: D
+
+Frame 443:
+Angle: 25.23
+Class: D
+
+Frame 444:
+Angle: 24.96
+Class: D
+
+Frame 445:
+Angle: 24.86
+Class: D
+
+Frame 446:
+Angle: 25.44
+Class: D
+
+Frame 447:
+Angle: 21.76
+Class: D
+
+Frame 448:
+Angle: 20.17
+Class: D
+
+Frame 449:
+Angle: 18.44
+Class: B
+
+Frame 450:
+Angle: 16.88
+Class: B
+
+Frame 451:
+Angle: 16.39
+Class: B
+
+Frame 452:
+Angle: 15.05
+Class: B
+
+Frame 453:
+Angle: 12.92
+Class: B
+
+Frame 454:
+Angle: 11.15
+Class: B
+
+Frame 455:
+Angle: 11.57
+Class: B
+
+Frame 456:
+Angle: 10.67
+Class: B
+
+Frame 457:
+Angle: 9.47
+Class: B
+
+Frame 458:
+Angle: 9.72
+Class: B
+
+Frame 459:
+Angle: 10.06
+Class: B
+
+Frame 460:
+Angle: 10.06
+Class: B
+
+Frame 461:
+Angle: 10.18
+Class: B
+
+Frame 462:
+Angle: 9.59
+Class: B
+
+Frame 463:
+Angle: 9.95
+Class: B
+
+Frame 464:
+Angle: 8.53
+Class: B
+
+Frame 465:
+Angle: 8.86
+Class: B
+
+Frame 466:
+Angle: 9.15
+Class: B
+
+Frame 467:
+Angle: 9.24
+Class: B
+
+Frame 468:
+Angle: 8.97
+Class: B
+
+Frame 469:
+Angle: 9.20
+Class: B
+
+Frame 470:
+Angle: 9.08
+Class: B
+
+Frame 471:
+Angle: 9.49
+Class: B
+
+Frame 472:
+Angle: 10.05
+Class: B
+
+Frame 473:
+Angle: 10.05
+Class: B
+
+Frame 474:
+Angle: 9.90
+Class: B
+
+Frame 475:
+Angle: 10.54
+Class: B
+
+Frame 476:
+Angle: 10.83
+Class: B
+
+Frame 477:
+Angle: 10.39
+Class: B
+
+Frame 478:
+Angle: 10.39
+Class: B
+
+Frame 479:
+Angle: 10.08
+Class: B
+
+Frame 480:
+Angle: 10.85
+Class: B
+
+Frame 481:
+Angle: 10.59
+Class: B
+
+Frame 482:
+Angle: 10.65
+Class: B
+
+Frame 483:
+Angle: 10.63
+Class: B
+
+Frame 484:
+Angle: 10.23
+Class: B
+
+Frame 485:
+Angle: 10.36
+Class: B
+
+Frame 486:
+Angle: 10.30
+Class: B
+
+Frame 487:
+Angle: 10.17
+Class: B
+
+Frame 488:
+Angle: 10.50
+Class: B
+
+Frame 489:
+Angle: 10.53
+Class: B
+
+Frame 490:
+Angle: 10.74
+Class: B
+
+Frame 491:
+Angle: 10.44
+Class: B
+
+Frame 492:
+Angle: 10.61
+Class: B
+
+Frame 493:
+Angle: 10.26
+Class: B
+
+Frame 494:
+Angle: 10.38
+Class: B
+
+Frame 495:
+Angle: 11.07
+Class: B
+
+Frame 496:
+Angle: 10.73
+Class: B
+
+Frame 497:
+Angle: 10.54
+Class: B
+
+Frame 498:
+Angle: 10.96
+Class: B
+
+Frame 499:
+Angle: 10.96
+Class: B
+
+Frame 500:
+Angle: 9.18
+Class: B
+
+Frame 501:
+Angle: 9.45
+Class: B
+
+Frame 502:
+Angle: 9.17
+Class: B
+
+Frame 503:
+Angle: 9.53
+Class: B
+
+Frame 504:
+Angle: 9.42
+Class: B
+
+Frame 505:
+Angle: 9.49
+Class: B
+
+Frame 506:
+Angle: 8.89
+Class: B
+
+Frame 507:
+Angle: 9.46
+Class: B
+
+Frame 508:
+Angle: 9.42
+Class: B
+
+Frame 509:
+Angle: 9.65
+Class: B
+
+Frame 510:
+Angle: 9.49
+Class: B
+
+Frame 511:
+Angle: 9.39
+Class: B
+
+Frame 512:
+Angle: 9.51
+Class: B
+
+Frame 513:
+Angle: 9.82
+Class: B
+
+Frame 514:
+Angle: 8.61
+Class: B
+
+Frame 515:
+Angle: 8.63
+Class: B
+
+Frame 516:
+Angle: 9.29
+Class: B
+
+Frame 517:
+Angle: 9.29
+Class: B
+
+Frame 518:
+Angle: 9.97
+Class: B
+
+Frame 519:
+Angle: 9.82
+Class: B
+
+Frame 520:
+Angle: 9.83
+Class: B
+
+Frame 521:
+Angle: 9.09
+Class: B
+
+Frame 522:
+Angle: 9.00
+Class: B
+
+Frame 523:
+Angle: 8.92
+Class: B
+
+Frame 524:
+Angle: 8.26
+Class: B
+
+Frame 525:
+Angle: 9.20
+Class: B
+
+Frame 526:
+Angle: 8.97
+Class: B
+
+Frame 527:
+Angle: 9.04
+Class: B
+
+Frame 528:
+Angle: 9.13
+Class: B
+
+Frame 529:
+Angle: 9.67
+Class: B
+
+Frame 530:
+Angle: 8.68
+Class: B
+
+Frame 531:
+Angle: 8.74
+Class: B
+
+Frame 532:
+Angle: 7.47
+Class: B
+
+Frame 533:
+Angle: 7.63
+Class: B
+
+Frame 534:
+Angle: 7.67
+Class: B
+
+Frame 535:
+Angle: 7.35
+Class: B
+
+Frame 536:
+Angle: 6.37
+Class: B
+
+Frame 537:
+Angle: 7.93
+Class: B
+
+Frame 538:
+Angle: 5.51
+Class: B
+
+Frame 539:
+Angle: 8.20
+Class: B
+
+Frame 540:
+Angle: 8.35
+Class: B
+
+Frame 541:
+Angle: 6.94
+Class: B
+
+Frame 542:
+Angle: 5.54
+Class: B
+
+Frame 543:
+Angle: 5.73
+Class: B
+
+Frame 544:
+Angle: 5.88
+Class: B
+
+Frame 545:
+Angle: 5.55
+Class: B
+
+Frame 546:
+Angle: 6.38
+Class: B
+
+Frame 547:
+Angle: 6.38
+Class: B
+
+Frame 548:
+Angle: 5.56
+Class: B
+
+Frame 549:
+Angle: 5.65
+Class: B
+
+Frame 550:
+Angle: 5.65
+Class: B
+
+Frame 551:
+Angle: 5.70
+Class: B
+
+Frame 552:
+Angle: 5.61
+Class: B
+
+Frame 553:
+Angle: 5.62
+Class: B
+
+Frame 554:
+Angle: 4.00
+Class: A
+
+Frame 555:
+Angle: 4.46
+Class: A
+
+Frame 556:
+Angle: 5.90
+Class: B
+
+Frame 557:
+Angle: 5.93
+Class: B
+
+Frame 558:
+Angle: 3.29
+Class: A
+
+Frame 559:
+Angle: 4.50
+Class: A
+
+Frame 560:
+Angle: 3.04
+Class: A
+
+Frame 561:
+Angle: 3.21
+Class: A
+
+Frame 562:
+Angle: 4.78
+Class: A
+
+Frame 563:
+Angle: 4.78
+Class: A
+
+Frame 564:
+Angle: 6.31
+Class: A
+
+Frame 565:
+Angle: 5.27
+Class: A
+
+Frame 566:
+Angle: 6.56
+Class: A
+
+Frame 567:
+Angle: 5.35
+Class: A
+
+Frame 568:
+Angle: 5.44
+Class: A
+
+Frame 569:
+Angle: 5.66
+Class: A
+
+Frame 570:
+Angle: 3.01
+Class: A
+
+Frame 571:
+Angle: 5.25
+Class: A
+
+Frame 572:
+Angle: 3.78
+Class: A
+
+Frame 573:
+Angle: 4.06
+Class: A
+
+Frame 574:
+Angle: 4.06
+Class: A
+
+Frame 575:
+Angle: 4.04
+Class: A
+
+Frame 576:
+Angle: 4.04
+Class: A
+
+Frame 577:
+Angle: 2.82
+Class: A
+
+Frame 578:
+Angle: 2.95
+Class: A
+
+Frame 579:
+Angle: 2.95
+Class: A
+
+Frame 580:
+Angle: 3.83
+Class: A
+
+Frame 581:
+Angle: 2.46
+Class: A
+
+Frame 582:
+Angle: 2.91
+Class: A
+
+Frame 583:
+Angle: 3.60
+Class: A
+
+Frame 584:
+Angle: 3.10
+Class: A
+
+Frame 585:
+Angle: 1.43
+Class: A
+
+Frame 586:
+Angle: 3.69
+Class: A
+
+Frame 587:
+Angle: 2.83
+Class: A
+
+Frame 588:
+Angle: 3.16
+Class: A
+
+Frame 589:
+Angle: 2.60
+Class: A
+
+Frame 590:
+Angle: 2.45
+Class: A
+
+Frame 591:
+Angle: 0.94
+Class: A
+
+Frame 592:
+Angle: 2.10
+Class: A
+
+Frame 593:
+Angle: 1.85
+Class: A
+
+Frame 594:
+Angle: 2.34
+Class: A
+
+Frame 595:
+Angle: 1.83
+Class: A
+
+Frame 596:
+Angle: 1.81
+Class: A
+
+Frame 597:
+Angle: 2.33
+Class: A
+
+Frame 598:
+Angle: 1.61
+Class: A
+
+Frame 599:
+Angle: 1.61
+Class: A
+
+Frame 600:
+Angle: 1.61
+Class: A
+
+Frame 601:
+Angle: 1.20
+Class: A
+
+Frame 602:
+Angle: 0.07
+Class: A
+
+Frame 603:
+Angle: 0.29
+Class: A
+
+Frame 604:
+Angle: 0.44
+Class: A
+
+Frame 605:
+Angle: 0.67
+Class: A
+
+Frame 606:
+Angle: 1.05
+Class: A
+
+Frame 607:
+Angle: 1.05
+Class: A
+
+Frame 608:
+Angle: 1.05
+Class: A
+
+Frame 609:
+Angle: 1.05
+Class: A
+
+Frame 610:
+Angle: 1.05
+Class: A
+
+Frame 611:
+Angle: 1.05
+Class: A
+
+Frame 612:
+Angle: 1.05
+Class: A
+
+Frame 613:
+Angle: 1.05
+Class: A
+
+Frame 614:
+Angle: 1.05
+Class: A
+
+Frame 615:
+Angle: 1.16
+Class: A
+
+Frame 616:
+Angle: 0.53
+Class: A
+
+Frame 617:
+Angle: 0.30
+Class: A
+
+Frame 618:
+Angle: 0.57
+Class: A
+
+Frame 619:
+Angle: 0.44
+Class: A
+
+Frame 620:
+Angle: 0.82
+Class: A
+
+Frame 621:
+Angle: 0.58
+Class: A
+
+Frame 622:
+Angle: 1.29
+Class: A
+
+Frame 623:
+Angle: 1.43
+Class: A
+
+Frame 624:
+Angle: 0.84
+Class: A
+
+Frame 625:
+Angle: 0.80
+Class: A
+
+Frame 626:
+Angle: 1.19
+Class: A
+
+Frame 627:
+Angle: 1.19
+Class: A
+
+Frame 628:
+Angle: 1.12
+Class: A
+
+Frame 629:
+Angle: 0.87
+Class: C
+
+Frame 630:
+Angle: 1.57
+Class: A
+
+Frame 631:
+Angle: 0.99
+Class: C
+
+Frame 632:
+Angle: 1.61
+Class: A
+
+Frame 633:
+Angle: 1.28
+Class: C
+
+Frame 634:
+Angle: 2.52
+Class: C
+
+Frame 635:
+Angle: 0.74
+Class: C
+
+Frame 636:
+Angle: 1.03
+Class: C
+
+Frame 637:
+Angle: 1.22
+Class: C
+
+Frame 638:
+Angle: 40.06
+Class: B
+
+Frame 639:
+Angle: 39.72
+Class: B
+
+Frame 640:
+Angle: 40.07
+Class: B
+
+Frame 641:
+Angle: 39.83
+Class: B
+
+Frame 642:
+Angle: 39.73
+Class: B
+
+Frame 643:
+Angle: 2.24
+Class: B
+
+Frame 644:
+Angle: 80.78
+Class: B
+
+Frame 645:
+Angle: 80.99
+Class: B
+
+Frame 646:
+Angle: 40.76
+Class: B
+
+Frame 647:
+Angle: 40.38
+Class: B
+
+Frame 648:
+Angle: 40.07
+Class: B
+
+Frame 649:
+Angle: 49.98
+Class: B
+
+Frame 650:
+Angle: 49.91
+Class: B
+
+Frame 651:
+Angle: 49.91
+Class: B
+
+Frame 652:
+Angle: 49.91
+Class: B
+
+Frame 653:
+Angle: 49.72
+Class: B
+
+Frame 654:
+Angle: 49.91
+Class: B
+
+Frame 655:
+Angle: 49.73
+Class: B
+
+Frame 656:
+Angle: 40.06
+Class: B
+
+Frame 657:
+Angle: 40.80
+Class: B
+
+Frame 658:
+Angle: 49.83
+Class: B
+
+Frame 659:
+Angle: 51.90
+Class: B
+
+Frame 660:
+Angle: 51.37
+Class: B
+
+Frame 661:
+Angle: 51.17
+Class: B
+
+Frame 662:
+Angle: 46.02
+Class: D
+
+Frame 663:
+Angle: 50.71
+Class: B
+
+Frame 664:
+Angle: 49.79
+Class: D
+
+Frame 665:
+Angle: 46.20
+Class: D
+
+Frame 666:
+Angle: 49.49
+Class: D
+
+Frame 667:
+Angle: 50.55
+Class: B
+
+Frame 668:
+Angle: 49.57
+Class: D
+
+Frame 669:
+Angle: 51.33
+Class: B
+
+Frame 670:
+Angle: 49.77
+Class: D
+
+Frame 671:
+Angle: 40.65
+Class: D
+
+Frame 672:
+Angle: 46.10
+Class: D
+
+Frame 673:
+Angle: 46.16
+Class: D
+
+Frame 674:
+Angle: 46.13
+Class: D
+
+Frame 675:
+Angle: 40.74
+Class: D
+
+Frame 676:
+Angle: 40.33
+Class: D
+
+Frame 677:
+Angle: 40.36
+Class: D
+
+Frame 678:
+Angle: 40.06
+Class: D
+
+Frame 679:
+Angle: 40.39
+Class: D
+
+Frame 680:
+Angle: 43.42
+Class: D
+
+Frame 681:
+Angle: 34.39
+Class: D
+
+Frame 682:
+Angle: 43.02
+Class: D
+
+Frame 683:
+Angle: 33.93
+Class: D
+
+Frame 684:
+Angle: 34.03
+Class: D
+
+Frame 685:
+Angle: 33.00
+Class: D
+
+Frame 686:
+Angle: 33.72
+Class: D
+
+Frame 687:
+Angle: 32.84
+Class: D
+
+Frame 688:
+Angle: 32.32
+Class: D
+
+Frame 689:
+Angle: 32.54
+Class: D
+
+Frame 690:
+Angle: 32.09
+Class: D
+
+Frame 691:
+Angle: 31.86
+Class: D
+
+Frame 692:
+Angle: 31.34
+Class: D
+
+Frame 693:
+Angle: 31.29
+Class: D
+
+Frame 694:
+Angle: 31.08
+Class: D
+
+Frame 695:
+Angle: 28.02
+Class: D
+
+Frame 696:
+Angle: 27.92
+Class: D
+
+Frame 697:
+Angle: 28.19
+Class: D
+
+Frame 698:
+Angle: 30.64
+Class: D
+
+Frame 699:
+Angle: 28.15
+Class: D
+
+Frame 700:
+Angle: 27.92
+Class: D
+
+Frame 701:
+Angle: 27.60
+Class: D
+
+Frame 702:
+Angle: 27.34
+Class: D
+
+Frame 703:
+Angle: 27.19
+Class: D
+
+Frame 704:
+Angle: 27.82
+Class: D
+
+Frame 705:
+Angle: 27.74
+Class: D
+
+Frame 706:
+Angle: 27.74
+Class: D
+
+Frame 707:
+Angle: 27.87
+Class: D
+
+Frame 708:
+Angle: 27.51
+Class: D
+
+Frame 709:
+Angle: 27.49
+Class: D
+
+Frame 710:
+Angle: 27.29
+Class: D
+
+Frame 711:
+Angle: 27.15
+Class: D
+
+Frame 712:
+Angle: 27.39
+Class: D
+
+Frame 713:
+Angle: 26.22
+Class: D
+
+Frame 714:
+Angle: 27.11
+Class: D
+
+Frame 715:
+Angle: 26.97
+Class: D
+
+Frame 716:
+Angle: 27.74
+Class: D
+
+Frame 717:
+Angle: 26.81
+Class: D
+
+Frame 718:
+Angle: 26.44
+Class: D
+
+Frame 719:
+Angle: 26.24
+Class: D
+
+Frame 720:
+Angle: 26.82
+Class: D
+
+Frame 721:
+Angle: 25.55
+Class: D
+
+Frame 722:
+Angle: 25.62
+Class: D
+
+Frame 723:
+Angle: 25.60
+Class: D
+
+Frame 724:
+Angle: 25.46
+Class: D
+
+Frame 725:
+Angle: 25.25
+Class: D
+
+Frame 726:
+Angle: 25.61
+Class: D
+
+Frame 727:
+Angle: 25.39
+Class: D
+
+Frame 728:
+Angle: 25.33
+Class: D
+
+Frame 729:
+Angle: 25.61
+Class: D
+
+Frame 730:
+Angle: 25.16
+Class: D
+
+Frame 731:
+Angle: 24.92
+Class: D
+
+Frame 732:
+Angle: 25.58
+Class: D
+
+Frame 733:
+Angle: 25.06
+Class: D
+
+Frame 734:
+Angle: 24.97
+Class: D
+
+Frame 735:
+Angle: 24.92
+Class: D
+
+Frame 736:
+Angle: 24.62
+Class: D
+
+Frame 737:
+Angle: 23.38
+Class: D
+
+Frame 738:
+Angle: 23.75
+Class: D
+
+Frame 739:
+Angle: 21.68
+Class: D
+
+Frame 740:
+Angle: 21.71
+Class: D
+
+Frame 741:
+Angle: 18.41
+Class: D
+
+Frame 742:
+Angle: 17.31
+Class: D
+
+Frame 743:
+Angle: 16.29
+Class: B
+
+Frame 744:
+Angle: 15.76
+Class: B
+
+Frame 745:
+Angle: 14.28
+Class: B
+
+Frame 746:
+Angle: 12.83
+Class: B
+
+Frame 747:
+Angle: 12.29
+Class: B
+
+Frame 748:
+Angle: 12.93
+Class: B
+
+Frame 749:
+Angle: 12.93
+Class: B
+
+Frame 750:
+Angle: 11.72
+Class: B
+
+Frame 751:
+Angle: 10.96
+Class: B
+
+Frame 752:
+Angle: 12.96
+Class: B
+
+Frame 753:
+Angle: 12.28
+Class: B
+
+Frame 754:
+Angle: 10.69
+Class: B
+
+Frame 755:
+Angle: 12.07
+Class: B
+
+Frame 756:
+Angle: 12.45
+Class: B
+
+Frame 757:
+Angle: 12.73
+Class: B
+
+Frame 758:
+Angle: 11.53
+Class: B
+
+Frame 759:
+Angle: 12.03
+Class: B
+
+Frame 760:
+Angle: 12.04
+Class: B
+
+Frame 761:
+Angle: 12.16
+Class: B
+
+Frame 762:
+Angle: 12.10
+Class: B
+
+Frame 763:
+Angle: 11.91
+Class: B
+
+Frame 764:
+Angle: 11.84
+Class: B
+
+Frame 765:
+Angle: 11.45
+Class: B
+
+Frame 766:
+Angle: 11.94
+Class: B
+
+Frame 767:
+Angle: 12.83
+Class: B
+
+Frame 768:
+Angle: 11.30
+Class: B
+
+Frame 769:
+Angle: 11.61
+Class: B
+
+Frame 770:
+Angle: 11.61
+Class: B
+
+Frame 771:
+Angle: 11.35
+Class: B
+
+Frame 772:
+Angle: 12.44
+Class: B
+
+Frame 773:
+Angle: 11.76
+Class: B
+
+Frame 774:
+Angle: 12.55
+Class: B
+
+Frame 775:
+Angle: 12.49
+Class: B
+
+Frame 776:
+Angle: 12.44
+Class: B
+
+Frame 777:
+Angle: 12.53
+Class: B
+
+Frame 778:
+Angle: 12.85
+Class: B
+
+Frame 779:
+Angle: 12.95
+Class: B
+
+Frame 780:
+Angle: 13.01
+Class: B
+
+Frame 781:
+Angle: 13.01
+Class: B
+
+Frame 782:
+Angle: 13.01
+Class: B
+
+Frame 783:
+Angle: 13.01
+Class: B
+
+Frame 784:
+Angle: 13.01
+Class: B
+
+Frame 785:
+Angle: 12.65
+Class: B
+
+Frame 786:
+Angle: 13.52
+Class: B
+
+Frame 787:
+Angle: 13.67
+Class: B
+
+Frame 788:
+Angle: 13.28
+Class: B
+
+Frame 789:
+Angle: 12.95
+Class: B
+
+Frame 790:
+Angle: 13.08
+Class: B
+
+Frame 791:
+Angle: 13.72
+Class: B
+
+Frame 792:
+Angle: 13.63
+Class: B
+
+Frame 793:
+Angle: 12.93
+Class: B
+
+Frame 794:
+Angle: 13.09
+Class: B
+
+Frame 795:
+Angle: 12.89
+Class: B
+
+Frame 796:
+Angle: 12.73
+Class: B
+
+Frame 797:
+Angle: 12.73
+Class: B
+
+Frame 798:
+Angle: 12.73
+Class: B
+
+Frame 799:
+Angle: 12.74
+Class: B
+
+Frame 800:
+Angle: 12.74
+Class: B
+
+Frame 801:
+Angle: 12.56
+Class: B
+
+Frame 802:
+Angle: 12.56
+Class: B
+
+Frame 803:
+Angle: 12.07
+Class: B
+
+Frame 804:
+Angle: 12.38
+Class: B
+
+Frame 805:
+Angle: 12.38
+Class: B
+
+Frame 806:
+Angle: 12.54
+Class: B
+
+Frame 807:
+Angle: 12.38
+Class: B
+
+Frame 808:
+Angle: 11.60
+Class: B
+
+Frame 809:
+Angle: 11.33
+Class: B
+
+Frame 810:
+Angle: 11.20
+Class: B
+
+Frame 811:
+Angle: 11.20
+Class: B
+
+Frame 812:
+Angle: 11.60
+Class: B
+
+Frame 813:
+Angle: 12.33
+Class: B
+
+Frame 814:
+Angle: 11.98
+Class: B
+
+Frame 815:
+Angle: 12.22
+Class: B
+
+Frame 816:
+Angle: 12.33
+Class: B
+
+Frame 817:
+Angle: 11.97
+Class: B
+
+Frame 818:
+Angle: 11.99
+Class: B
+
+Frame 819:
+Angle: 11.98
+Class: B
+
+Frame 820:
+Angle: 12.61
+Class: B
+
+Frame 821:
+Angle: 12.44
+Class: B
+
+Frame 822:
+Angle: 13.08
+Class: B
+
+Frame 823:
+Angle: 13.14
+Class: B
+
+Frame 824:
+Angle: 13.04
+Class: B
+
+Frame 825:
+Angle: 12.76
+Class: B
+
+Frame 826:
+Angle: 12.70
+Class: B
+
+Frame 827:
+Angle: 13.14
+Class: B
+
+Frame 828:
+Angle: 12.98
+Class: B
+
+Frame 829:
+Angle: 12.89
+Class: B
+
+Frame 830:
+Angle: 11.63
+Class: B
+
+Frame 831:
+Angle: 11.51
+Class: B
+
+Frame 832:
+Angle: 11.97
+Class: B
+
+Frame 833:
+Angle: 11.69
+Class: B
+
+Frame 834:
+Angle: 11.25
+Class: B
+
+Frame 835:
+Angle: 11.44
+Class: B
+
+Frame 836:
+Angle: 11.66
+Class: B
+
+Frame 837:
+Angle: 11.64
+Class: B
+
+Frame 838:
+Angle: 11.96
+Class: B
+
+Frame 839:
+Angle: 10.83
+Class: B
+
+Frame 840:
+Angle: 10.80
+Class: B
+
+Frame 841:
+Angle: 10.80
+Class: B
+
+Frame 842:
+Angle: 10.80
+Class: B
+
+Frame 843:
+Angle: 11.41
+Class: B
+
+Frame 844:
+Angle: 11.19
+Class: B
+
+Frame 845:
+Angle: 11.07
+Class: B
+
+Frame 846:
+Angle: 10.33
+Class: B
+
+Frame 847:
+Angle: 10.56
+Class: B
+
+Frame 848:
+Angle: 11.50
+Class: B
+
+Frame 849:
+Angle: 11.08
+Class: B
+
+Frame 850:
+Angle: 10.88
+Class: B
+
+Frame 851:
+Angle: 9.89
+Class: B
+
+Frame 852:
+Angle: 10.14
+Class: B
+
+Frame 853:
+Angle: 10.91
+Class: B
+
+Frame 854:
+Angle: 11.45
+Class: B
+
+Frame 855:
+Angle: 11.43
+Class: B
+
+Frame 856:
+Angle: 10.50
+Class: B
+
+Frame 857:
+Angle: 10.82
+Class: B
+
+Frame 858:
+Angle: 10.58
+Class: B
+
+Frame 859:
+Angle: 10.45
+Class: B
+
+Frame 860:
+Angle: 10.13
+Class: B
+
+Frame 861:
+Angle: 10.13
+Class: B
+
+Frame 862:
+Angle: 10.46
+Class: B
+
+Frame 863:
+Angle: 10.24
+Class: B
+
+Frame 864:
+Angle: 10.29
+Class: B
+
+Frame 865:
+Angle: 10.38
+Class: B
+
+Frame 866:
+Angle: 10.11
+Class: B
+
+Frame 867:
+Angle: 10.47
+Class: B
+
+Frame 868:
+Angle: 10.56
+Class: B
+
+Frame 869:
+Angle: 10.40
+Class: B
+
+Frame 870:
+Angle: 9.89
+Class: B
+
+Frame 871:
+Angle: 9.94
+Class: B
+
+Frame 872:
+Angle: 9.52
+Class: B
+
+Frame 873:
+Angle: 9.47
+Class: B
+
+Frame 874:
+Angle: 9.64
+Class: B
+
+Frame 875:
+Angle: 9.64
+Class: B
+
+Frame 876:
+Angle: 9.64
+Class: B
+
+Frame 877:
+Angle: 9.85
+Class: B
+
+Frame 878:
+Angle: 10.08
+Class: B
+
+Frame 879:
+Angle: 10.09
+Class: B
+
+Frame 880:
+Angle: 10.10
+Class: B
+
+Frame 881:
+Angle: 9.36
+Class: B
+
+Frame 882:
+Angle: 9.26
+Class: B
+
+Frame 883:
+Angle: 9.28
+Class: B
+
+Frame 884:
+Angle: 10.52
+Class: B
+
+Frame 885:
+Angle: 9.98
+Class: B
+
+Frame 886:
+Angle: 9.30
+Class: B
+
+Frame 887:
+Angle: 10.33
+Class: B
+
+Frame 888:
+Angle: 10.74
+Class: B
+
+Frame 889:
+Angle: 11.25
+Class: B
+
+Frame 890:
+Angle: 10.34
+Class: B
+
+Frame 891:
+Angle: 12.37
+Class: B
+
+Frame 892:
+Angle: 11.60
+Class: B
+
+Frame 893:
+Angle: 11.90
+Class: B
+
+Frame 894:
+Angle: 12.11
+Class: B
+
+Frame 895:
+Angle: 11.77
+Class: B
+
+Frame 896:
+Angle: 11.23
+Class: B
+
+Frame 897:
+Angle: 10.91
+Class: B
+
+Frame 898:
+Angle: 11.83
+Class: B
+
+Frame 899:
+Angle: 11.17
+Class: B
+
+Frame 900:
+Angle: 10.96
+Class: B
+
+Frame 901:
+Angle: 11.73
+Class: D
+
+Frame 902:
+Angle: 11.73
+Class: D
+
+Frame 903:
+Angle: 12.47
+Class: D
+
+Frame 904:
+Angle: 11.23
+Class: B
+
+Frame 905:
+Angle: 12.96
+Class: D
+
+Frame 906:
+Angle: 11.84
+Class: B
+
+Frame 907:
+Angle: 11.32
+Class: B
+
+Frame 908:
+Angle: 11.46
+Class: B
+
+Frame 909:
+Angle: 13.44
+Class: B
+
+Frame 910:
+Angle: 13.32
+Class: D
+
+Frame 911:
+Angle: 11.98
+Class: D
+
+Frame 912:
+Angle: 12.12
+Class: B
+
+Frame 913:
+Angle: 11.85
+Class: B
+
+Frame 914:
+Angle: 10.41
+Class: B
+
+Frame 915:
+Angle: 10.56
+Class: B
+
+Frame 916:
+Angle: 9.92
+Class: B
+
+Frame 917:
+Angle: 9.12
+Class: B
+
+Frame 918:
+Angle: 9.23
+Class: B
+
+Frame 919:
+Angle: 9.11
+Class: B
+
+Frame 920:
+Angle: 9.76
+Class: B
+
+Frame 921:
+Angle: 9.56
+Class: B
+
+Frame 922:
+Angle: 9.63
+Class: B
+
+Frame 923:
+Angle: 9.17
+Class: B
+
+Frame 924:
+Angle: 8.55
+Class: B
+
+Frame 925:
+Angle: 8.96
+Class: B
+
+Frame 926:
+Angle: 10.34
+Class: B
+
+Frame 927:
+Angle: 9.19
+Class: B
+
+Frame 928:
+Angle: 9.89
+Class: B
+
+Frame 929:
+Angle: 9.38
+Class: B
+
+Frame 930:
+Angle: 11.31
+Class: B
+
+Frame 931:
+Angle: 11.09
+Class: B
+
+Frame 932:
+Angle: 10.32
+Class: B
+
+Frame 933:
+Angle: 11.35
+Class: B
+
+Frame 934:
+Angle: 10.37
+Class: B
+
+Frame 935:
+Angle: 10.23
+Class: B
+
+Frame 936:
+Angle: 10.37
+Class: B
+
+Frame 937:
+Angle: 11.13
+Class: B
+
+Frame 938:
+Angle: 11.33
+Class: B
+
+Frame 939:
+Angle: 11.52
+Class: B
+
+Frame 940:
+Angle: 12.30
+Class: B
+
+Frame 941:
+Angle: 12.49
+Class: D
+
+Frame 942:
+Angle: 10.65
+Class: B
+
+Frame 943:
+Angle: 11.44
+Class: D
+
+Frame 944:
+Angle: 10.51
+Class: B
+
+Frame 945:
+Angle: 10.47
+Class: B
+
+Frame 946:
+Angle: 9.40
+Class: B
+
+Frame 947:
+Angle: 8.46
+Class: B
+
+Frame 948:
+Angle: 9.55
+Class: B
+
+Frame 949:
+Angle: 9.60
+Class: B
+
+Frame 950:
+Angle: 9.01
+Class: B
+
+Frame 951:
+Angle: 9.19
+Class: B
+
+Frame 952:
+Angle: 9.48
+Class: B
+
+Frame 953:
+Angle: 9.11
+Class: B
+
+Frame 954:
+Angle: 9.13
+Class: B
+
+Frame 955:
+Angle: 10.59
+Class: B
+
+Frame 956:
+Angle: 10.23
+Class: B
+
+Frame 957:
+Angle: 10.07
+Class: B
+
+Frame 958:
+Angle: 10.27
+Class: D
+
+Frame 959:
+Angle: 10.35
+Class: B
+
+Frame 960:
+Angle: 10.36
+Class: B
+
+Frame 961:
+Angle: 10.31
+Class: B
+
+Frame 962:
+Angle: 10.20
+Class: B
+
+Frame 963:
+Angle: 10.17
+Class: B
+
+Frame 964:
+Angle: 10.57
+Class: D
+
+Frame 965:
+Angle: 9.10
+Class: B
+
+Frame 966:
+Angle: 8.85
+Class: B
+
+Frame 967:
+Angle: 9.04
+Class: B
+
+Frame 968:
+Angle: 8.62
+Class: B
+
+Frame 969:
+Angle: 7.29
+Class: B
+
+Frame 970:
+Angle: 7.48
+Class: B
+
+Frame 971:
+Angle: 6.89
+Class: B
+
+Frame 972:
+Angle: 7.94
+Class: B
+
+Frame 973:
+Angle: 8.21
+Class: B
+
+Frame 974:
+Angle: 8.23
+Class: B
+
+Frame 975:
+Angle: 8.42
+Class: B
+
+Frame 976:
+Angle: 8.43
+Class: B
+
+Frame 977:
+Angle: 6.90
+Class: B
+
+Frame 978:
+Angle: 7.64
+Class: B
+
+Frame 979:
+Angle: 7.74
+Class: B
+
+Frame 980:
+Angle: 7.72
+Class: B
+
+Frame 981:
+Angle: 7.24
+Class: B
+
+Frame 982:
+Angle: 8.13
+Class: B
+
+Frame 983:
+Angle: 9.22
+Class: B
+
+Frame 984:
+Angle: 7.95
+Class: B
+
+Frame 985:
+Angle: 8.43
+Class: B
+
+Frame 986:
+Angle: 8.10
+Class: B
+
+Frame 987:
+Angle: 8.21
+Class: B
+
+Frame 988:
+Angle: 8.41
+Class: B
+
+Frame 989:
+Angle: 8.41
+Class: B
+
+Frame 990:
+Angle: 7.25
+Class: B
+
+Frame 991:
+Angle: 7.77
+Class: B
+
+Frame 992:
+Angle: 7.71
+Class: B
+
+Frame 993:
+Angle: 8.01
+Class: B
+
+Frame 994:
+Angle: 7.94
+Class: B
+
+Frame 995:
+Angle: 8.23
+Class: B
+
+Frame 996:
+Angle: 7.82
+Class: B
+
+Frame 997:
+Angle: 7.72
+Class: B
+
+Frame 998:
+Angle: 7.50
+Class: B
+
+Frame 999:
+Angle: 8.00
+Class: B
+
+Frame 1000:
+Angle: 7.31
+Class: B
+
+Frame 1001:
+Angle: 6.72
+Class: B
+
+Frame 1002:
+Angle: 6.47
+Class: B
+
+Frame 1003:
+Angle: 7.69
+Class: B
+
+Frame 1004:
+Angle: 6.81
+Class: A
+
+Frame 1005:
+Angle: 7.09
+Class: A
+
+Frame 1006:
+Angle: 7.19
+Class: A
+
+Frame 1007:
+Angle: 6.70
+Class: A
+
+Frame 1008:
+Angle: 6.84
+Class: A
+
+Frame 1009:
+Angle: 7.14
+Class: A
+
+Frame 1010:
+Angle: 6.67
+Class: A
+
+Frame 1011:
+Angle: 7.14
+Class: A
+
+Frame 1012:
+Angle: 7.09
+Class: A
+
+Frame 1013:
+Angle: 7.33
+Class: A
+
+Frame 1014:
+Angle: 6.55
+Class: A
+
+Frame 1015:
+Angle: 6.36
+Class: A
+
+Frame 1016:
+Angle: 6.56
+Class: A
+
+Frame 1017:
+Angle: 6.63
+Class: A
+
+Frame 1018:
+Angle: 6.63
+Class: A
+
+Frame 1019:
+Angle: 5.83
+Class: A
+
+Frame 1020:
+Angle: 5.82
+Class: A
+
+Frame 1021:
+Angle: 4.96
+Class: A
+
+Frame 1022:
+Angle: 4.44
+Class: A
+
+Frame 1023:
+Angle: 3.88
+Class: A
+
+Frame 1024:
+Angle: 4.10
+Class: A
+
+Frame 1025:
+Angle: 2.54
+Class: A
+
+Frame 1026:
+Angle: 2.78
+Class: A
+
+Frame 1027:
+Angle: 2.71
+Class: A
+
+Frame 1028:
+Angle: 2.60
+Class: A
+
+Frame 1029:
+Angle: 1.03
+Class: A
+
+Frame 1030:
+Angle: 1.22
+Class: A
+
+Frame 1031:
+Angle: 0.93
+Class: A
+
+Frame 1032:
+Angle: 0.83
+Class: A
+
+Frame 1033:
+Angle: 0.64
+Class: A
+
+Frame 1034:
+Angle: 0.76
+Class: A
+
+Frame 1035:
+Angle: 0.62
+Class: A
+
+Frame 1036:
+Angle: 0.43
+Class: A
+
+Frame 1037:
+Angle: 0.45
+Class: A
+
+Frame 1038:
+Angle: 0.77
+Class: A
+
+Frame 1039:
+Angle: 2.92
+Class: A
+
+Frame 1040:
+Angle: 1.84
+Class: A
+
+Frame 1041:
+Angle: 2.31
+Class: A
+
+Frame 1042:
+Angle: 3.44
+Class: A
+
+Frame 1043:
+Angle: 3.67
+Class: A
+
+Frame 1044:
+Angle: 4.14
+Class: A
+
+Frame 1045:
+Angle: 3.63
+Class: A
+
+Frame 1046:
+Angle: 4.88
+Class: A
+
+Frame 1047:
+Angle: 3.92
+Class: A
+
+Frame 1048:
+Angle: 3.97
+Class: A
+
+Frame 1049:
+Angle: 5.57
+Class: A
+
+Frame 1050:
+Angle: 5.82
+Class: A
+
+Frame 1051:
+Angle: 5.93
+Class: A
+
+Frame 1052:
+Angle: 6.56
+Class: A
+
+Frame 1053:
+Angle: 5.35
+Class: A
+
+Frame 1054:
+Angle: 6.46
+Class: A
+
+Frame 1055:
+Angle: 6.50
+Class: A
+
+Frame 1056:
+Angle: 5.76
+Class: A
+
+Frame 1057:
+Angle: 5.91
+Class: A
+
+Frame 1058:
+Angle: 6.37
+Class: A
+
+Frame 1059:
+Angle: 7.90
+Class: A
+
+Frame 1060:
+Angle: 8.05
+Class: A
+
+Frame 0:
+Angle: 88.09
+Class: B
+
+Frame 1:
+Angle: 80.71
+Class: B
+
+Frame 2:
+Angle: 76.64
+Class: B
+
+Frame 3:
+Angle: 87.69
+Class: B
+
+Frame 4:
+Angle: 85.88
+Class: B
+
+Frame 5:
+Angle: 80.46
+Class: B
+
+Frame 6:
+Angle: 83.24
+Class: B
+
+Frame 7:
+Angle: 83.55
+Class: B
+
+Frame 8:
+Angle: 83.41
+Class: B
+
+Frame 9:
+Angle: 80.17
+Class: B
+
+Frame 10:
+Angle: 77.60
+Class: B
+
+Frame 11:
+Angle: 78.81
+Class: B
+
+Frame 12:
+Angle: 80.02
+Class: B
+
+Frame 13:
+Angle: 85.17
+Class: B
+
+Frame 14:
+Angle: 89.30
+Class: B
+
+Frame 15:
+Angle: 82.53
+Class: B
+
+Frame 16:
+Angle: 84.18
+Class: B
+
+Frame 17:
+Angle: 84.18
+Class: B
+
+Frame 18:
+Angle: 84.18
+Class: B
+
+Frame 19:
+Angle: 84.26
+Class: B
+
+Frame 20:
+Angle: 85.44
+Class: B
+
+Frame 21:
+Angle: 84.91
+Class: B
+
+Frame 22:
+Angle: 86.89
+Class: B
+
+Frame 23:
+Angle: 87.75
+Class: B
+
+Frame 24:
+Angle: 41.82
+Class: B
+
+Frame 25:
+Angle: 39.48
+Class: B
+
+Frame 26:
+Angle: 39.17
+Class: B
+
+Frame 27:
+Angle: 39.68
+Class: B
+
+Frame 28:
+Angle: 38.99
+Class: B
+
+Frame 29:
+Angle: 39.60
+Class: B
+
+Frame 30:
+Angle: 37.46
+Class: B
+
+Frame 31:
+Angle: 37.53
+Class: B
+
+Frame 32:
+Angle: 37.94
+Class: B
+
+Frame 33:
+Angle: 37.10
+Class: B
+
+Frame 34:
+Angle: 35.73
+Class: B
+
+Frame 35:
+Angle: 36.02
+Class: B
+
+Frame 36:
+Angle: 36.02
+Class: B
+
+Frame 37:
+Angle: 36.28
+Class: B
+
+Frame 38:
+Angle: 38.71
+Class: B
+
+Frame 39:
+Angle: 37.38
+Class: B
+
+Frame 40:
+Angle: 34.57
+Class: B
+
+Frame 41:
+Angle: 34.30
+Class: B
+
+Frame 42:
+Angle: 35.02
+Class: B
+
+Frame 43:
+Angle: 32.93
+Class: B
+
+Frame 44:
+Angle: 32.92
+Class: B
+
+Frame 45:
+Angle: 32.90
+Class: B
+
+Frame 46:
+Angle: 33.30
+Class: B
+
+Frame 47:
+Angle: 33.30
+Class: B
+
+Frame 48:
+Angle: 33.19
+Class: B
+
+Frame 49:
+Angle: 32.92
+Class: B
+
+Frame 50:
+Angle: 26.33
+Class: B
+
+Frame 51:
+Angle: 24.83
+Class: B
+
+Frame 52:
+Angle: 25.71
+Class: B
+
+Frame 53:
+Angle: 26.22
+Class: B
+
+Frame 54:
+Angle: 26.17
+Class: B
+
+Frame 55:
+Angle: 26.17
+Class: B
+
+Frame 56:
+Angle: 26.79
+Class: B
+
+Frame 57:
+Angle: 22.45
+Class: B
+
+Frame 58:
+Angle: 26.83
+Class: B
+
+Frame 59:
+Angle: 26.22
+Class: B
+
+Frame 60:
+Angle: 21.88
+Class: B
+
+Frame 61:
+Angle: 25.54
+Class: B
+
+Frame 62:
+Angle: 26.21
+Class: B
+
+Frame 63:
+Angle: 22.55
+Class: B
+
+Frame 64:
+Angle: 23.63
+Class: B
+
+Frame 65:
+Angle: 22.55
+Class: B
+
+Frame 66:
+Angle: 17.63
+Class: B
+
+Frame 67:
+Angle: 17.05
+Class: B
+
+Frame 68:
+Angle: 21.34
+Class: B
+
+Frame 69:
+Angle: 21.85
+Class: B
+
+Frame 70:
+Angle: 16.69
+Class: B
+
+Frame 71:
+Angle: 17.65
+Class: B
+
+Frame 72:
+Angle: 18.57
+Class: B
+
+Frame 73:
+Angle: 18.63
+Class: B
+
+Frame 74:
+Angle: 18.49
+Class: B
+
+Frame 75:
+Angle: 18.57
+Class: B
+
+Frame 76:
+Angle: 17.58
+Class: B
+
+Frame 77:
+Angle: 13.51
+Class: B
+
+Frame 78:
+Angle: 13.67
+Class: B
+
+Frame 79:
+Angle: 13.05
+Class: B
+
+Frame 80:
+Angle: 11.47
+Class: B
+
+Frame 81:
+Angle: 14.28
+Class: B
+
+Frame 82:
+Angle: 12.78
+Class: B
+
+Frame 83:
+Angle: 11.64
+Class: B
+
+Frame 84:
+Angle: 11.80
+Class: D
+
+Frame 85:
+Angle: 13.19
+Class: B
+
+Frame 86:
+Angle: 11.20
+Class: D
+
+Frame 87:
+Angle: 11.12
+Class: B
+
+Frame 88:
+Angle: 12.48
+Class: D
+
+Frame 89:
+Angle: 10.89
+Class: D
+
+Frame 90:
+Angle: 11.36
+Class: D
+
+Frame 91:
+Angle: 12.44
+Class: D
+
+Frame 92:
+Angle: 12.62
+Class: D
+
+Frame 93:
+Angle: 10.94
+Class: D
+
+Frame 94:
+Angle: 10.56
+Class: D
+
+Frame 95:
+Angle: 10.98
+Class: D
+
+Frame 96:
+Angle: 11.30
+Class: D
+
+Frame 97:
+Angle: 9.80
+Class: A
+
+Frame 98:
+Angle: 9.00
+Class: A
+
+Frame 99:
+Angle: 9.36
+Class: A
+
+Frame 100:
+Angle: 9.43
+Class: A
+
+Frame 101:
+Angle: 9.46
+Class: A
+
+Frame 102:
+Angle: 9.96
+Class: A
+
+Frame 103:
+Angle: 9.87
+Class: C
+
+Frame 104:
+Angle: 9.65
+Class: A
+
+Frame 105:
+Angle: 9.07
+Class: A
+
+Frame 106:
+Angle: 9.46
+Class: C
+
+Frame 107:
+Angle: 9.25
+Class: A
+
+Frame 108:
+Angle: 9.55
+Class: C
+
+Frame 109:
+Angle: 8.18
+Class: C
+
+Frame 110:
+Angle: 9.90
+Class: C
+
+Frame 111:
+Angle: 8.36
+Class: C
+
+Frame 112:
+Angle: 7.56
+Class: C
+
+Frame 113:
+Angle: 7.87
+Class: C
+
+Frame 114:
+Angle: 7.96
+Class: C
+
+Frame 115:
+Angle: 7.49
+Class: C
+
+Frame 116:
+Angle: 7.85
+Class: C
+
+Frame 117:
+Angle: 7.87
+Class: C
+
+Frame 118:
+Angle: 7.87
+Class: C
+
+Frame 119:
+Angle: 7.01
+Class: C
+
+Frame 120:
+Angle: 7.58
+Class: C
+
+Frame 121:
+Angle: 7.68
+Class: C
+
+Frame 122:
+Angle: 7.27
+Class: C
+
+Frame 123:
+Angle: 7.08
+Class: C
+
+Frame 124:
+Angle: 7.90
+Class: C
+
+Frame 125:
+Angle: 8.99
+Class: C
+
+Frame 126:
+Angle: 8.14
+Class: C
+
+Frame 127:
+Angle: 6.82
+Class: C
+
+Frame 128:
+Angle: 7.49
+Class: C
+
+Frame 129:
+Angle: 5.86
+Class: C
+
+Frame 130:
+Angle: 5.98
+Class: C
+
+Frame 131:
+Angle: 6.53
+Class: C
+
+Frame 132:
+Angle: 6.44
+Class: C
+
+Frame 133:
+Angle: 6.66
+Class: C
+
+Frame 134:
+Angle: 7.01
+Class: C
+
+Frame 135:
+Angle: 7.01
+Class: C
+
+Frame 136:
+Angle: 6.18
+Class: C
+
+Frame 137:
+Angle: 7.38
+Class: C
+
+Frame 138:
+Angle: 6.56
+Class: C
+
+Frame 139:
+Angle: 2.86
+Class: C
+
+Frame 140:
+Angle: 3.59
+Class: C
+
+Frame 141:
+Angle: 4.52
+Class: C
+
+Frame 142:
+Angle: 3.97
+Class: C
+
+Frame 143:
+Angle: 3.55
+Class: C
+
+Frame 144:
+Angle: 3.39
+Class: C
+
+Frame 145:
+Angle: 3.62
+Class: C
+
+Frame 146:
+Angle: 4.53
+Class: C
+
+Frame 147:
+Angle: 3.77
+Class: C
+
+Frame 148:
+Angle: 3.26
+Class: C
+
+Frame 149:
+Angle: 3.41
+Class: C
+
+Frame 150:
+Angle: 3.15
+Class: C
+
+Frame 151:
+Angle: 3.41
+Class: C
+
+Frame 152:
+Angle: 3.72
+Class: C
+
+Frame 153:
+Angle: 3.78
+Class: C
+
+Frame 154:
+Angle: 3.50
+Class: C
+
+Frame 155:
+Angle: 3.78
+Class: C
+
+Frame 156:
+Angle: 2.49
+Class: C
+
+Frame 157:
+Angle: 2.51
+Class: C
+
+Frame 158:
+Angle: 1.74
+Class: C
+
+Frame 159:
+Angle: 1.76
+Class: C
+
+Frame 160:
+Angle: 1.74
+Class: C
+
+Frame 161:
+Angle: 1.72
+Class: C
+
+Frame 162:
+Angle: 2.51
+Class: C
+
+Frame 163:
+Angle: 2.20
+Class: C
+
+Frame 164:
+Angle: 2.10
+Class: C
+
+Frame 165:
+Angle: 2.34
+Class: C
+
+Frame 166:
+Angle: 1.44
+Class: C
+
+Frame 167:
+Angle: 2.26
+Class: C
+
+Frame 168:
+Angle: 2.26
+Class: C
+
+Frame 169:
+Angle: 2.51
+Class: C
+
+Frame 170:
+Angle: 2.26
+Class: C
+
+Frame 171:
+Angle: 2.47
+Class: C
+
+Frame 172:
+Angle: 2.68
+Class: C
+
+Frame 173:
+Angle: 0.14
+Class: B
+
+Frame 174:
+Angle: 3.17
+Class: C
+
+Frame 175:
+Angle: 0.73
+Class: B
+
+Frame 176:
+Angle: 0.38
+Class: B
+
+Frame 177:
+Angle: 0.12
+Class: C
+
+Frame 178:
+Angle: 1.16
+Class: B
+
+Frame 179:
+Angle: 0.95
+Class: B
+
+Frame 180:
+Angle: 0.12
+Class: C
+
+Frame 181:
+Angle: 0.18
+Class: C
+
+Frame 182:
+Angle: 1.30
+Class: B
+
+Frame 183:
+Angle: 0.61
+Class: B
+
+Frame 184:
+Angle: 1.33
+Class: B
+
+Frame 185:
+Angle: 1.33
+Class: B
+
+Frame 186:
+Angle: 0.52
+Class: B
+
+Frame 187:
+Angle: 0.90
+Class: B
+
+Frame 188:
+Angle: 1.57
+Class: B
+
+Frame 189:
+Angle: 1.24
+Class: B
+
+Frame 190:
+Angle: 0.88
+Class: B
+
+Frame 191:
+Angle: 1.18
+Class: B
+
+Frame 192:
+Angle: 4.91
+Class: B
+
+Frame 193:
+Angle: 4.73
+Class: B
+
+Frame 194:
+Angle: 4.85
+Class: B
+
+Frame 195:
+Angle: 4.55
+Class: B
+
+Frame 196:
+Angle: 3.89
+Class: B
+
+Frame 197:
+Angle: 6.02
+Class: B
+
+Frame 198:
+Angle: 5.73
+Class: B
+
+Frame 199:
+Angle: 5.91
+Class: B
+
+Frame 200:
+Angle: 5.54
+Class: B
+
+Frame 201:
+Angle: 6.22
+Class: B
+
+Frame 202:
+Angle: 5.59
+Class: B
+
+Frame 203:
+Angle: 6.38
+Class: B
+
+Frame 204:
+Angle: 6.32
+Class: B
+
+Frame 205:
+Angle: 6.63
+Class: B
+
+Frame 206:
+Angle: 6.80
+Class: B
+
+Frame 207:
+Angle: 6.89
+Class: B
+
+Frame 208:
+Angle: 8.67
+Class: B
+
+Frame 209:
+Angle: 8.03
+Class: B
+
+Frame 210:
+Angle: 8.35
+Class: B
+
+Frame 211:
+Angle: 8.16
+Class: B
+
+Frame 212:
+Angle: 8.63
+Class: B
+
+Frame 213:
+Angle: 8.34
+Class: B
+
+Frame 214:
+Angle: 8.69
+Class: B
+
+Frame 215:
+Angle: 8.16
+Class: B
+
+Frame 216:
+Angle: 8.21
+Class: B
+
+Frame 217:
+Angle: 7.38
+Class: B
+
+Frame 218:
+Angle: 7.08
+Class: B
+
+Frame 219:
+Angle: 8.46
+Class: B
+
+Frame 220:
+Angle: 8.10
+Class: B
+
+Frame 221:
+Angle: 8.08
+Class: B
+
+Frame 222:
+Angle: 8.66
+Class: B
+
+Frame 223:
+Angle: 7.92
+Class: B
+
+Frame 224:
+Angle: 7.80
+Class: B
+
+Frame 225:
+Angle: 7.63
+Class: B
+
+Frame 226:
+Angle: 7.72
+Class: B
+
+Frame 227:
+Angle: 7.81
+Class: B
+
+Frame 228:
+Angle: 9.11
+Class: B
+
+Frame 229:
+Angle: 8.80
+Class: B
+
+Frame 230:
+Angle: 8.63
+Class: B
+
+Frame 231:
+Angle: 8.49
+Class: B
+
+Frame 232:
+Angle: 8.62
+Class: B
+
+Frame 233:
+Angle: 8.59
+Class: B
+
+Frame 234:
+Angle: 8.92
+Class: B
+
+Frame 235:
+Angle: 9.35
+Class: B
+
+Frame 236:
+Angle: 10.27
+Class: B
+
+Frame 237:
+Angle: 9.43
+Class: B
+
+Frame 238:
+Angle: 8.85
+Class: B
+
+Frame 239:
+Angle: 9.94
+Class: B
+
+Frame 240:
+Angle: 10.58
+Class: B
+
+Frame 241:
+Angle: 10.48
+Class: B
+
+Frame 242:
+Angle: 10.63
+Class: B
+
+Frame 243:
+Angle: 10.05
+Class: B
+
+Frame 244:
+Angle: 10.73
+Class: B
+
+Frame 245:
+Angle: 9.88
+Class: B
+
+Frame 246:
+Angle: 10.79
+Class: B
+
+Frame 247:
+Angle: 10.98
+Class: B
+
+Frame 248:
+Angle: 10.51
+Class: B
+
+Frame 249:
+Angle: 10.28
+Class: B
+
+Frame 250:
+Angle: 10.50
+Class: B
+
+Frame 251:
+Angle: 10.53
+Class: B
+
+Frame 252:
+Angle: 10.73
+Class: B
+
+Frame 253:
+Angle: 10.34
+Class: B
+
+Frame 254:
+Angle: 10.42
+Class: B
+
+Frame 255:
+Angle: 10.71
+Class: B
+
+Frame 256:
+Angle: 10.40
+Class: B
+
+Frame 257:
+Angle: 10.21
+Class: B
+
+Frame 258:
+Angle: 10.71
+Class: B
+
+Frame 259:
+Angle: 10.21
+Class: B
+
+Frame 260:
+Angle: 9.82
+Class: B
+
+Frame 261:
+Angle: 10.59
+Class: B
+
+Frame 262:
+Angle: 10.26
+Class: B
+
+Frame 263:
+Angle: 11.03
+Class: B
+
+Frame 264:
+Angle: 10.63
+Class: B
+
+Frame 265:
+Angle: 10.59
+Class: B
+
+Frame 266:
+Angle: 10.54
+Class: B
+
+Frame 267:
+Angle: 11.17
+Class: B
+
+Frame 268:
+Angle: 10.32
+Class: B
+
+Frame 269:
+Angle: 11.74
+Class: B
+
+Frame 270:
+Angle: 10.89
+Class: B
+
+Frame 271:
+Angle: 11.72
+Class: B
+
+Frame 272:
+Angle: 10.26
+Class: B
+
+Frame 273:
+Angle: 11.77
+Class: B
+
+Frame 274:
+Angle: 11.43
+Class: B
+
+Frame 275:
+Angle: 11.08
+Class: B
+
+Frame 276:
+Angle: 12.59
+Class: B
+
+Frame 277:
+Angle: 11.76
+Class: B
+
+Frame 278:
+Angle: 11.29
+Class: B
+
+Frame 279:
+Angle: 12.05
+Class: B
+
+Frame 280:
+Angle: 11.65
+Class: B
+
+Frame 281:
+Angle: 12.29
+Class: B
+
+Frame 282:
+Angle: 12.49
+Class: B
+
+Frame 283:
+Angle: 12.34
+Class: B
+
+Frame 284:
+Angle: 12.85
+Class: B
+
+Frame 285:
+Angle: 13.20
+Class: B
+
+Frame 286:
+Angle: 15.41
+Class: B
+
+Frame 287:
+Angle: 14.14
+Class: B
+
+Frame 288:
+Angle: 12.56
+Class: B
+
+Frame 289:
+Angle: 12.64
+Class: B
+
+Frame 290:
+Angle: 12.64
+Class: B
+
+Frame 291:
+Angle: 14.52
+Class: B
+
+Frame 292:
+Angle: 12.08
+Class: B
+
+Frame 293:
+Angle: 13.69
+Class: B
+
+Frame 294:
+Angle: 12.28
+Class: B
+
+Frame 295:
+Angle: 13.57
+Class: B
+
+Frame 296:
+Angle: 13.60
+Class: B
+
+Frame 297:
+Angle: 13.40
+Class: B
+
+Frame 298:
+Angle: 14.49
+Class: B
+
+Frame 299:
+Angle: 13.19
+Class: B
+
+Frame 300:
+Angle: 13.84
+Class: B
+
+Frame 301:
+Angle: 14.78
+Class: B
+
+Frame 302:
+Angle: 13.97
+Class: B
+
+Frame 303:
+Angle: 13.55
+Class: B
+
+Frame 304:
+Angle: 13.08
+Class: B
+
+Frame 305:
+Angle: 13.57
+Class: B
+
+Frame 306:
+Angle: 15.01
+Class: B
+
+Frame 307:
+Angle: 14.08
+Class: B
+
+Frame 308:
+Angle: 13.29
+Class: B
+
+Frame 309:
+Angle: 14.29
+Class: B
+
+Frame 310:
+Angle: 14.33
+Class: B
+
+Frame 311:
+Angle: 14.55
+Class: B
+
+Frame 312:
+Angle: 13.98
+Class: B
+
+Frame 313:
+Angle: 14.08
+Class: B
+
+Frame 314:
+Angle: 13.16
+Class: B
+
+Frame 315:
+Angle: 11.92
+Class: B
+
+Frame 316:
+Angle: 12.28
+Class: B
+
+Frame 317:
+Angle: 12.21
+Class: B
+
+Frame 318:
+Angle: 12.81
+Class: B
+
+Frame 319:
+Angle: 12.07
+Class: B
+
+Frame 320:
+Angle: 12.39
+Class: B
+
+Frame 321:
+Angle: 12.05
+Class: B
+
+Frame 322:
+Angle: 12.06
+Class: B
+
+Frame 323:
+Angle: 11.51
+Class: B
+
+Frame 324:
+Angle: 12.30
+Class: B
+
+Frame 325:
+Angle: 11.88
+Class: B
+
+Frame 326:
+Angle: 12.10
+Class: B
+
+Frame 327:
+Angle: 11.09
+Class: B
+
+Frame 328:
+Angle: 11.15
+Class: B
+
+Frame 329:
+Angle: 10.31
+Class: B
+
+Frame 330:
+Angle: 11.20
+Class: B
+
+Frame 331:
+Angle: 10.46
+Class: B
+
+Frame 332:
+Angle: 11.02
+Class: B
+
+Frame 333:
+Angle: 10.93
+Class: B
+
+Frame 334:
+Angle: 10.37
+Class: B
+
+Frame 335:
+Angle: 10.48
+Class: B
+
+Frame 336:
+Angle: 10.26
+Class: B
+
+Frame 337:
+Angle: 9.95
+Class: B
+
+Frame 338:
+Angle: 10.26
+Class: B
+
+Frame 339:
+Angle: 10.21
+Class: B
+
+Frame 340:
+Angle: 9.67
+Class: B
+
+Frame 341:
+Angle: 9.43
+Class: B
+
+Frame 342:
+Angle: 9.21
+Class: B
+
+Frame 343:
+Angle: 64.80
+Class: B
+
+Frame 344:
+Angle: 63.97
+Class: B
+
+Frame 345:
+Angle: 7.64
+Class: B
+
+Frame 346:
+Angle: 63.54
+Class: B
+
+Frame 347:
+Angle: 65.17
+Class: B
+
+Frame 348:
+Angle: 63.84
+Class: B
+
+Frame 349:
+Angle: 63.89
+Class: B
+
+Frame 350:
+Angle: 63.65
+Class: B
+
+Frame 351:
+Angle: 62.71
+Class: B
+
+Frame 352:
+Angle: 61.50
+Class: B
+
+Frame 353:
+Angle: 61.13
+Class: B
+
+Frame 354:
+Angle: 59.44
+Class: B
+
+Frame 355:
+Angle: 59.91
+Class: B
+
+Frame 356:
+Angle: 58.15
+Class: B
+
+Frame 357:
+Angle: 57.80
+Class: B
+
+Frame 358:
+Angle: 56.77
+Class: B
+
+Frame 359:
+Angle: 57.62
+Class: B
+
+Frame 360:
+Angle: 56.41
+Class: B
+
+Frame 361:
+Angle: 54.91
+Class: B
+
+Frame 362:
+Angle: 55.76
+Class: B
+
+Frame 363:
+Angle: 55.85
+Class: B
+
+Frame 364:
+Angle: 57.17
+Class: B
+
+Frame 365:
+Angle: 52.41
+Class: B
+
+Frame 366:
+Angle: 51.97
+Class: B
+
+Frame 367:
+Angle: 49.06
+Class: B
+
+Frame 368:
+Angle: 51.48
+Class: B
+
+Frame 369:
+Angle: 51.39
+Class: B
+
+Frame 370:
+Angle: 51.19
+Class: B
+
+Frame 371:
+Angle: 51.12
+Class: B
+
+Frame 372:
+Angle: 48.98
+Class: B
+
+Frame 373:
+Angle: 49.14
+Class: B
+
+Frame 374:
+Angle: 49.54
+Class: B
+
+Frame 375:
+Angle: 45.21
+Class: B
+
+Frame 376:
+Angle: 49.06
+Class: B
+
+Frame 377:
+Angle: 44.84
+Class: B
+
+Frame 378:
+Angle: 42.52
+Class: B
+
+Frame 379:
+Angle: 42.65
+Class: B
+
+Frame 380:
+Angle: 43.16
+Class: B
+
+Frame 381:
+Angle: 40.97
+Class: D
+
+Frame 382:
+Angle: 41.50
+Class: B
+
+Frame 383:
+Angle: 38.38
+Class: D
+
+Frame 384:
+Angle: 40.57
+Class: B
+
+Frame 385:
+Angle: 42.16
+Class: D
+
+Frame 386:
+Angle: 42.20
+Class: D
+
+Frame 387:
+Angle: 40.63
+Class: D
+
+Frame 388:
+Angle: 39.14
+Class: D
+
+Frame 389:
+Angle: 41.44
+Class: B
+
+Frame 390:
+Angle: 39.14
+Class: D
+
+Frame 391:
+Angle: 37.71
+Class: D
+
+Frame 392:
+Angle: 35.73
+Class: D
+
+Frame 393:
+Angle: 35.72
+Class: D
+
+Frame 394:
+Angle: 35.57
+Class: D
+
+Frame 395:
+Angle: 33.23
+Class: D
+
+Frame 396:
+Angle: 34.46
+Class: B
+
+Frame 397:
+Angle: 34.40
+Class: B
+
+Frame 398:
+Angle: 36.47
+Class: B
+
+Frame 399:
+Angle: 32.99
+Class: B
+
+Frame 400:
+Angle: 32.99
+Class: B
+
+Frame 401:
+Angle: 33.00
+Class: B
+
+Frame 402:
+Angle: 31.08
+Class: D
+
+Frame 403:
+Angle: 32.44
+Class: B
+
+Frame 404:
+Angle: 32.31
+Class: B
+
+Frame 405:
+Angle: 30.51
+Class: D
+
+Frame 406:
+Angle: 30.75
+Class: D
+
+Frame 407:
+Angle: 30.75
+Class: D
+
+Frame 408:
+Angle: 30.83
+Class: D
+
+Frame 409:
+Angle: 29.94
+Class: D
+
+Frame 410:
+Angle: 30.98
+Class: D
+
+Frame 411:
+Angle: 28.90
+Class: D
+
+Frame 412:
+Angle: 28.78
+Class: D
+
+Frame 413:
+Angle: 27.64
+Class: D
+
+Frame 414:
+Angle: 27.57
+Class: D
+
+Frame 415:
+Angle: 28.33
+Class: D
+
+Frame 416:
+Angle: 27.40
+Class: D
+
+Frame 417:
+Angle: 27.96
+Class: D
+
+Frame 418:
+Angle: 28.10
+Class: D
+
+Frame 419:
+Angle: 26.53
+Class: D
+
+Frame 420:
+Angle: 26.45
+Class: D
+
+Frame 421:
+Angle: 26.45
+Class: D
+
+Frame 422:
+Angle: 26.45
+Class: D
+
+Frame 423:
+Angle: 25.45
+Class: D
+
+Frame 424:
+Angle: 25.85
+Class: D
+
+Frame 425:
+Angle: 25.12
+Class: D
+
+Frame 426:
+Angle: 24.92
+Class: D
+
+Frame 427:
+Angle: 24.68
+Class: D
+
+Frame 428:
+Angle: 24.56
+Class: D
+
+Frame 429:
+Angle: 26.05
+Class: D
+
+Frame 430:
+Angle: 26.10
+Class: D
+
+Frame 431:
+Angle: 26.08
+Class: D
+
+Frame 432:
+Angle: 25.82
+Class: D
+
+Frame 433:
+Angle: 26.23
+Class: D
+
+Frame 434:
+Angle: 25.61
+Class: D
+
+Frame 435:
+Angle: 25.61
+Class: D
+
+Frame 436:
+Angle: 25.98
+Class: D
+
+Frame 437:
+Angle: 25.94
+Class: D
+
+Frame 438:
+Angle: 25.65
+Class: D
+
+Frame 439:
+Angle: 26.08
+Class: D
+
+Frame 440:
+Angle: 25.82
+Class: D
+
+Frame 441:
+Angle: 25.41
+Class: D
+
+Frame 442:
+Angle: 25.15
+Class: D
+
+Frame 443:
+Angle: 25.23
+Class: D
+
+Frame 444:
+Angle: 24.96
+Class: D
+
+Frame 445:
+Angle: 24.86
+Class: D
+
+Frame 446:
+Angle: 25.44
+Class: D
+
+Frame 447:
+Angle: 21.76
+Class: D
+
+Frame 448:
+Angle: 20.17
+Class: D
+
+Frame 449:
+Angle: 18.44
+Class: B
+
+Frame 450:
+Angle: 16.88
+Class: B
+
+Frame 451:
+Angle: 16.39
+Class: B
+
+Frame 452:
+Angle: 15.05
+Class: B
+
+Frame 453:
+Angle: 12.92
+Class: B
+
+Frame 454:
+Angle: 11.15
+Class: B
+
+Frame 455:
+Angle: 11.57
+Class: B
+
+Frame 456:
+Angle: 10.67
+Class: B
+
+Frame 457:
+Angle: 9.47
+Class: B
+
+Frame 458:
+Angle: 9.72
+Class: B
+
+Frame 459:
+Angle: 10.06
+Class: B
+
+Frame 460:
+Angle: 10.06
+Class: B
+
+Frame 461:
+Angle: 10.18
+Class: B
+
+Frame 462:
+Angle: 9.59
+Class: B
+
+Frame 463:
+Angle: 9.95
+Class: B
+
+Frame 464:
+Angle: 8.53
+Class: B
+
+Frame 465:
+Angle: 8.86
+Class: B
+
+Frame 466:
+Angle: 9.15
+Class: B
+
+Frame 467:
+Angle: 9.24
+Class: B
+
+Frame 468:
+Angle: 8.97
+Class: B
+
+Frame 469:
+Angle: 9.20
+Class: B
+
+Frame 470:
+Angle: 9.08
+Class: B
+
+Frame 471:
+Angle: 9.49
+Class: B
+
+Frame 472:
+Angle: 10.05
+Class: B
+
+Frame 473:
+Angle: 10.05
+Class: B
+
+Frame 474:
+Angle: 9.90
+Class: B
+
+Frame 475:
+Angle: 10.54
+Class: B
+
+Frame 476:
+Angle: 10.83
+Class: B
+
+Frame 477:
+Angle: 10.39
+Class: B
+
+Frame 478:
+Angle: 10.39
+Class: B
+
+Frame 479:
+Angle: 10.08
+Class: B
+
+Frame 480:
+Angle: 10.85
+Class: B
+
+Frame 481:
+Angle: 10.59
+Class: B
+
+Frame 482:
+Angle: 10.65
+Class: B
+
+Frame 483:
+Angle: 10.63
+Class: B
+
+Frame 484:
+Angle: 10.23
+Class: B
+
+Frame 485:
+Angle: 10.36
+Class: B
+
+Frame 486:
+Angle: 10.30
+Class: B
+
+Frame 487:
+Angle: 10.17
+Class: B
+
+Frame 488:
+Angle: 10.50
+Class: B
+
+Frame 489:
+Angle: 10.53
+Class: B
+
+Frame 490:
+Angle: 10.74
+Class: B
+
+Frame 491:
+Angle: 10.44
+Class: B
+
+Frame 492:
+Angle: 10.61
+Class: B
+
+Frame 493:
+Angle: 10.26
+Class: B
+
+Frame 494:
+Angle: 10.38
+Class: B
+
+Frame 495:
+Angle: 11.07
+Class: B
+
+Frame 496:
+Angle: 10.73
+Class: B
+
+Frame 497:
+Angle: 10.54
+Class: B
+
+Frame 498:
+Angle: 10.96
+Class: B
+
+Frame 499:
+Angle: 10.96
+Class: B
+
+Frame 500:
+Angle: 9.18
+Class: B
+
+Frame 501:
+Angle: 9.45
+Class: B
+
+Frame 502:
+Angle: 9.17
+Class: B
+
+Frame 503:
+Angle: 9.53
+Class: B
+
+Frame 504:
+Angle: 9.42
+Class: B
+
+Frame 505:
+Angle: 9.49
+Class: B
+
+Frame 506:
+Angle: 8.89
+Class: B
+
+Frame 507:
+Angle: 9.46
+Class: B
+
+Frame 508:
+Angle: 9.42
+Class: B
+
+Frame 509:
+Angle: 9.65
+Class: B
+
+Frame 510:
+Angle: 9.49
+Class: B
+
+Frame 511:
+Angle: 9.39
+Class: B
+
+Frame 512:
+Angle: 9.51
+Class: B
+
+Frame 513:
+Angle: 9.82
+Class: B
+
+Frame 514:
+Angle: 8.61
+Class: B
+
+Frame 515:
+Angle: 8.63
+Class: B
+
+Frame 516:
+Angle: 9.29
+Class: B
+
+Frame 517:
+Angle: 9.29
+Class: B
+
+Frame 518:
+Angle: 9.97
+Class: B
+
+Frame 519:
+Angle: 9.82
+Class: B
+
+Frame 520:
+Angle: 9.83
+Class: B
+
+Frame 521:
+Angle: 9.09
+Class: B
+
+Frame 522:
+Angle: 9.00
+Class: B
+
+Frame 523:
+Angle: 8.92
+Class: B
+
+Frame 524:
+Angle: 8.26
+Class: B
+
+Frame 525:
+Angle: 9.20
+Class: B
+
+Frame 526:
+Angle: 8.97
+Class: B
+
+Frame 527:
+Angle: 9.04
+Class: B
+
+Frame 528:
+Angle: 9.13
+Class: B
+
+Frame 529:
+Angle: 9.67
+Class: B
+
+Frame 530:
+Angle: 8.68
+Class: B
+
+Frame 531:
+Angle: 8.74
+Class: B
+
+Frame 532:
+Angle: 7.47
+Class: B
+
+Frame 533:
+Angle: 7.63
+Class: B
+
+Frame 534:
+Angle: 7.67
+Class: B
+
+Frame 535:
+Angle: 7.35
+Class: B
+
+Frame 536:
+Angle: 6.37
+Class: B
+
+Frame 537:
+Angle: 7.93
+Class: B
+
+Frame 538:
+Angle: 5.51
+Class: B
+
+Frame 539:
+Angle: 8.20
+Class: B
+
+Frame 540:
+Angle: 8.35
+Class: B
+
+Frame 541:
+Angle: 6.94
+Class: B
+
+Frame 542:
+Angle: 5.54
+Class: B
+
+Frame 543:
+Angle: 5.73
+Class: B
+
+Frame 544:
+Angle: 5.88
+Class: B
+
+Frame 545:
+Angle: 5.55
+Class: B
+
+Frame 546:
+Angle: 6.38
+Class: B
+
+Frame 547:
+Angle: 6.38
+Class: B
+
+Frame 548:
+Angle: 5.56
+Class: B
+
+Frame 549:
+Angle: 5.65
+Class: B
+
+Frame 550:
+Angle: 5.65
+Class: B
+
+Frame 551:
+Angle: 5.70
+Class: B
+
+Frame 552:
+Angle: 5.61
+Class: B
+
+Frame 553:
+Angle: 5.62
+Class: B
+
+Frame 554:
+Angle: 4.00
+Class: A
+
+Frame 555:
+Angle: 4.46
+Class: A
+
+Frame 556:
+Angle: 5.90
+Class: B
+
+Frame 557:
+Angle: 5.93
+Class: B
+
+Frame 558:
+Angle: 3.29
+Class: A
+
+Frame 559:
+Angle: 4.50
+Class: A
+
+Frame 560:
+Angle: 3.04
+Class: A
+
+Frame 561:
+Angle: 3.21
+Class: A
+
+Frame 562:
+Angle: 4.78
+Class: A
+
+Frame 563:
+Angle: 4.78
+Class: A
+
+Frame 564:
+Angle: 6.31
+Class: A
+
+Frame 565:
+Angle: 5.27
+Class: A
+
+Frame 566:
+Angle: 6.56
+Class: A
+
+Frame 567:
+Angle: 5.35
+Class: A
+
+Frame 568:
+Angle: 5.44
+Class: A
+
+Frame 569:
+Angle: 5.66
+Class: A
+
+Frame 570:
+Angle: 3.01
+Class: A
+
+Frame 571:
+Angle: 5.25
+Class: A
+
+Frame 572:
+Angle: 3.78
+Class: A
+
+Frame 573:
+Angle: 4.06
+Class: A
+
+Frame 574:
+Angle: 4.06
+Class: A
+
+Frame 575:
+Angle: 4.04
+Class: A
+
+Frame 576:
+Angle: 4.04
+Class: A
+
+Frame 577:
+Angle: 2.82
+Class: A
+
+Frame 578:
+Angle: 2.95
+Class: A
+
+Frame 579:
+Angle: 2.95
+Class: A
+
+Frame 580:
+Angle: 3.83
+Class: A
+
+Frame 581:
+Angle: 2.46
+Class: A
+
+Frame 582:
+Angle: 2.91
+Class: A
+
+Frame 583:
+Angle: 3.60
+Class: A
+
+Frame 584:
+Angle: 3.10
+Class: A
+
+Frame 585:
+Angle: 1.43
+Class: A
+
+Frame 586:
+Angle: 3.69
+Class: A
+
+Frame 587:
+Angle: 2.83
+Class: A
+
+Frame 588:
+Angle: 3.16
+Class: A
+
+Frame 589:
+Angle: 2.60
+Class: A
+
+Frame 590:
+Angle: 2.45
+Class: A
+
+Frame 591:
+Angle: 0.94
+Class: A
+
+Frame 592:
+Angle: 2.10
+Class: A
+
+Frame 593:
+Angle: 1.85
+Class: A
+
+Frame 594:
+Angle: 2.34
+Class: A
+
+Frame 595:
+Angle: 1.83
+Class: A
+
+Frame 596:
+Angle: 1.81
+Class: A
+
+Frame 597:
+Angle: 2.33
+Class: A
+
+Frame 598:
+Angle: 1.61
+Class: A
+
+Frame 599:
+Angle: 1.61
+Class: A
+
+Frame 600:
+Angle: 1.61
+Class: A
+
+Frame 601:
+Angle: 1.20
+Class: A
+
+Frame 602:
+Angle: 0.07
+Class: A
+
+Frame 603:
+Angle: 0.29
+Class: A
+
+Frame 604:
+Angle: 0.44
+Class: A
+
+Frame 605:
+Angle: 0.67
+Class: A
+
+Frame 606:
+Angle: 1.05
+Class: A
+
+Frame 607:
+Angle: 1.05
+Class: A
+
+Frame 608:
+Angle: 1.05
+Class: A
+
+Frame 609:
+Angle: 1.05
+Class: A
+
+Frame 610:
+Angle: 1.05
+Class: A
+
+Frame 611:
+Angle: 1.05
+Class: A
+
+Frame 612:
+Angle: 1.05
+Class: A
+
+Frame 613:
+Angle: 1.05
+Class: A
+
+Frame 614:
+Angle: 1.05
+Class: A
+
+Frame 615:
+Angle: 1.16
+Class: A
+
+Frame 616:
+Angle: 0.53
+Class: A
+
+Frame 617:
+Angle: 0.30
+Class: A
+
+Frame 618:
+Angle: 0.57
+Class: A
+
+Frame 619:
+Angle: 0.44
+Class: A
+
+Frame 620:
+Angle: 0.82
+Class: A
+
+Frame 621:
+Angle: 0.58
+Class: A
+
+Frame 622:
+Angle: 1.29
+Class: A
+
+Frame 623:
+Angle: 1.43
+Class: A
+
+Frame 624:
+Angle: 0.84
+Class: A
+
+Frame 625:
+Angle: 0.80
+Class: A
+
+Frame 626:
+Angle: 1.19
+Class: A
+
+Frame 627:
+Angle: 1.19
+Class: A
+
+Frame 628:
+Angle: 1.12
+Class: A
+
+Frame 629:
+Angle: 0.87
+Class: C
+
+Frame 630:
+Angle: 1.57
+Class: A
+
+Frame 631:
+Angle: 0.99
+Class: C
+
+Frame 632:
+Angle: 1.61
+Class: A
+
+Frame 633:
+Angle: 1.28
+Class: C
+
+Frame 634:
+Angle: 2.52
+Class: C
+
+Frame 635:
+Angle: 0.74
+Class: C
+
+Frame 636:
+Angle: 1.03
+Class: C
+
+Frame 637:
+Angle: 1.22
+Class: C
+
+Frame 638:
+Angle: 40.06
+Class: B
+
+Frame 639:
+Angle: 39.72
+Class: B
+
+Frame 640:
+Angle: 40.07
+Class: B
+
+Frame 641:
+Angle: 39.83
+Class: B
+
+Frame 642:
+Angle: 39.73
+Class: B
+
+Frame 643:
+Angle: 2.24
+Class: B
+
+Frame 644:
+Angle: 80.78
+Class: B
+
+Frame 645:
+Angle: 80.99
+Class: B
+
+Frame 646:
+Angle: 40.76
+Class: B
+
+Frame 647:
+Angle: 40.38
+Class: B
+
+Frame 648:
+Angle: 40.07
+Class: B
+
+Frame 649:
+Angle: 49.98
+Class: B
+
+Frame 650:
+Angle: 49.91
+Class: B
+
+Frame 651:
+Angle: 49.91
+Class: B
+
+Frame 652:
+Angle: 49.91
+Class: B
+
+Frame 653:
+Angle: 49.72
+Class: B
+
+Frame 654:
+Angle: 49.91
+Class: B
+
+Frame 655:
+Angle: 49.73
+Class: B
+
+Frame 656:
+Angle: 40.06
+Class: B
+
+Frame 657:
+Angle: 40.80
+Class: B
+
+Frame 658:
+Angle: 49.83
+Class: B
+
+Frame 659:
+Angle: 51.90
+Class: B
+
+Frame 660:
+Angle: 51.37
+Class: B
+
+Frame 661:
+Angle: 51.17
+Class: B
+
+Frame 662:
+Angle: 46.02
+Class: D
+
+Frame 663:
+Angle: 50.71
+Class: B
+
+Frame 664:
+Angle: 49.79
+Class: D
+
+Frame 665:
+Angle: 46.20
+Class: D
+
+Frame 666:
+Angle: 49.49
+Class: D
+
+Frame 667:
+Angle: 50.55
+Class: B
+
+Frame 668:
+Angle: 49.57
+Class: D
+
+Frame 669:
+Angle: 51.33
+Class: B
+
+Frame 670:
+Angle: 49.77
+Class: D
+
+Frame 671:
+Angle: 40.65
+Class: D
+
+Frame 672:
+Angle: 46.10
+Class: D
+
+Frame 673:
+Angle: 46.16
+Class: D
+
+Frame 674:
+Angle: 46.13
+Class: D
+
+Frame 675:
+Angle: 40.74
+Class: D
+
+Frame 676:
+Angle: 40.33
+Class: D
+
+Frame 677:
+Angle: 40.36
+Class: D
+
+Frame 678:
+Angle: 40.06
+Class: D
+
+Frame 679:
+Angle: 40.39
+Class: D
+
+Frame 680:
+Angle: 43.42
+Class: D
+
+Frame 681:
+Angle: 34.39
+Class: D
+
+Frame 682:
+Angle: 43.02
+Class: D
+
+Frame 683:
+Angle: 33.93
+Class: D
+
+Frame 684:
+Angle: 34.03
+Class: D
+
+Frame 685:
+Angle: 33.00
+Class: D
+
+Frame 686:
+Angle: 33.72
+Class: D
+
+Frame 687:
+Angle: 32.84
+Class: D
+
+Frame 688:
+Angle: 32.32
+Class: D
+
+Frame 689:
+Angle: 32.54
+Class: D
+
+Frame 690:
+Angle: 32.09
+Class: D
+
+Frame 691:
+Angle: 31.86
+Class: D
+
+Frame 692:
+Angle: 31.34
+Class: D
+
+Frame 693:
+Angle: 31.29
+Class: D
+
+Frame 694:
+Angle: 31.08
+Class: D
+
+Frame 695:
+Angle: 28.02
+Class: D
+
+Frame 696:
+Angle: 27.92
+Class: D
+
+Frame 697:
+Angle: 28.19
+Class: D
+
+Frame 698:
+Angle: 30.64
+Class: D
+
+Frame 699:
+Angle: 28.15
+Class: D
+
+Frame 700:
+Angle: 27.92
+Class: D
+
+Frame 701:
+Angle: 27.60
+Class: D
+
+Frame 702:
+Angle: 27.34
+Class: D
+
+Frame 703:
+Angle: 27.19
+Class: D
+
+Frame 704:
+Angle: 27.82
+Class: D
+
+Frame 705:
+Angle: 27.74
+Class: D
+
+Frame 706:
+Angle: 27.74
+Class: D
+
+Frame 707:
+Angle: 27.87
+Class: D
+
+Frame 708:
+Angle: 27.51
+Class: D
+
+Frame 709:
+Angle: 27.49
+Class: D
+
+Frame 710:
+Angle: 27.29
+Class: D
+
+Frame 711:
+Angle: 27.15
+Class: D
+
+Frame 712:
+Angle: 27.39
+Class: D
+
+Frame 713:
+Angle: 26.22
+Class: D
+
+Frame 714:
+Angle: 27.11
+Class: D
+
+Frame 715:
+Angle: 26.97
+Class: D
+
+Frame 716:
+Angle: 27.74
+Class: D
+
+Frame 717:
+Angle: 26.81
+Class: D
+
+Frame 718:
+Angle: 26.44
+Class: D
+
+Frame 719:
+Angle: 26.24
+Class: D
+
+Frame 720:
+Angle: 26.82
+Class: D
+
+Frame 721:
+Angle: 25.55
+Class: D
+
+Frame 722:
+Angle: 25.62
+Class: D
+
+Frame 723:
+Angle: 25.60
+Class: D
+
+Frame 724:
+Angle: 25.46
+Class: D
+
+Frame 725:
+Angle: 25.25
+Class: D
+
+Frame 726:
+Angle: 25.61
+Class: D
+
+Frame 727:
+Angle: 25.39
+Class: D
+
+Frame 728:
+Angle: 25.33
+Class: D
+
+Frame 729:
+Angle: 25.61
+Class: D
+
+Frame 730:
+Angle: 25.16
+Class: D
+
+Frame 731:
+Angle: 24.92
+Class: D
+
+Frame 732:
+Angle: 25.58
+Class: D
+
+Frame 733:
+Angle: 25.06
+Class: D
+
+Frame 734:
+Angle: 24.97
+Class: D
+
+Frame 735:
+Angle: 24.92
+Class: D
+
+Frame 736:
+Angle: 24.62
+Class: D
+
+Frame 737:
+Angle: 23.38
+Class: D
+
+Frame 738:
+Angle: 23.75
+Class: D
+
+Frame 739:
+Angle: 21.68
+Class: D
+
+Frame 740:
+Angle: 21.71
+Class: D
+
+Frame 741:
+Angle: 18.41
+Class: D
+
+Frame 742:
+Angle: 17.31
+Class: D
+
+Frame 743:
+Angle: 16.29
+Class: B
+
+Frame 744:
+Angle: 15.76
+Class: B
+
+Frame 745:
+Angle: 14.28
+Class: B
+
+Frame 746:
+Angle: 12.83
+Class: B
+
+Frame 747:
+Angle: 12.29
+Class: B
+
+Frame 748:
+Angle: 12.93
+Class: B
+
+Frame 749:
+Angle: 12.93
+Class: B
+
+Frame 750:
+Angle: 11.72
+Class: B
+
+Frame 751:
+Angle: 10.96
+Class: B
+
+Frame 752:
+Angle: 12.96
+Class: B
+
+Frame 753:
+Angle: 12.28
+Class: B
+
+Frame 754:
+Angle: 10.69
+Class: B
+
+Frame 755:
+Angle: 12.07
+Class: B
+
+Frame 756:
+Angle: 12.45
+Class: B
+
+Frame 757:
+Angle: 12.73
+Class: B
+
+Frame 758:
+Angle: 11.53
+Class: B
+
+Frame 759:
+Angle: 12.03
+Class: B
+
+Frame 760:
+Angle: 12.04
+Class: B
+
+Frame 761:
+Angle: 12.16
+Class: B
+
+Frame 762:
+Angle: 12.10
+Class: B
+
+Frame 763:
+Angle: 11.91
+Class: B
+
+Frame 764:
+Angle: 11.84
+Class: B
+
+Frame 765:
+Angle: 11.45
+Class: B
+
+Frame 766:
+Angle: 11.94
+Class: B
+
+Frame 767:
+Angle: 12.83
+Class: B
+
+Frame 768:
+Angle: 11.30
+Class: B
+
+Frame 769:
+Angle: 11.61
+Class: B
+
+Frame 770:
+Angle: 11.61
+Class: B
+
+Frame 771:
+Angle: 11.35
+Class: B
+
+Frame 772:
+Angle: 12.44
+Class: B
+
+Frame 773:
+Angle: 11.76
+Class: B
+
+Frame 774:
+Angle: 12.55
+Class: B
+
+Frame 775:
+Angle: 12.49
+Class: B
+
+Frame 776:
+Angle: 12.44
+Class: B
+
+Frame 777:
+Angle: 12.53
+Class: B
+
+Frame 778:
+Angle: 12.85
+Class: B
+
+Frame 779:
+Angle: 12.95
+Class: B
+
+Frame 780:
+Angle: 13.01
+Class: B
+
+Frame 781:
+Angle: 13.01
+Class: B
+
+Frame 782:
+Angle: 13.01
+Class: B
+
+Frame 783:
+Angle: 13.01
+Class: B
+
+Frame 784:
+Angle: 13.01
+Class: B
+
+Frame 785:
+Angle: 12.65
+Class: B
+
+Frame 786:
+Angle: 13.52
+Class: B
+
+Frame 787:
+Angle: 13.67
+Class: B
+
+Frame 788:
+Angle: 13.28
+Class: B
+
+Frame 789:
+Angle: 12.95
+Class: B
+
+Frame 790:
+Angle: 13.08
+Class: B
+
+Frame 791:
+Angle: 13.72
+Class: B
+
+Frame 792:
+Angle: 13.63
+Class: B
+
+Frame 793:
+Angle: 12.93
+Class: B
+
+Frame 794:
+Angle: 13.09
+Class: B
+
+Frame 795:
+Angle: 12.89
+Class: B
+
+Frame 796:
+Angle: 12.73
+Class: B
+
+Frame 797:
+Angle: 12.73
+Class: B
+
+Frame 798:
+Angle: 12.73
+Class: B
+
+Frame 799:
+Angle: 12.74
+Class: B
+
+Frame 800:
+Angle: 12.74
+Class: B
+
+Frame 801:
+Angle: 12.56
+Class: B
+
+Frame 802:
+Angle: 12.56
+Class: B
+
+Frame 803:
+Angle: 12.07
+Class: B
+
+Frame 804:
+Angle: 12.38
+Class: B
+
+Frame 805:
+Angle: 12.38
+Class: B
+
+Frame 806:
+Angle: 12.54
+Class: B
+
+Frame 807:
+Angle: 12.38
+Class: B
+
+Frame 808:
+Angle: 11.60
+Class: B
+
+Frame 809:
+Angle: 11.33
+Class: B
+
+Frame 810:
+Angle: 11.20
+Class: B
+
+Frame 811:
+Angle: 11.20
+Class: B
+
+Frame 812:
+Angle: 11.60
+Class: B
+
+Frame 813:
+Angle: 12.33
+Class: B
+
+Frame 814:
+Angle: 11.98
+Class: B
+
+Frame 815:
+Angle: 12.22
+Class: B
+
+Frame 816:
+Angle: 12.33
+Class: B
+
+Frame 817:
+Angle: 11.97
+Class: B
+
+Frame 818:
+Angle: 11.99
+Class: B
+
+Frame 819:
+Angle: 11.98
+Class: B
+
+Frame 820:
+Angle: 12.61
+Class: B
+
+Frame 821:
+Angle: 12.44
+Class: B
+
+Frame 822:
+Angle: 13.08
+Class: B
+
+Frame 823:
+Angle: 13.14
+Class: B
+
+Frame 824:
+Angle: 13.04
+Class: B
+
+Frame 825:
+Angle: 12.76
+Class: B
+
+Frame 826:
+Angle: 12.70
+Class: B
+
+Frame 827:
+Angle: 13.14
+Class: B
+
+Frame 828:
+Angle: 12.98
+Class: B
+
+Frame 829:
+Angle: 12.89
+Class: B
+
+Frame 830:
+Angle: 11.63
+Class: B
+
+Frame 831:
+Angle: 11.51
+Class: B
+
+Frame 832:
+Angle: 11.97
+Class: B
+
+Frame 833:
+Angle: 11.69
+Class: B
+
+Frame 834:
+Angle: 11.25
+Class: B
+
+Frame 835:
+Angle: 11.44
+Class: B
+
+Frame 836:
+Angle: 11.66
+Class: B
+
+Frame 837:
+Angle: 11.64
+Class: B
+
+Frame 838:
+Angle: 11.96
+Class: B
+
+Frame 839:
+Angle: 10.83
+Class: B
+
+Frame 840:
+Angle: 10.80
+Class: B
+
+Frame 841:
+Angle: 10.80
+Class: B
+
+Frame 842:
+Angle: 10.80
+Class: B
+
+Frame 843:
+Angle: 11.41
+Class: B
+
+Frame 844:
+Angle: 11.19
+Class: B
+
+Frame 845:
+Angle: 11.07
+Class: B
+
+Frame 846:
+Angle: 10.33
+Class: B
+
+Frame 847:
+Angle: 10.56
+Class: B
+
+Frame 848:
+Angle: 11.50
+Class: B
+
+Frame 849:
+Angle: 11.08
+Class: B
+
+Frame 850:
+Angle: 10.88
+Class: B
+
+Frame 851:
+Angle: 9.89
+Class: B
+
+Frame 852:
+Angle: 10.14
+Class: B
+
+Frame 853:
+Angle: 10.91
+Class: B
+
+Frame 854:
+Angle: 11.45
+Class: B
+
+Frame 855:
+Angle: 11.43
+Class: B
+
+Frame 856:
+Angle: 10.50
+Class: B
+
+Frame 857:
+Angle: 10.82
+Class: B
+
+Frame 858:
+Angle: 10.58
+Class: B
+
+Frame 859:
+Angle: 10.45
+Class: B
+
+Frame 860:
+Angle: 10.13
+Class: B
+
+Frame 861:
+Angle: 10.13
+Class: B
+
+Frame 862:
+Angle: 10.46
+Class: B
+
+Frame 863:
+Angle: 10.24
+Class: B
+
+Frame 864:
+Angle: 10.29
+Class: B
+
+Frame 865:
+Angle: 10.38
+Class: B
+
+Frame 866:
+Angle: 10.11
+Class: B
+
+Frame 867:
+Angle: 10.47
+Class: B
+
+Frame 868:
+Angle: 10.56
+Class: B
+
+Frame 869:
+Angle: 10.40
+Class: B
+
+Frame 870:
+Angle: 9.89
+Class: B
+
+Frame 871:
+Angle: 9.94
+Class: B
+
+Frame 872:
+Angle: 9.52
+Class: B
+
+Frame 873:
+Angle: 9.47
+Class: B
+
+Frame 874:
+Angle: 9.64
+Class: B
+
+Frame 875:
+Angle: 9.64
+Class: B
+
+Frame 876:
+Angle: 9.64
+Class: B
+
+Frame 877:
+Angle: 9.85
+Class: B
+
+Frame 878:
+Angle: 10.08
+Class: B
+
+Frame 879:
+Angle: 10.09
+Class: B
+
+Frame 880:
+Angle: 10.10
+Class: B
+
+Frame 881:
+Angle: 9.36
+Class: B
+
+Frame 882:
+Angle: 9.26
+Class: B
+
+Frame 883:
+Angle: 9.28
+Class: B
+
+Frame 884:
+Angle: 10.52
+Class: B
+
+Frame 885:
+Angle: 9.98
+Class: B
+
+Frame 886:
+Angle: 9.30
+Class: B
+
+Frame 887:
+Angle: 10.33
+Class: B
+
+Frame 888:
+Angle: 10.74
+Class: B
+
+Frame 889:
+Angle: 11.25
+Class: B
+
+Frame 890:
+Angle: 10.34
+Class: B
+
+Frame 891:
+Angle: 12.37
+Class: B
+
+Frame 892:
+Angle: 11.60
+Class: B
+
+Frame 893:
+Angle: 11.90
+Class: B
+
+Frame 894:
+Angle: 12.11
+Class: B
+
+Frame 895:
+Angle: 11.77
+Class: B
+
+Frame 896:
+Angle: 11.23
+Class: B
+
+Frame 897:
+Angle: 10.91
+Class: B
+
+Frame 898:
+Angle: 11.83
+Class: B
+
+Frame 899:
+Angle: 11.17
+Class: B
+
+Frame 900:
+Angle: 10.96
+Class: B
+
+Frame 901:
+Angle: 11.73
+Class: D
+
+Frame 902:
+Angle: 11.73
+Class: D
+
+Frame 903:
+Angle: 12.47
+Class: D
+
+Frame 904:
+Angle: 11.23
+Class: B
+
+Frame 905:
+Angle: 12.96
+Class: D
+
+Frame 906:
+Angle: 11.84
+Class: B
+
+Frame 907:
+Angle: 11.32
+Class: B
+
+Frame 908:
+Angle: 11.46
+Class: B
+
+Frame 909:
+Angle: 13.44
+Class: B
+
+Frame 910:
+Angle: 13.32
+Class: D
+
+Frame 911:
+Angle: 11.98
+Class: D
+
+Frame 912:
+Angle: 12.12
+Class: B
+
+Frame 913:
+Angle: 11.85
+Class: B
+
+Frame 914:
+Angle: 10.41
+Class: B
+
+Frame 915:
+Angle: 10.56
+Class: B
+
+Frame 916:
+Angle: 9.92
+Class: B
+
+Frame 917:
+Angle: 9.12
+Class: B
+
+Frame 918:
+Angle: 9.23
+Class: B
+
+Frame 919:
+Angle: 9.11
+Class: B
+
+Frame 920:
+Angle: 9.76
+Class: B
+
+Frame 921:
+Angle: 9.56
+Class: B
+
+Frame 922:
+Angle: 9.63
+Class: B
+
+Frame 923:
+Angle: 9.17
+Class: B
+
+Frame 924:
+Angle: 8.55
+Class: B
+
+Frame 925:
+Angle: 8.96
+Class: B
+
+Frame 926:
+Angle: 10.34
+Class: B
+
+Frame 927:
+Angle: 9.19
+Class: B
+
+Frame 928:
+Angle: 9.89
+Class: B
+
+Frame 929:
+Angle: 9.38
+Class: B
+
+Frame 930:
+Angle: 11.31
+Class: B
+
+Frame 931:
+Angle: 11.09
+Class: B
+
+Frame 932:
+Angle: 10.32
+Class: B
+
+Frame 933:
+Angle: 11.35
+Class: B
+
+Frame 934:
+Angle: 10.37
+Class: B
+
+Frame 935:
+Angle: 10.23
+Class: B
+
+Frame 936:
+Angle: 10.37
+Class: B
+
+Frame 937:
+Angle: 11.13
+Class: B
+
+Frame 938:
+Angle: 11.33
+Class: B
+
+Frame 939:
+Angle: 11.52
+Class: B
+
+Frame 940:
+Angle: 12.30
+Class: B
+
+Frame 941:
+Angle: 12.49
+Class: D
+
+Frame 942:
+Angle: 10.65
+Class: B
+
+Frame 943:
+Angle: 11.44
+Class: D
+
+Frame 944:
+Angle: 10.51
+Class: B
+
+Frame 945:
+Angle: 10.47
+Class: B
+
+Frame 946:
+Angle: 9.40
+Class: B
+
+Frame 947:
+Angle: 8.46
+Class: B
+
+Frame 948:
+Angle: 9.55
+Class: B
+
+Frame 949:
+Angle: 9.60
+Class: B
+
+Frame 950:
+Angle: 9.01
+Class: B
+
+Frame 951:
+Angle: 9.19
+Class: B
+
+Frame 952:
+Angle: 9.48
+Class: B
+
+Frame 953:
+Angle: 9.11
+Class: B
+
+Frame 954:
+Angle: 9.13
+Class: B
+
+Frame 955:
+Angle: 10.59
+Class: B
+
+Frame 956:
+Angle: 10.23
+Class: B
+
+Frame 957:
+Angle: 10.07
+Class: B
+
+Frame 958:
+Angle: 10.27
+Class: D
+
+Frame 959:
+Angle: 10.35
+Class: B
+
+Frame 960:
+Angle: 10.36
+Class: B
+
+Frame 961:
+Angle: 10.31
+Class: B
+
+Frame 962:
+Angle: 10.20
+Class: B
+
+Frame 963:
+Angle: 10.17
+Class: B
+
+Frame 964:
+Angle: 10.57
+Class: D
+
+Frame 965:
+Angle: 9.10
+Class: B
+
+Frame 966:
+Angle: 8.85
+Class: B
+
+Frame 967:
+Angle: 9.04
+Class: B
+
+Frame 968:
+Angle: 8.62
+Class: B
+
+Frame 969:
+Angle: 7.29
+Class: B
+
+Frame 970:
+Angle: 7.48
+Class: B
+
+Frame 971:
+Angle: 6.89
+Class: B
+
+Frame 972:
+Angle: 7.94
+Class: B
+
+Frame 973:
+Angle: 8.21
+Class: B
+
+Frame 974:
+Angle: 8.23
+Class: B
+
+Frame 975:
+Angle: 8.42
+Class: B
+
+Frame 976:
+Angle: 8.43
+Class: B
+
+Frame 977:
+Angle: 6.90
+Class: B
+
+Frame 978:
+Angle: 7.64
+Class: B
+
+Frame 979:
+Angle: 7.74
+Class: B
+
+Frame 980:
+Angle: 7.72
+Class: B
+
+Frame 981:
+Angle: 7.24
+Class: B
+
+Frame 982:
+Angle: 8.13
+Class: B
+
+Frame 983:
+Angle: 9.22
+Class: B
+
+Frame 984:
+Angle: 7.95
+Class: B
+
+Frame 985:
+Angle: 8.43
+Class: B
+
+Frame 986:
+Angle: 8.10
+Class: B
+
+Frame 987:
+Angle: 8.21
+Class: B
+
+Frame 988:
+Angle: 8.41
+Class: B
+
+Frame 989:
+Angle: 8.41
+Class: B
+
+Frame 990:
+Angle: 7.25
+Class: B
+
+Frame 991:
+Angle: 7.77
+Class: B
+
+Frame 992:
+Angle: 7.71
+Class: B
+
+Frame 993:
+Angle: 8.01
+Class: B
+
+Frame 994:
+Angle: 7.94
+Class: B
+
+Frame 995:
+Angle: 8.23
+Class: B
+
+Frame 996:
+Angle: 7.82
+Class: B
+
+Frame 997:
+Angle: 7.72
+Class: B
+
+Frame 998:
+Angle: 7.50
+Class: B
+
+Frame 999:
+Angle: 8.00
+Class: B
+
+Frame 1000:
+Angle: 7.31
+Class: B
+
+Frame 1001:
+Angle: 6.72
+Class: B
+
+Frame 1002:
+Angle: 6.47
+Class: B
+
+Frame 1003:
+Angle: 7.69
+Class: B
+
+Frame 1004:
+Angle: 6.81
+Class: A
+
+Frame 1005:
+Angle: 7.09
+Class: A
+
+Frame 1006:
+Angle: 7.19
+Class: A
+
+Frame 1007:
+Angle: 6.70
+Class: A
+
+Frame 1008:
+Angle: 6.84
+Class: A
+
+Frame 1009:
+Angle: 7.14
+Class: A
+
+Frame 1010:
+Angle: 6.67
+Class: A
+
+Frame 1011:
+Angle: 7.14
+Class: A
+
+Frame 1012:
+Angle: 7.09
+Class: A
+
+Frame 1013:
+Angle: 7.33
+Class: A
+
+Frame 1014:
+Angle: 6.55
+Class: A
+
+Frame 1015:
+Angle: 6.36
+Class: A
+
+Frame 1016:
+Angle: 6.56
+Class: A
+
+Frame 1017:
+Angle: 6.63
+Class: A
+
+Frame 1018:
+Angle: 6.63
+Class: A
+
+Frame 1019:
+Angle: 5.83
+Class: A
+
+Frame 1020:
+Angle: 5.82
+Class: A
+
+Frame 1021:
+Angle: 4.96
+Class: A
+
+Frame 1022:
+Angle: 4.44
+Class: A
+
+Frame 1023:
+Angle: 3.88
+Class: A
+
+Frame 1024:
+Angle: 4.10
+Class: A
+
+Frame 1025:
+Angle: 2.54
+Class: A
+
+Frame 1026:
+Angle: 2.78
+Class: A
+
+Frame 1027:
+Angle: 2.71
+Class: A
+
+Frame 1028:
+Angle: 2.60
+Class: A
+
+Frame 1029:
+Angle: 1.03
+Class: A
+
+Frame 1030:
+Angle: 1.22
+Class: A
+
+Frame 1031:
+Angle: 0.93
+Class: A
+
+Frame 1032:
+Angle: 0.83
+Class: A
+
+Frame 1033:
+Angle: 0.64
+Class: A
+
+Frame 1034:
+Angle: 0.76
+Class: A
+
+Frame 1035:
+Angle: 0.62
+Class: A
+
+Frame 1036:
+Angle: 0.43
+Class: A
+
+Frame 1037:
+Angle: 0.45
+Class: A
+
+Frame 1038:
+Angle: 0.77
+Class: A
+
+Frame 1039:
+Angle: 2.92
+Class: A
+
+Frame 1040:
+Angle: 1.84
+Class: A
+
+Frame 1041:
+Angle: 2.31
+Class: A
+
+Frame 1042:
+Angle: 3.44
+Class: A
+
+Frame 1043:
+Angle: 3.67
+Class: A
+
+Frame 1044:
+Angle: 4.14
+Class: A
+
+Frame 1045:
+Angle: 3.63
+Class: A
+
+Frame 1046:
+Angle: 4.88
+Class: A
+
+Frame 1047:
+Angle: 3.92
+Class: A
+
+Frame 1048:
+Angle: 3.97
+Class: A
+
+Frame 1049:
+Angle: 5.57
+Class: A
+
+Frame 1050:
+Angle: 5.82
+Class: A
+
+Frame 1051:
+Angle: 5.93
+Class: A
+
+Frame 1052:
+Angle: 6.56
+Class: A
+
+Frame 1053:
+Angle: 5.35
+Class: A
+
+Frame 1054:
+Angle: 6.46
+Class: A
+
+Frame 1055:
+Angle: 6.50
+Class: A
+
+Frame 1056:
+Angle: 5.76
+Class: A
+
+Frame 1057:
+Angle: 5.91
+Class: A
+
+Frame 1058:
+Angle: 6.37
+Class: A
+
+Frame 1059:
+Angle: 7.90
+Class: A
+
+Frame 1060:
+Angle: 8.05
+Class: A
+
+Frame 1063:
+Angle: 6.96
+Class: A
+
+Frame 1064:
+Angle: 6.49
+Class: A
+
+Frame 1065:
+Angle: 6.54
+Class: A
+
+Frame 1066:
+Angle: 7.94
+Class: A
+
+Frame 1067:
+Angle: 8.14
+Class: A
+
+Frame 1068:
+Angle: 7.25
+Class: A
+
+Frame 1069:
+Angle: 7.39
+Class: A
+
+Frame 1070:
+Angle: 7.82
+Class: A
+
+Frame 1071:
+Angle: 6.99
+Class: A
+
+Frame 1072:
+Angle: 8.65
+Class: A
+
+Frame 1073:
+Angle: 7.02
+Class: A
+
+Frame 1074:
+Angle: 7.63
+Class: A
+
+Frame 1075:
+Angle: 7.93
+Class: A
+
+Frame 1076:
+Angle: 7.93
+Class: A
+
+Frame 1077:
+Angle: 8.57
+Class: A
+
+Frame 1078:
+Angle: 8.90
+Class: A
+
+Frame 1079:
+Angle: 8.31
+Class: A
+
+Frame 1080:
+Angle: 8.72
+Class: A
+
+Frame 1081:
+Angle: 8.47
+Class: A
+
+Frame 1082:
+Angle: 8.30
+Class: A
+
+Frame 1083:
+Angle: 8.42
+Class: A
+
+Frame 1084:
+Angle: 8.84
+Class: A
+
+Frame 1085:
+Angle: 8.90
+Class: A
+
+Frame 1086:
+Angle: 9.44
+Class: A
+
+Frame 1087:
+Angle: 9.27
+Class: A
+
+Frame 1088:
+Angle: 9.38
+Class: A
+
+Frame 1089:
+Angle: 9.31
+Class: A
+
+Frame 1090:
+Angle: 9.22
+Class: A
+
+Frame 1091:
+Angle: 9.18
+Class: A
+
+Frame 1092:
+Angle: 10.55
+Class: D
+
+Frame 1093:
+Angle: 11.05
+Class: D
+
+Frame 1094:
+Angle: 11.74
+Class: D
+
+Frame 1095:
+Angle: 10.99
+Class: D
+
+Frame 1096:
+Angle: 11.02
+Class: D
+
+Frame 1097:
+Angle: 10.96
+Class: D
+
+Frame 1098:
+Angle: 11.30
+Class: D
+
+Frame 1099:
+Angle: 10.67
+Class: D
+
+Frame 1100:
+Angle: 10.73
+Class: D
+
+Frame 1101:
+Angle: 10.74
+Class: D
+
+Frame 1102:
+Angle: 10.84
+Class: D
+
+Frame 1103:
+Angle: 11.52
+Class: D
+
+Frame 1104:
+Angle: 11.48
+Class: D
+
+Frame 1105:
+Angle: 11.10
+Class: D
+
+Frame 1106:
+Angle: 11.01
+Class: D
+
+Frame 1107:
+Angle: 11.33
+Class: D
+
+Frame 1108:
+Angle: 11.38
+Class: D
+
+Frame 1109:
+Angle: 11.03
+Class: D
+
+Frame 1110:
+Angle: 10.93
+Class: D
+
+Frame 1111:
+Angle: 9.29
+Class: C
+
+Frame 1112:
+Angle: 9.54
+Class: A
+
+Frame 1113:
+Angle: 9.68
+Class: A
+
+Frame 1114:
+Angle: 9.20
+Class: A
+
+Frame 1115:
+Angle: 9.25
+Class: A
+
+Frame 1116:
+Angle: 9.31
+Class: A
+
+Frame 1117:
+Angle: 9.40
+Class: A
+
+Frame 1118:
+Angle: 10.06
+Class: D
+
+Frame 1119:
+Angle: 10.17
+Class: D
+
+Frame 1120:
+Angle: 10.34
+Class: D
+
+Frame 1121:
+Angle: 9.99
+Class: D
+
+Frame 1122:
+Angle: 10.12
+Class: D
+
+Frame 1123:
+Angle: 10.81
+Class: D
+
+Frame 1124:
+Angle: 10.11
+Class: D
+
+Frame 1125:
+Angle: 9.04
+Class: C
+
+Frame 1126:
+Angle: 9.08
+Class: C
+
+Frame 1127:
+Angle: 8.89
+Class: C
+
+Frame 1128:
+Angle: 9.32
+Class: A
+
+Frame 1129:
+Angle: 9.02
+Class: C
+
+Frame 1130:
+Angle: 9.32
+Class: A
+
+Frame 1131:
+Angle: 9.38
+Class: A
+
+Frame 1132:
+Angle: 11.28
+Class: D
+
+Frame 1133:
+Angle: 11.20
+Class: D
+
+Frame 1134:
+Angle: 11.29
+Class: D
+
+Frame 1135:
+Angle: 8.17
+Class: C
+
+Frame 1136:
+Angle: 7.52
+Class: C
+
+Frame 1137:
+Angle: 7.52
+Class: C
+
+Frame 1138:
+Angle: 7.96
+Class: A
+
+Frame 1139:
+Angle: 8.07
+Class: A
+
+Frame 1140:
+Angle: 7.30
+Class: A
+
+Frame 1141:
+Angle: 7.39
+Class: A
+
+Frame 1142:
+Angle: 7.72
+Class: A
+
+Frame 1143:
+Angle: 8.27
+Class: A
+
+Frame 1144:
+Angle: 8.43
+Class: A
+
+Frame 1145:
+Angle: 7.30
+Class: A
+
+Frame 1146:
+Angle: 3.64
+Class: A
+
+Frame 1147:
+Angle: 3.87
+Class: A
+
+Frame 1148:
+Angle: 4.19
+Class: A
+
+Frame 1149:
+Angle: 4.43
+Class: A
+
+Frame 1150:
+Angle: 4.15
+Class: A
+
+Frame 1151:
+Angle: 4.03
+Class: A
+
+Frame 1152:
+Angle: 4.18
+Class: A
+
+Frame 1153:
+Angle: 2.70
+Class: A
+
+Frame 1154:
+Angle: 3.74
+Class: A
+
+Frame 1155:
+Angle: 3.11
+Class: A
+
+Frame 1156:
+Angle: 3.29
+Class: A
+
+Frame 1157:
+Angle: 1.20
+Class: A
+
+Frame 1158:
+Angle: 3.19
+Class: A
+
+Frame 1159:
+Angle: 1.82
+Class: A
+
+Frame 1160:
+Angle: 1.61
+Class: A
+
+Frame 1161:
+Angle: 1.48
+Class: A
+
+Frame 1162:
+Angle: 1.32
+Class: A
+
+Frame 1163:
+Angle: 0.37
+Class: A
+
+Frame 1164:
+Angle: 0.16
+Class: A
+
+Frame 1165:
+Angle: 1.86
+Class: A
+
+Frame 1166:
+Angle: 2.12
+Class: A
+
+Frame 1167:
+Angle: 0.35
+Class: A
+
+Frame 1168:
+Angle: 0.30
+Class: A
+
+Frame 1169:
+Angle: 0.09
+Class: A
+
+Frame 1170:
+Angle: 1.71
+Class: A
+
+Frame 1171:
+Angle: 2.22
+Class: A
+
+Frame 1172:
+Angle: 1.71
+Class: A
+
+Frame 1173:
+Angle: 2.62
+Class: A
+
+Frame 1174:
+Angle: 2.62
+Class: A
+
+Frame 1175:
+Angle: 2.72
+Class: A
+
+Frame 1176:
+Angle: 4.00
+Class: A
+
+Frame 1177:
+Angle: 2.17
+Class: A
+
+Frame 1178:
+Angle: 1.35
+Class: A
+
+Frame 1179:
+Angle: 3.15
+Class: A
+
+Frame 1180:
+Angle: 3.00
+Class: A
+
+Frame 1181:
+Angle: 3.25
+Class: A
+
+Frame 1182:
+Angle: 3.09
+Class: A
+
+Frame 1183:
+Angle: 2.14
+Class: A
+
+Frame 1184:
+Angle: 2.02
+Class: A
+
+Frame 1185:
+Angle: 2.10
+Class: A
+
+Frame 1186:
+Angle: 2.70
+Class: B
+
+Frame 1187:
+Angle: 2.69
+Class: A
+
+Frame 1188:
+Angle: 3.07
+Class: A
+
+Frame 1189:
+Angle: 2.96
+Class: A
+
+Frame 1190:
+Angle: 3.19
+Class: B
+
+Frame 1191:
+Angle: 3.35
+Class: B
+
+Frame 1192:
+Angle: 3.20
+Class: B
+
+Frame 1193:
+Angle: 3.20
+Class: B
+
+Frame 1194:
+Angle: 3.20
+Class: B
+
+Frame 1195:
+Angle: 3.43
+Class: B
+
+Frame 1196:
+Angle: 3.49
+Class: B
+
+Frame 1197:
+Angle: 3.52
+Class: B
+
+Frame 1198:
+Angle: 3.41
+Class: B
+
+Frame 1199:
+Angle: 3.29
+Class: B
+
+Frame 1200:
+Angle: 26.35
+Class: B
+
+Frame 1201:
+Angle: 26.35
+Class: B
+
+Frame 1202:
+Angle: 3.29
+Class: B
+
+Frame 1203:
+Angle: 26.28
+Class: B
+
+Frame 1204:
+Angle: 26.28
+Class: B
+
+Frame 1205:
+Angle: 26.24
+Class: B
+
+Frame 1206:
+Angle: 26.28
+Class: B
+
+Frame 1207:
+Angle: 26.28
+Class: B
+
+Frame 1208:
+Angle: 26.26
+Class: B
+
+Frame 1209:
+Angle: 26.28
+Class: B
+
+Frame 1210:
+Angle: 26.32
+Class: B
+
+Frame 1211:
+Angle: 26.12
+Class: B
+
+Frame 1212:
+Angle: 26.19
+Class: B
+
+Frame 1213:
+Angle: 26.12
+Class: B
+
+Frame 1214:
+Angle: 26.35
+Class: B
+
+Frame 1215:
+Angle: 26.17
+Class: B
+
+Frame 1216:
+Angle: 26.22
+Class: B
+
+Frame 1217:
+Angle: 26.17
+Class: B
+
+Frame 1218:
+Angle: 26.21
+Class: B
+
+Frame 1219:
+Angle: 26.21
+Class: B
+
+Frame 1220:
+Angle: 26.21
+Class: B
+
+Frame 1221:
+Angle: 26.21
+Class: B
+
+Frame 1222:
+Angle: 26.21
+Class: B
+
+Frame 1223:
+Angle: 26.01
+Class: B
+
+Frame 1224:
+Angle: 17.63
+Class: B
+
+Frame 1225:
+Angle: 17.63
+Class: B
+
+Frame 1226:
+Angle: 17.92
+Class: B
+
+Frame 1227:
+Angle: 17.76
+Class: B
+
+Frame 1228:
+Angle: 17.92
+Class: B
+
+Frame 1229:
+Angle: 17.81
+Class: B
+
+Frame 1230:
+Angle: 17.81
+Class: B
+
+Frame 1231:
+Angle: 17.81
+Class: B
+
+Frame 1232:
+Angle: 17.81
+Class: B
+
+Frame 1233:
+Angle: 17.79
+Class: B
+
+Frame 1234:
+Angle: 17.79
+Class: B
+
+Frame 1235:
+Angle: 17.79
+Class: B
+
+Frame 1236:
+Angle: 17.99
+Class: B
+
+Frame 1237:
+Angle: 17.99
+Class: B
+
+Frame 1238:
+Angle: 17.99
+Class: B
+
+Frame 1239:
+Angle: 17.99
+Class: B
+
+Frame 1240:
+Angle: 17.99
+Class: B
+
+Frame 1241:
+Angle: 17.99
+Class: B
+
+Frame 1242:
+Angle: 17.92
+Class: B
+
+Frame 1243:
+Angle: 17.99
+Class: B
+
+Frame 1244:
+Angle: 17.92
+Class: B
+
+Frame 1245:
+Angle: 17.99
+Class: B
+
+Frame 1246:
+Angle: 17.92
+Class: B
+
+Frame 1247:
+Angle: 17.92
+Class: B
+
+Frame 1248:
+Angle: 17.92
+Class: B
+
+Frame 1249:
+Angle: 17.92
+Class: B
+
+Frame 1250:
+Angle: 18.74
+Class: B
+
+Frame 1251:
+Angle: 18.83
+Class: B
+
+Frame 1252:
+Angle: 18.74
+Class: B

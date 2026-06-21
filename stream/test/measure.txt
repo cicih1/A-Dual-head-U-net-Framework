@@ -1,0 +1,297 @@
+点击选择第一条直线的两个点 (图像: 1.jpg)
+点击选择第二条直线的两个点 (图像: 1.jpg)
+The angle between the two lines in 1.jpg is: 2.2013 degrees
+点击选择第一条直线的两个点 (图像: 10.jpg)
+点击选择第二条直线的两个点 (图像: 10.jpg)
+The angle between the two lines in 10.jpg is: 12.9422 degrees
+点击选择第一条直线的两个点 (图像: 11.jpg)
+点击选择第二条直线的两个点 (图像: 11.jpg)
+The angle between the two lines in 11.jpg is: 14.5372 degrees
+点击选择第一条直线的两个点 (图像: 12.jpg)
+点击选择第二条直线的两个点 (图像: 12.jpg)
+The angle between the two lines in 12.jpg is: 5.9352 degrees
+点击选择第一条直线的两个点 (图像: 13.jpg)
+点击选择第二条直线的两个点 (图像: 13.jpg)
+The angle between the two lines in 13.jpg is: 1.4357 degrees
+点击选择第一条直线的两个点 (图像: 14.jpg)
+点击选择第二条直线的两个点 (图像: 14.jpg)
+The angle between the two lines in 14.jpg is: 15.8849 degrees
+点击选择第一条直线的两个点 (图像: 15.jpg)
+点击选择第二条直线的两个点 (图像: 15.jpg)
+The angle between the two lines in 15.jpg is: 7.7196 degrees
+点击选择第一条直线的两个点 (图像: 16.jpg)
+点击选择第二条直线的两个点 (图像: 16.jpg)
+The angle between the two lines in 16.jpg is: 18.2784 degrees
+点击选择第一条直线的两个点 (图像: 17.jpg)
+点击选择第二条直线的两个点 (图像: 17.jpg)
+The angle between the two lines in 17.jpg is: 19.4065 degrees
+点击选择第一条直线的两个点 (图像: 18.jpg)
+点击选择第二条直线的两个点 (图像: 18.jpg)
+The angle between the two lines in 18.jpg is: 17.0673 degrees
+点击选择第一条直线的两个点 (图像: 19.jpg)
+点击选择第二条直线的两个点 (图像: 19.jpg)
+The angle between the two lines in 19.jpg is: 19.8186 degrees
+点击选择第一条直线的两个点 (图像: 2.jpg)
+点击选择第二条直线的两个点 (图像: 2.jpg)
+The angle between the two lines in 2.jpg is: 18.5118 degrees
+点击选择第一条直线的两个点 (图像: 20.jpg)
+点击选择第二条直线的两个点 (图像: 20.jpg)
+The angle between the two lines in 20.jpg is: 12.3698 degrees
+点击选择第一条直线的两个点 (图像: 21.jpg)
+点击选择第二条直线的两个点 (图像: 21.jpg)
+The angle between the two lines in 21.jpg is: 2.5503 degrees
+点击选择第一条直线的两个点 (图像: 22.jpg)
+点击选择第二条直线的两个点 (图像: 22.jpg)
+The angle between the two lines in 22.jpg is: 16.0331 degrees
+点击选择第一条直线的两个点 (图像: 23.jpg)
+点击选择第二条直线的两个点 (图像: 23.jpg)
+The angle between the two lines in 23.jpg is: 19.7595 degrees
+点击选择第一条直线的两个点 (图像: 24.jpg)
+点击选择第二条直线的两个点 (图像: 24.jpg)
+The angle between the two lines in 24.jpg is: 16.5989 degrees
+点击选择第一条直线的两个点 (图像: 25.jpg)
+点击选择第二条直线的两个点 (图像: 25.jpg)
+The angle between the two lines in 25.jpg is: 23.5923 degrees
+点击选择第一条直线的两个点 (图像: 26.jpg)
+点击选择第二条直线的两个点 (图像: 26.jpg)
+The angle between the two lines in 26.jpg is: 23.2592 degrees
+点击选择第一条直线的两个点 (图像: 27.jpg)
+点击选择第二条直线的两个点 (图像: 27.jpg)
+The angle between the two lines in 27.jpg is: 7.4417 degrees
+点击选择第一条直线的两个点 (图像: 28.jpg)
+点击选择第二条直线的两个点 (图像: 28.jpg)
+The angle between the two lines in 28.jpg is: 21.0413 degrees
+点击选择第一条直线的两个点 (图像: 29.jpg)
+点击选择第二条直线的两个点 (图像: 29.jpg)
+The angle between the two lines in 29.jpg is: 2.8824 degrees
+点击选择第一条直线的两个点 (图像: 3.jpg)
+点击选择第二条直线的两个点 (图像: 3.jpg)
+The angle between the two lines in 3.jpg is: 1.1842 degrees
+点击选择第一条直线的两个点 (图像: 30.jpg)
+点击选择第二条直线的两个点 (图像: 30.jpg)
+The angle between the two lines in 30.jpg is: 22.8156 degrees
+点击选择第一条直线的两个点 (图像: 31.jpg)
+点击选择第二条直线的两个点 (图像: 31.jpg)
+The angle between the two lines in 31.jpg is: 1.2489 degrees
+点击选择第一条直线的两个点 (图像: 32.jpg)
+点击选择第二条直线的两个点 (图像: 32.jpg)
+The angle between the two lines in 32.jpg is: 14.9109 degrees
+点击选择第一条直线的两个点 (图像: 33.jpg)
+点击选择第二条直线的两个点 (图像: 33.jpg)
+The angle between the two lines in 33.jpg is: 23.6069 degrees
+点击选择第一条直线的两个点 (图像: 34.jpg)
+点击选择第二条直线的两个点 (图像: 34.jpg)
+The angle between the two lines in 34.jpg is: 15.7847 degrees
+点击选择第一条直线的两个点 (图像: 35.jpg)
+点击选择第二条直线的两个点 (图像: 35.jpg)
+The angle between the two lines in 35.jpg is: 18.761 degrees
+点击选择第一条直线的两个点 (图像: 36.jpg)
+点击选择第二条直线的两个点 (图像: 36.jpg)
+The angle between the two lines in 36.jpg is: 5.9829 degrees
+点击选择第一条直线的两个点 (图像: 37.jpg)
+点击选择第二条直线的两个点 (图像: 37.jpg)
+The angle between the two lines in 37.jpg is: 2.7441 degrees
+点击选择第一条直线的两个点 (图像: 38.jpg)
+点击选择第二条直线的两个点 (图像: 38.jpg)
+The angle between the two lines in 38.jpg is: 23.437 degrees
+点击选择第一条直线的两个点 (图像: 39.jpg)
+点击选择第二条直线的两个点 (图像: 39.jpg)
+The angle between the two lines in 39.jpg is: 12.7021 degrees
+点击选择第一条直线的两个点 (图像: 4.jpg)
+点击选择第二条直线的两个点 (图像: 4.jpg)
+The angle between the two lines in 4.jpg is: 6.6902 degrees
+点击选择第一条直线的两个点 (图像: 40.jpg)
+点击选择第二条直线的两个点 (图像: 40.jpg)
+The angle between the two lines in 40.jpg is: 5.0888 degrees
+点击选择第一条直线的两个点 (图像: 41.jpg)
+点击选择第二条直线的两个点 (图像: 41.jpg)
+The angle between the two lines in 41.jpg is: 0.48105 degrees
+点击选择第一条直线的两个点 (图像: 42.jpg)
+点击选择第二条直线的两个点 (图像: 42.jpg)
+The angle between the two lines in 42.jpg is: 9.1906 degrees
+点击选择第一条直线的两个点 (图像: 43.jpg)
+点击选择第二条直线的两个点 (图像: 43.jpg)
+The angle between the two lines in 43.jpg is: 24.5505 degrees
+点击选择第一条直线的两个点 (图像: 44.jpg)
+点击选择第二条直线的两个点 (图像: 44.jpg)
+The angle between the two lines in 44.jpg is: 14.7055 degrees
+点击选择第一条直线的两个点 (图像: 45.jpg)
+点击选择第二条直线的两个点 (图像: 45.jpg)
+The angle between the two lines in 45.jpg is: 4.8961 degrees
+点击选择第一条直线的两个点 (图像: 46.jpg)
+点击选择第二条直线的两个点 (图像: 46.jpg)
+The angle between the two lines in 46.jpg is: 18.1057 degrees
+点击选择第一条直线的两个点 (图像: 47.jpg)
+点击选择第二条直线的两个点 (图像: 47.jpg)
+The angle between the two lines in 47.jpg is: 23.1381 degrees
+点击选择第一条直线的两个点 (图像: 48.jpg)
+点击选择第二条直线的两个点 (图像: 48.jpg)
+The angle between the two lines in 48.jpg is: 25.7939 degrees
+点击选择第一条直线的两个点 (图像: 49.jpg)
+点击选择第二条直线的两个点 (图像: 49.jpg)
+The angle between the two lines in 49.jpg is: 14.3362 degrees
+点击选择第一条直线的两个点 (图像: 5.jpg)
+点击选择第二条直线的两个点 (图像: 5.jpg)
+The angle between the two lines in 5.jpg is: 21.0375 degrees
+点击选择第一条直线的两个点 (图像: 6.jpg)
+点击选择第二条直线的两个点 (图像: 6.jpg)
+The angle between the two lines in 6.jpg is: 2.3619 degrees
+点击选择第一条直线的两个点 (图像: 7.jpg)
+点击选择第二条直线的两个点 (图像: 7.jpg)
+The angle between the two lines in 7.jpg is: 7.8836 degrees
+点击选择第一条直线的两个点 (图像: 8.jpg)
+点击选择第二条直线的两个点 (图像: 8.jpg)
+The angle between the two lines in 8.jpg is: 11.642 degrees
+点击选择第一条直线的两个点 (图像: 9.jpg)
+点击选择第二条直线的两个点 (图像: 9.jpg)
+The angle between the two lines in 9.jpg is: 19.2591 degrees
+
+
+点击选择第一条直线的两个点 (图像: 1.jpg)
+点击选择第二条直线的两个点 (图像: 1.jpg)
+The angle between the two lines in 1.jpg is: 4.1376 degrees
+点击选择第一条直线的两个点 (图像: 10.jpg)
+点击选择第二条直线的两个点 (图像: 10.jpg)
+The angle between the two lines in 10.jpg is: 9.2624 degrees
+点击选择第一条直线的两个点 (图像: 11.jpg)
+点击选择第二条直线的两个点 (图像: 11.jpg)
+The angle between the two lines in 11.jpg is: 12.8514 degrees
+点击选择第一条直线的两个点 (图像: 12.jpg)
+点击选择第二条直线的两个点 (图像: 12.jpg)
+The angle between the two lines in 12.jpg is: 0.92405 degrees
+点击选择第一条直线的两个点 (图像: 13.jpg)
+点击选择第二条直线的两个点 (图像: 13.jpg)
+The angle between the two lines in 13.jpg is: 0.77772 degrees
+点击选择第一条直线的两个点 (图像: 14.jpg)
+点击选择第二条直线的两个点 (图像: 14.jpg)
+The angle between the two lines in 14.jpg is: 15.1794 degrees
+点击选择第一条直线的两个点 (图像: 15.jpg)
+点击选择第二条直线的两个点 (图像: 15.jpg)
+The angle between the two lines in 15.jpg is: 5.6227 degrees
+点击选择第一条直线的两个点 (图像: 16.jpg)
+点击选择第二条直线的两个点 (图像: 16.jpg)
+The angle between the two lines in 16.jpg is: 25.6593 degrees
+点击选择第一条直线的两个点 (图像: 17.jpg)
+点击选择第二条直线的两个点 (图像: 17.jpg)
+The angle between the two lines in 17.jpg is: 20.5234 degrees
+点击选择第一条直线的两个点 (图像: 18.jpg)
+点击选择第二条直线的两个点 (图像: 18.jpg)
+The angle between the two lines in 18.jpg is: 20.6944 degrees
+点击选择第一条直线的两个点 (图像: 19.jpg)
+点击选择第二条直线的两个点 (图像: 19.jpg)
+The angle between the two lines in 19.jpg is: 24.9956 degrees
+点击选择第一条直线的两个点 (图像: 2.jpg)
+点击选择第二条直线的两个点 (图像: 2.jpg)
+The angle between the two lines in 2.jpg is: 22.5857 degrees
+点击选择第一条直线的两个点 (图像: 20.jpg)
+点击选择第二条直线的两个点 (图像: 20.jpg)
+The angle between the two lines in 20.jpg is: 8.34 degrees
+点击选择第一条直线的两个点 (图像: 21.jpg)
+点击选择第二条直线的两个点 (图像: 21.jpg)
+The angle between the two lines in 21.jpg is: 6.0401 degrees
+点击选择第一条直线的两个点 (图像: 22.jpg)
+点击选择第二条直线的两个点 (图像: 22.jpg)
+The angle between the two lines in 22.jpg is: 14.8716 degrees
+点击选择第一条直线的两个点 (图像: 23.jpg)
+点击选择第二条直线的两个点 (图像: 23.jpg)
+The angle between the two lines in 23.jpg is: 28.0402 degrees
+点击选择第一条直线的两个点 (图像: 24.jpg)
+点击选择第二条直线的两个点 (图像: 24.jpg)
+The angle between the two lines in 24.jpg is: 23.2995 degrees
+点击选择第一条直线的两个点 (图像: 25.jpg)
+点击选择第二条直线的两个点 (图像: 25.jpg)
+The angle between the two lines in 25.jpg is: 9.7067 degrees
+点击选择第一条直线的两个点 (图像: 26.jpg)
+点击选择第二条直线的两个点 (图像: 26.jpg)
+The angle between the two lines in 26.jpg is: 23.7207 degrees
+点击选择第一条直线的两个点 (图像: 27.jpg)
+点击选择第二条直线的两个点 (图像: 27.jpg)
+The angle between the two lines in 27.jpg is: 3.7668 degrees
+点击选择第一条直线的两个点 (图像: 28.jpg)
+点击选择第二条直线的两个点 (图像: 28.jpg)
+The angle between the two lines in 28.jpg is: 5.2942 degrees
+点击选择第一条直线的两个点 (图像: 29.jpg)
+点击选择第二条直线的两个点 (图像: 29.jpg)
+The angle between the two lines in 29.jpg is: 0.19316 degrees
+点击选择第一条直线的两个点 (图像: 3.jpg)
+点击选择第二条直线的两个点 (图像: 3.jpg)
+The angle between the two lines in 3.jpg is: 0.35928 degrees
+点击选择第一条直线的两个点 (图像: 30.jpg)
+点击选择第二条直线的两个点 (图像: 30.jpg)
+The angle between the two lines in 30.jpg is: 17.9691 degrees
+点击选择第一条直线的两个点 (图像: 31.jpg)
+点击选择第二条直线的两个点 (图像: 31.jpg)
+The angle between the two lines in 31.jpg is: 0.56959 degrees
+点击选择第一条直线的两个点 (图像: 32.jpg)
+点击选择第二条直线的两个点 (图像: 32.jpg)
+The angle between the two lines in 32.jpg is: 2.6716 degrees
+点击选择第一条直线的两个点 (图像: 33.jpg)
+点击选择第二条直线的两个点 (图像: 33.jpg)
+The angle between the two lines in 33.jpg is: 34.914 degrees
+点击选择第一条直线的两个点 (图像: 34.jpg)
+点击选择第二条直线的两个点 (图像: 34.jpg)
+The angle between the two lines in 34.jpg is: 12.0206 degrees
+点击选择第一条直线的两个点 (图像: 35.jpg)
+点击选择第二条直线的两个点 (图像: 35.jpg)
+The angle between the two lines in 35.jpg is: 21.4574 degrees
+点击选择第一条直线的两个点 (图像: 36.jpg)
+点击选择第二条直线的两个点 (图像: 36.jpg)
+The angle between the two lines in 36.jpg is: 5.9201 degrees
+点击选择第一条直线的两个点 (图像: 37.jpg)
+点击选择第二条直线的两个点 (图像: 37.jpg)
+The angle between the two lines in 37.jpg is: 5.6496 degrees
+点击选择第一条直线的两个点 (图像: 38.jpg)
+点击选择第二条直线的两个点 (图像: 38.jpg)
+The angle between the two lines in 38.jpg is: 20.6142 degrees
+点击选择第一条直线的两个点 (图像: 39.jpg)
+点击选择第二条直线的两个点 (图像: 39.jpg)
+The angle between the two lines in 39.jpg is: 11.377 degrees
+点击选择第一条直线的两个点 (图像: 4.jpg)
+点击选择第二条直线的两个点 (图像: 4.jpg)
+The angle between the two lines in 4.jpg is: 5.2521 degrees
+点击选择第一条直线的两个点 (图像: 40.jpg)
+点击选择第二条直线的两个点 (图像: 40.jpg)
+The angle between the two lines in 40.jpg is: 0.081502 degrees
+点击选择第一条直线的两个点 (图像: 41.jpg)
+点击选择第二条直线的两个点 (图像: 41.jpg)
+The angle between the two lines in 41.jpg is: 19.3156 degrees
+点击选择第一条直线的两个点 (图像: 42.jpg)
+点击选择第二条直线的两个点 (图像: 42.jpg)
+The angle between the two lines in 42.jpg is: 10.8598 degrees
+点击选择第一条直线的两个点 (图像: 43.jpg)
+点击选择第二条直线的两个点 (图像: 43.jpg)
+The angle between the two lines in 43.jpg is: 19.3285 degrees
+点击选择第一条直线的两个点 (图像: 44.jpg)
+点击选择第二条直线的两个点 (图像: 44.jpg)
+The angle between the two lines in 44.jpg is: 19.1392 degrees
+点击选择第一条直线的两个点 (图像: 45.jpg)
+点击选择第二条直线的两个点 (图像: 45.jpg)
+The angle between the two lines in 45.jpg is: 3.7307 degrees
+点击选择第一条直线的两个点 (图像: 46.jpg)
+点击选择第二条直线的两个点 (图像: 46.jpg)
+The angle between the two lines in 46.jpg is: 17.9456 degrees
+点击选择第一条直线的两个点 (图像: 47.jpg)
+点击选择第二条直线的两个点 (图像: 47.jpg)
+The angle between the two lines in 47.jpg is: 23.9975 degrees
+点击选择第一条直线的两个点 (图像: 48.jpg)
+点击选择第二条直线的两个点 (图像: 48.jpg)
+The angle between the two lines in 48.jpg is: 23.625 degrees
+点击选择第一条直线的两个点 (图像: 49.jpg)
+点击选择第二条直线的两个点 (图像: 49.jpg)
+The angle between the two lines in 49.jpg is: 18.6923 degrees
+点击选择第一条直线的两个点 (图像: 5.jpg)
+点击选择第二条直线的两个点 (图像: 5.jpg)
+The angle between the two lines in 5.jpg is: 25.0937 degrees
+点击选择第一条直线的两个点 (图像: 6.jpg)
+点击选择第二条直线的两个点 (图像: 6.jpg)
+The angle between the two lines in 6.jpg is: 0.11765 degrees
+点击选择第一条直线的两个点 (图像: 7.jpg)
+点击选择第二条直线的两个点 (图像: 7.jpg)
+The angle between the two lines in 7.jpg is: 8.3571 degrees
+点击选择第一条直线的两个点 (图像: 8.jpg)
+点击选择第二条直线的两个点 (图像: 8.jpg)
+The angle between the two lines in 8.jpg is: 13.7221 degrees
+点击选择第一条直线的两个点 (图像: 9.jpg)
+点击选择第二条直线的两个点 (图像: 9.jpg)
+The angle between the two lines in 9.jpg is: 17.8049 degrees
+>> 

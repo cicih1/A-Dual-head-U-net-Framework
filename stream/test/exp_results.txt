@@ -1,0 +1,580 @@
+Image 1.jpg:
+Angle: 1.92
+Class: C
+
+Image 10.jpg:
+Angle: 15.33
+Class: B
+
+Image 11.jpg:
+Angle: 59.38
+Class: B
+
+Image 12.jpg:
+Angle: 15.02
+Class: B
+
+Image 13.jpg:
+Angle: 62.99
+Class: C
+
+Image 14.jpg:
+Angle: 29.39
+Class: D
+
+Image 15.jpg:
+Angle: 15.53
+Class: B
+
+Image 16.jpg:
+Angle: 20.62
+Class: C
+
+Image 17.jpg:
+Angle: 21.12
+Class: C
+
+Image 18.jpg:
+Angle: 17.49
+Class: D
+
+Image 19.jpg:
+Angle: 24.75
+Class: C
+
+Image 2.jpg:
+Angle: 24.71
+Class: D
+
+Image 20.jpg:
+Angle: 2.48
+Class: B
+
+Image 21.jpg:
+Angle: 4.63
+Class: C
+
+Image 22.jpg:
+Angle: 17.96
+Class: D
+
+Image 23.jpg:
+Angle: 29.20
+Class: B
+
+Image 24.jpg:
+Angle: 27.38
+Class: D
+
+Image 25.jpg:
+Angle: 22.28
+Class: B
+
+Image 26.jpg:
+Angle: 65.85
+Class: B
+
+Image 27.jpg:
+Angle: 6.09
+Class: C
+
+Image 28.jpg:
+Angle: 43.94
+Class: B
+
+Image 29.jpg:
+Angle: 1.20
+Class: C
+
+Image 3.jpg:
+Angle: 15.12
+Class: C
+
+Image 30.jpg:
+Angle: 32.54
+Class: B
+
+Image 31.jpg:
+Angle: 26.10
+Class: B
+
+Image 32.jpg:
+Angle: 10.87
+Class: B
+
+Image 33.jpg:
+Angle: 26.74
+Class: C
+
+Image 34.jpg:
+Angle: 20.52
+Class: B
+
+Image 35.jpg:
+Angle: 1.98
+Class: B
+
+Image 36.jpg:
+Angle: 0.16
+Class: C
+
+Image 37.jpg:
+Angle: 1.16
+Class: B
+
+Image 38.jpg:
+Angle: 33.02
+Class: C
+
+Image 39.jpg:
+Angle: 19.76
+Class: C
+
+Image 4.jpg:
+Angle: 16.96
+Class: B
+
+Image 40.jpg:
+Angle: 7.24
+Class: C
+
+Image 41.jpg:
+Angle: 8.23
+Class: C
+
+Image 42.jpg:
+Angle: 3.45
+Class: B
+
+Image 43.jpg:
+Angle: 27.88
+Class: C
+
+Image 44.jpg:
+Angle: 3.15
+Class: C
+
+Image 45.jpg:
+Angle: 7.56
+Class: C
+
+Image 46.jpg:
+Angle: 22.74
+Class: C
+
+Image 47.jpg:
+Angle: 43.59
+Class: B
+
+Image 48.jpg:
+Angle: 31.39
+Class: C
+
+Image 49.jpg:
+Angle: 14.04
+Class: C
+
+Image 5.jpg:
+Angle: 26.90
+Class: C
+
+Image 7.jpg:
+Angle: 11.05
+Class: C
+
+Image 8.jpg:
+Angle: 22.70
+Class: C
+
+Image 9.jpg:
+Angle: 13.10
+Class: C
+
+Image 1.jpg:
+Angle: 1.92
+Class: C
+
+Image 1.jpg:
+Angle: 1.92
+Class: C
+
+Image 10.jpg:
+Angle: 15.33
+Class: B
+
+Image 11.jpg:
+Angle: 59.38
+Class: B
+
+Image 12.jpg:
+Angle: 15.02
+Class: B
+
+Image 13.jpg:
+Angle: 62.99
+Class: C
+
+Image 14.jpg:
+Angle: 29.39
+Class: D
+
+Image 15.jpg:
+Angle: 15.53
+Class: B
+
+Image 16.jpg:
+Angle: 20.62
+Class: C
+
+Image 17.jpg:
+Angle: 21.12
+Class: C
+
+Image 18.jpg:
+Angle: 17.49
+Class: D
+
+Image 19.jpg:
+Angle: 24.75
+Class: C
+
+Image 2.jpg:
+Angle: 24.71
+Class: D
+
+Image 20.jpg:
+Angle: 2.48
+Class: B
+
+Image 21.jpg:
+Angle: 4.63
+Class: C
+
+Image 22.jpg:
+Angle: 17.96
+Class: D
+
+Image 23.jpg:
+Angle: 29.20
+Class: B
+
+Image 24.jpg:
+Angle: 27.38
+Class: D
+
+Image 25.jpg:
+Angle: 22.28
+Class: B
+
+Image 26.jpg:
+Angle: 65.85
+Class: B
+
+Image 27.jpg:
+Angle: 6.09
+Class: C
+
+Image 28.jpg:
+Angle: 43.94
+Class: B
+
+Image 29.jpg:
+Angle: 1.20
+Class: C
+
+Image 3.jpg:
+Angle: 15.12
+Class: C
+
+Image 30.jpg:
+Angle: 32.54
+Class: B
+
+Image 31.jpg:
+Angle: 26.10
+Class: B
+
+Image 32.jpg:
+Angle: 10.87
+Class: B
+
+Image 33.jpg:
+Angle: 26.74
+Class: C
+
+Image 34.jpg:
+Angle: 20.52
+Class: B
+
+Image 35.jpg:
+Angle: 1.98
+Class: B
+
+Image 36.jpg:
+Angle: 0.16
+Class: C
+
+Image 37.jpg:
+Angle: 1.16
+Class: B
+
+Image 38.jpg:
+Angle: 33.02
+Class: C
+
+Image 39.jpg:
+Angle: 19.76
+Class: C
+
+Image 4.jpg:
+Angle: 16.96
+Class: B
+
+Image 40.jpg:
+Angle: 7.24
+Class: C
+
+Image 41.jpg:
+Angle: 8.23
+Class: C
+
+Image 42.jpg:
+Angle: 3.45
+Class: B
+
+Image 43.jpg:
+Angle: 27.88
+Class: C
+
+Image 44.jpg:
+Angle: 3.15
+Class: C
+
+Image 45.jpg:
+Angle: 7.56
+Class: C
+
+Image 46.jpg:
+Angle: 22.74
+Class: C
+
+Image 47.jpg:
+Angle: 43.59
+Class: B
+
+Image 48.jpg:
+Angle: 31.39
+Class: C
+
+Image 49.jpg:
+Angle: 14.04
+Class: C
+
+Image 5.jpg:
+Angle: 26.90
+Class: C
+
+Image 7.jpg:
+Angle: 11.05
+Class: C
+
+Image 8.jpg:
+Angle: 22.70
+Class: C
+
+Image 9.jpg:
+Angle: 13.10
+Class: C
+
+Image 1.jpg:
+Angle: 1.92
+Class: C
+
+Image 10.jpg:
+Angle: 15.33
+Class: B
+
+Image 11.jpg:
+Angle: 59.38
+Class: B
+
+Image 12.jpg:
+Angle: 15.02
+Class: B
+
+Image 13.jpg:
+Angle: 62.99
+Class: C
+
+Image 14.jpg:
+Angle: 29.39
+Class: D
+
+Image 15.jpg:
+Angle: 15.53
+Class: B
+
+Image 16.jpg:
+Angle: 20.62
+Class: C
+
+Image 17.jpg:
+Angle: 21.12
+Class: C
+
+Image 18.jpg:
+Angle: 17.49
+Class: D
+
+Image 19.jpg:
+Angle: 24.75
+Class: C
+
+Image 2.jpg:
+Angle: 24.71
+Class: D
+
+Image 20.jpg:
+Angle: 2.48
+Class: B
+
+Image 21.jpg:
+Angle: 4.63
+Class: C
+
+Image 22.jpg:
+Angle: 17.96
+Class: D
+
+Image 23.jpg:
+Angle: 29.20
+Class: B
+
+Image 24.jpg:
+Angle: 27.38
+Class: D
+
+Image 25.jpg:
+Angle: 22.28
+Class: B
+
+Image 26.jpg:
+Angle: 65.85
+Class: B
+
+Image 27.jpg:
+Angle: 6.09
+Class: C
+
+Image 28.jpg:
+Angle: 43.94
+Class: B
+
+Image 29.jpg:
+Angle: 1.20
+Class: C
+
+Image 3.jpg:
+Angle: 15.12
+Class: C
+
+Image 30.jpg:
+Angle: 32.54
+Class: B
+
+Image 31.jpg:
+Angle: 26.10
+Class: B
+
+Image 32.jpg:
+Angle: 10.87
+Class: B
+
+Image 33.jpg:
+Angle: 26.74
+Class: C
+
+Image 34.jpg:
+Angle: 20.52
+Class: B
+
+Image 35.jpg:
+Angle: 1.98
+Class: B
+
+Image 36.jpg:
+Angle: 0.16
+Class: C
+
+Image 37.jpg:
+Angle: 1.16
+Class: B
+
+Image 38.jpg:
+Angle: 33.02
+Class: C
+
+Image 39.jpg:
+Angle: 19.76
+Class: C
+
+Image 4.jpg:
+Angle: 16.96
+Class: B
+
+Image 40.jpg:
+Angle: 7.24
+Class: C
+
+Image 41.jpg:
+Angle: 8.23
+Class: C
+
+Image 42.jpg:
+Angle: 3.45
+Class: B
+
+Image 43.jpg:
+Angle: 27.88
+Class: C
+
+Image 44.jpg:
+Angle: 3.15
+Class: C
+
+Image 45.jpg:
+Angle: 7.56
+Class: C
+
+Image 46.jpg:
+Angle: 22.74
+Class: C
+
+Image 47.jpg:
+Angle: 43.59
+Class: B
+
+Image 48.jpg:
+Angle: 31.39
+Class: C
+
+Image 49.jpg:
+Angle: 14.04
+Class: C
+
+Image 5.jpg:
+Angle: 26.90
+Class: C
+
+Image 7.jpg:
+Angle: 11.05
+Class: C
+
+Image 8.jpg:
+Angle: 22.70
+Class: C
+
+Image 9.jpg:
+Angle: 13.10
+Class: C
+
